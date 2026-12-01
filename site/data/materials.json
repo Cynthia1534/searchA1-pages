@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T08:26:41+00:00",
+  "generated_at": "2026-12-01T08:40:56+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,1152 @@
     ]
   },
   "export_stats": {
-    "formal": 1691,
+    "formal": 1710,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 1350,
+    "confirmed_duplicates_skipped": 1369,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:bedc90b89e68cf4e7afa4583",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/family-mother-oiling-daughter-hair-terrace",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Mom oiling her daughter's hair. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：露台母女发油护理时光",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "露台母女发油护理时光",
+      "copy_title": "亲子家庭+亲子家庭写真+露台母女发油护理时光+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_bedc90b89e68cf4e7afa4583_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ba016aa8142496b3f73d77e4",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/mom-saree-pleats-help",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A daughter fixing her mother's saree pleats. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：女儿帮母亲整理纱丽裙褶",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "女儿帮母亲整理纱丽裙褶",
+      "copy_title": "亲子家庭+亲子家庭写真+女儿帮母亲整理纱丽裙褶+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ba016aa8142496b3f73d77e4_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c184349bdfe0c880ed61b0ab",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/mom-saree-daughter",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A girl wearing her mother's saree. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：女儿试穿母亲蓝色纱丽",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "女儿试穿母亲蓝色纱丽",
+      "copy_title": "亲子家庭+亲子家庭写真+女儿试穿母亲蓝色纱丽+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c184349bdfe0c880ed61b0ab_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a7b586ce01e45648ea0e2e80",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/family-grandma-guiding-grandson-roti",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Grandma teaching. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：祖母扶着孙子擀面饼",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "祖母扶着孙子擀面饼",
+      "copy_title": "亲子家庭+亲子家庭写真+祖母扶着孙子擀面饼+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a7b586ce01e45648ea0e2e80_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4ad26292752b617455b35c9b",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/family-mother-son-terrace-kite-sunset",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A mother and son with a kite. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：落日屋顶母子放风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "落日屋顶母子放风筝",
+      "copy_title": "亲子家庭+亲子家庭写真+落日屋顶母子放风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4ad26292752b617455b35c9b_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:57cf972a3b1335bb1a81b6b9",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/family-kitchen-rolling-rotis-three-generations",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Three generations in a kitchen. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：厨房母女一起烙饼",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "厨房母女一起烙饼",
+      "copy_title": "亲子家庭+亲子家庭写真+厨房母女一起烙饼+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_57cf972a3b1335bb1a81b6b9_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:72aca41c6e01a9742ebf7b8b",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/family-mother-oiling-daughter-hair-sunday",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A mother oiling her daughter's hair, sunday detail. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：阳台母亲给女儿抹发油",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "阳台母亲给女儿抹发油",
+      "copy_title": "亲子家庭+亲子家庭写真+阳台母亲给女儿抹发油+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_72aca41c6e01a9742ebf7b8b_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:db062b03dda013fb68245618",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/family-grandma-kids-pickle-jars-sun-terrace",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Grandma and kids filling jars. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：屋顶祖孙一起腌芒果",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "屋顶祖孙一起腌芒果",
+      "copy_title": "亲子家庭+亲子家庭写真+屋顶祖孙一起腌芒果+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_db062b03dda013fb68245618_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:749ae29d31dca90570ee2d01",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/family-sunday-roti-making-kitchen-flour",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A family rolling chapatis. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：母亲手把手教儿子擀饼",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母亲手把手教儿子擀饼",
+      "copy_title": "亲子家庭+亲子家庭写真+母亲手把手教儿子擀饼+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_749ae29d31dca90570ee2d01_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:19d5456719de73009c83827b",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/tech-solar-panels-roof-family",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A family checking new solar panels. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：屋顶父子看太阳能板",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "屋顶父子看太阳能板",
+      "copy_title": "亲子家庭+亲子家庭写真+屋顶父子看太阳能板+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:56+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_19d5456719de73009c83827b_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:86374712aee9edbdce6aecac",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/mom-mother-daughter-matching-sarees",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A mother and daughter in the same saree. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：黄纱丽母女门前对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黄纱丽母女门前对望",
+      "copy_title": "亲子家庭+亲子家庭写真+黄纱丽母女门前对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:55+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_86374712aee9edbdce6aecac_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:7c432544585e750c1c8939ff",
+      "platform": "other",
+      "post_url": "https://khanedits.com/10-ai-prompts-for-mother-daughter-garden-portraits",
+      "creator": "khanedits.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Try 10 ChatGPT photo editing prompts for mother and daughter garden portraits with Indian outfits, unique poses, realistic skin and vertical 9:16 framing.",
+      "description": "@khanedits.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：花园桃色母女漫步",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://khanedits.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "花园桃色母女漫步",
+      "copy_title": "亲子家庭+亲子家庭写真+花园桃色母女漫步+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:55+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_7c432544585e750c1c8939ff_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:fc5f7a19e54c01d21f4585ae",
+      "platform": "other",
+      "post_url": "https://khanedits.com/10-ai-prompts-for-indian-family-studio-portraits",
+      "creator": "khanedits.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create multigenerational Indian family studio portraits with 10 AI photo editing prompts, unique poses, modest outfits, and realistic, identity-safe results.",
+      "description": "@khanedits.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：绿衣四口廊下温馨合影",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://khanedits.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "绿衣四口廊下温馨合影",
+      "copy_title": "亲子家庭+亲子家庭写真+绿衣四口廊下温馨合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:55+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_fc5f7a19e54c01d21f4585ae_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:15d1396ae4dcc2370e4728f2",
+      "platform": "other",
+      "post_url": "https://khanedits.com/10-christmas-family-photo-prompts-in-matching-pajamas",
+      "creator": "khanedits.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Try 10 Christmas family photo editing prompts with matching pajamas, realistic faces, festive poses, and cozy scenes for ChatGPT, Gemini, and Indian families.",
+      "description": "@khanedits.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：圣诞红格睡衣四口合影",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://khanedits.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "圣诞红格睡衣四口合影",
+      "copy_title": "亲子家庭+亲子家庭写真+圣诞红格睡衣四口合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:55+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_15d1396ae4dcc2370e4728f2_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4a9d49775afc45c9ee779525",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/hill-road-maruti-family-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Stop for a family photo by a little hatchback loaded for the hills.",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：复古马鲁蒂四口山路合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "复古马鲁蒂四口山路合影",
+      "copy_title": "亲子家庭+亲子家庭写真+复古马鲁蒂四口山路合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:55+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4a9d49775afc45c9ee779525_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f7226d718b629a54d6353969",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/mothers-day-grandmother",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Grandmother, mother and daughter together. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：花园秋千三代亲情合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "花园秋千三代亲情合影",
+      "copy_title": "亲子家庭+亲子家庭写真+花园秋千三代亲情合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:55+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f7226d718b629a54d6353969_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:190ee0a7700eac834a0e6863",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/eid-family-terrace-crescent-moon-sighting",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "An Indian family looking for the Eid moon. Free Google Flow prompt with the finished image, ready for 1:1 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：屋顶四口共赏开斋新月",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "屋顶四口共赏开斋新月",
+      "copy_title": "亲子家庭+亲子家庭写真+屋顶四口共赏开斋新月+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:55+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_190ee0a7700eac834a0e6863_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:49c3191815b6c9edbc8d99eb",
+      "platform": "other",
+      "post_url": "https://mkprompt.com/prompt/mother-and-baby-krishna-temple-portrait",
+      "creator": "mkprompt.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create a photorealistic mother and baby Krishna portrait inside a Hindu temple with a pink silk saree, golden crown, peacock feather, flute, diyas, and marigolds.",
+      "description": "@mkprompt.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：粉纱丽母亲抱小克里希纳",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://mkprompt.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "粉纱丽母亲抱小克里希纳",
+      "copy_title": "亲子家庭+亲子家庭写真+粉纱丽母亲抱小克里希纳+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:55+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_49c3191815b6c9edbc8d99eb_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:65634198b426db9797a2cf2e",
+      "platform": "other",
+      "post_url": "https://mkprompt.com/prompt/joyful-mother-lifting-krishna-inspired-baby-portrait",
+      "creator": "mkprompt.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create a photorealistic mother lifting a joyful Krishna-inspired baby with a peacock feather, pink lehenga, floral canopy, pearl jewelry, and golden-hour light.",
+      "description": "@mkprompt.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：花幕下母亲举起小克里希纳",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://mkprompt.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "花幕下母亲举起小克里希纳",
+      "copy_title": "亲子家庭+亲子家庭写真+花幕下母亲举起小克里希纳+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:39:55+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_65634198b426db9797a2cf2e_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:651c5f6e18f5c28a7a14266b",
       "platform": "other",
