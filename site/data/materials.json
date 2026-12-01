@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T07:07:22+00:00",
+  "generated_at": "2026-12-01T08:26:41+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,672 @@
     ]
   },
   "export_stats": {
-    "formal": 1680,
+    "formal": 1691,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 1339,
+    "confirmed_duplicates_skipped": 1350,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:651c5f6e18f5c28a7a14266b",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/janmashtami-portrait-adult-and-child-in-traditional-courtyard",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create image Create an ultra-realistic professional Janmashtami photograph in a 3:4 vertical portrait composition, photographed using a latest-generation...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：诞辰节庭院父女牵手",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "诞辰节庭院父女牵手",
+      "copy_title": "亲子家庭+亲子家庭写真+诞辰节庭院父女牵手+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_651c5f6e18f5c28a7a14266b_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:013399a3aa58b28d8968b82d",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-warm-cinematic-outdoor-portrait-of-a-smiling-mother-and-young-daughter",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A warm, cinematic outdoor portrait of a smiling mother and young daughter in a flower garden at sunset standing beside a vintage lamppost wrapped in...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：灯串花园母女同款写真",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "灯串花园母女同款写真",
+      "copy_title": "亲子家庭+亲子家庭写真+灯串花园母女同款写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_013399a3aa58b28d8968b82d_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c667cc9d67b1eaf42112d905",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/mother-daughter",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic black and white cinematic portrait using my uploaded face photo as the ONLY facial identity reference. STRICT FACE IDENTITY LOCK...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：黑白母亲怀抱新生儿",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黑白母亲怀抱新生儿",
+      "copy_title": "亲子家庭+亲子家庭写真+黑白母亲怀抱新生儿+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c667cc9d67b1eaf42112d905_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e01c45ad02ca048fd98cdae8",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/viral-family-prompt-aesthetic-ai-photo-prompt",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Black-and-white studio family portrait of three people tightly clustered together: a smiling middle-aged father with a mustache in a dark polo on the left...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：黑白三口紧贴脸合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黑白三口紧贴脸合影",
+      "copy_title": "亲子家庭+亲子家庭写真+黑白三口紧贴脸合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e01c45ad02ca048fd98cdae8_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:67a9736a277be932340d166c",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/father-and-daughter-piggyback-ai-photo-prompt",
+      "creator": "promptbird.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create a heartwarming father and daughter piggyback portrait using your reference photo. Preserve both faces and capture their natural smiles in a warm studio setting.",
+      "description": "@promptbird.in 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：灰衣父亲背女儿合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "灰衣父亲背女儿合影",
+      "copy_title": "亲子家庭+亲子家庭写真+灰衣父亲背女儿合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_67a9736a277be932340d166c_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:61a17ee1b9f08b58d0469143",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/family-fashion",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Aspect ratio: 9:16, ultra-realistic professional family fashion portrait A photorealistic full-body studio portrait of a stylish South Asian family of four...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：灰色时装四口墨镜合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "灰色时装四口墨镜合影",
+      "copy_title": "亲子家庭+亲子家庭写真+灰色时装四口墨镜合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_61a17ee1b9f08b58d0469143_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:2a7e60632ebf4b63b5f1b456",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/close-up-intimate-family-portrait-of-a-mother-father-and-their-baby",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Close-up intimate family portrait of a mother, father, and their baby in a warm, cinematic composition: mother on the left with long dark braided hair...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：父母双颊亲吻宝宝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父母双颊亲吻宝宝",
+      "copy_title": "亲子家庭+亲子家庭写真+父母双颊亲吻宝宝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_2a7e60632ebf4b63b5f1b456_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ef18b2ead2352bafdfd498f3",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-warm-cinematic-family-portrait-of-a-south-asian-family",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A warm, cinematic family portrait of a South Asian family of four seated on the front of a vintage olive-green jeep in a misty forest at golden hour...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：绿衣四口复古吉普合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "绿衣四口复古吉普合影",
+      "copy_title": "亲子家庭+亲子家庭写真+绿衣四口复古吉普合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ef18b2ead2352bafdfd498f3_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgU1iQPkuRx",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgU1iQPkuRx/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "8,993 likes, 693 comments - minushankar3117 on November 29, 2026: \"❤️ A Tattoo That Tells Our Family Story! 🥹👨‍👩‍👧\n\nNot just an ink, it's our entire world captured in one tattoo! ❤️ The love of a husband, the warmth of a wife, and the happiness of a little one — forever together, forever connected. 🫶✨\n\nFamily is my world. ❤️\n\nSave this beautiful family tattoo idea and try it with your loved ones! 🥰\n\n🔥#FamilyTattoo #FamilyIsMyWorld #FamilyLove #FamilyPortrait #CoupleTattoo MatchingFamilyTattoo TattooIdeas CustomTattoo FamilyGoals FamilyFirst MomDadBaby FamilyBonding TattooInspiration AIPhotoPrompt AIPrompt GeminiAI ChatGPTPrompts AIPhotography TamilCreators TamilInstagram\n\n🔍 family tattoo design, family is my world tattoo, father mother baby tattoo, family hugging tattoo, custom family tattoo ideas, meaningful family tattoo, family portrait tattoo, husband wife baby tattoo, emotional family tattoo design, matching family tattoo, AI family portrait prompt, Gemini AI photo prompt, ChatGPT image prompt, realistic family studio portrait, Tamil AI photo prompts\".",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：红衣三口亲情纹身写真",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "红衣三口亲情纹身写真",
+      "copy_title": "亲子家庭+亲子家庭写真+红衣三口亲情纹身写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgU1iQPkuRx_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgMNUK6CPMi",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgMNUK6CPMi/",
+      "creator": "cinetale.duo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "cinetale.duo on November 25, 2026: \"Christmas prompt ✨ \n#WinterVibes #christmasiscoming #merrychristmas #aigenerated #FamilyPhotography\".",
+      "description": "@cinetale.duo 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：圣诞红帽三口合影",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/cinetale.duo/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "圣诞红帽三口合影",
+      "copy_title": "亲子家庭+亲子家庭写真+圣诞红帽三口合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgMNUK6CPMi_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgRZaErEcYf",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgRZaErEcYf/",
+      "creator": "cinetale.duo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "cinetale.duo on November 27, 2026: \"Prompt ✨ \n#FamilyFirst #FamilyPhotography #aigenerated #christmasiscoming #prompt\".",
+      "description": "@cinetale.duo 的创意素材",
+      "recommendation_reason": "真实亲子AI成品，创意参考：暖色居家三口探头合影",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/cinetale.duo/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "暖色居家三口探头合影",
+      "copy_title": "亲子家庭+亲子家庭写真+暖色居家三口探头合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T08:25:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgRZaErEcYf_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:051f2067be0fabae75f0cdcf",
       "platform": "other",
