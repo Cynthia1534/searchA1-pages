@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T16:03:41+00:00",
+  "generated_at": "2026-12-01T16:21:56+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,2532 @@
     ]
   },
   "export_stats": {
-    "formal": 1758,
+    "formal": 1800,
     "candidates": 131,
-    "confirmed_duplicates_skipped": 1417,
+    "confirmed_duplicates_skipped": 1459,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:90b7474a735d2349eefa212f",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/upside-down-rug-family-selfie-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Turn a family selfie into a circle of faces seen from right overhead.",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：俯拍四口围圈合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "俯拍四口围圈合影",
+      "copy_title": "亲子家庭+亲子家庭写真+俯拍四口围圈合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_90b7474a735d2349eefa212f_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0b17b7c0c2d3270c5e221873",
+      "platform": "other",
+      "post_url": "https://mkprompt.com/prompt/mother-and-sleeping-baby-krishna-candid-portrait",
+      "creator": "mkprompt.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create a photorealistic mother and sleeping Baby Krishna portrait with a cream saree, blue-gold dhoti, peacock feather mukut, diya, and natural window light.",
+      "description": "@mkprompt.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：窗边母子克里希纳写真",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://mkprompt.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "窗边母子克里希纳写真",
+      "copy_title": "亲子家庭+亲子家庭写真+窗边母子克里希纳写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0b17b7c0c2d3270c5e221873_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DfzoMebowr-",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DfzoMebowr-/",
+      "creator": "risingstar_hritik",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "\"One Day 🌺..You And Me...!! ❣️😘\"\n\nSwipe left for \"Gemini\"prompts)\n@risingstar_hritik\n\nJust take a screenshot, copy with the help of google lens and see the Gemini magic.\n\nNote:👉 Proper Prompt Mere Telegram and Broadcast Channel pe Milega Friends ❤️ Channel ka Link Bio me hai 🥰 🤗 \n\nFollow me to see more magic 🪄 ✨ \n@risingstar_hritik \n\nSteps:\n1👉Open Gemini and Login\n2👉Upload a clear picture\n3👉Use the prompts mentioned in the post\n\nNOTE:- If You Like This Post Don't Forget Like,Comment, Share & Mention In Your Story\n\n#explorepage #viralpost #familylove #happyfamily #happymoments",
+      "description": "@risingstar_hritik 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：粉衣家庭摩托合影",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/risingstar_hritik/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "粉衣家庭摩托合影",
+      "copy_title": "亲子家庭+亲子家庭写真+粉衣家庭摩托合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DfzoMebowr-_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ac3ad5b787e0a0ab2af17301",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/couples/vintage-romantic-love-scrapbook-design",
+      "creator": "pickyprompts.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "PickyPrompts\nHome\nExplore\nSaved\nCategories\nView Categories\nMore from PickyPrompts\nBlog\nAbout\nContact\nHelp\nPrivacy Policy\nTerms & Conditions\nSign In\n—\nCopy\nVintage Romantic Love Scrapbook Couple Design\nABOUT THIS STYLE\n\nDiscover a creative vintage love scrapbook design featuring couple portraits, handwritten hearts, dried flowers and nostalgic paper textures.\n\nPROMPT\n\nINPUT CHECK\nUse clear photos of both people, together or separately. One photo per person covers all appearances. If a face is missing, ask only “Can you upload a clear photo of the missing person?” If both are missing, ask “Can you upload clear photos of both people?” If two inputs are missing, number each distinct question on its own line. With all faces available, generate the finished image immediately.\n\nDESIGN\nPortrait canvas 1199 × 1312, full bleed. Coordinates refer to the finished frame. Vintage illustrated scrapbook on warm beige graph paper with torn perimeter. Two taped cream Polaroids on opposing diagonals: woman's portrait top left counterclockwise, caption ‘Her Gaze ♡’; man's portrait bottom right clockwise, caption ‘His Smile ♡’. Woman in modest black top, man in cream shirt looking left. Separate illustrated forearms enter from opposite edges at center, her lace cuff and heart bracelet from left, his cream sleeve and brown watch from right. Index fingertips nearly meet with a narrow gap. Clipped graph-paper heart note and taped dried baby's breath top right, twine-wrapped kraft envelope with daisy and heart stamp bottom left. Fine brown doodles and dotted paths, honey-sepia coloring, soft paper shadows.\n\nRENDER CHECK\nMatch the written composition independently of the identity photos. Preserve each person's recognizable face, apparent age, skin tone, hairline, natural asymmetry and original mouth expression. Keep the same identities throughout repeated views; never impose a grin. Use coherent light and perspective across face, neck and body. Keep clothes opaque, neckline modest, midriff covered, ears unadorned. Check hands, subject count, text spelling, layering and crop. Fill the canvas with actual artwork through all four edges. No stretched pixels, filler bands, signatures or watermarks. Return only the finished design.\n\nRead more\nTips\nChatGPT\nUltra Realistic Black and White Romantic Couple Portrait Wallpaper\nAI Embroidery Couple Portrait Prompt | Yarn Art Photo\nRomantic Floral Couple Watercolor Portrait\nRomantic Flower Shower Portrait\nRed Light Black Fashion Couple Portrait\nRomantic Couple Eyes Collage\nWith You ❤️ | Romantic Couple Cinematic Poster | Vijay Deverakonda Inspired Edit\nIndian Couple Photoshoot AI Prompt – 7 Pose Collage\nMinimal Couple Watercolor Portrait\nRomantic Rain Umbrella Couple\nTamil Watercolor Couple Love Portrait\nEngagement Couple Stage Portrait AI Prompt\nVirat Kohli & Anushka Sharma Embroidery Portrait | AI Thread Art\nTraditional Kerala Couple Flower Portrait\nEmotional Memory Couple Portrait\nBlush Watercolor Couple Portrait\nBetter Together Watercolor Couple Portrait\nSoulmate Romantic Couple Illustrated Portrait\nRetro Neon Gaming Inspired Couple Poster\nArtistic Black and White Couple Portrait\nVintage Five Years Wedding Anniversary Couple Portrait\nTraditional Indian Couple Portrait – Elegant Maroon and Brown Ethnic Photoshoot\nAesthetic Couple Portrait – Matching Black Hoodie Photoshoot\nDiscover more\nPhoto\nEdit Photos\nPhotography",
+      "description": "@pickyprompts.in 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：复古情侣爱情剪贴簿",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "复古情侣爱情剪贴簿",
+      "copy_title": "情侣+情侣写真+复古情侣爱情剪贴簿+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ac3ad5b787e0a0ab2af17301_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:65ae2e70bc83c097dd952b5a",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/couples/traditional-indian-couple-portrait-ethnic-photoshoot",
+      "creator": "pickyprompts.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "PickyPrompts\nHome\nExplore\nSaved\nCategories\nView Categories\nMore from PickyPrompts\nBlog\nAbout\nContact\nHelp\nPrivacy Policy\nTerms & Conditions\nSign In\n—\nCopy\nTraditional Indian Couple Portrait – Elegant Maroon and Brown Ethnic Photoshoot\nABOUT THIS STYLE\n\nExplore a beautiful traditional Indian couple portrait featuring elegant ethnic outfits, maroon embroidery, a brown casual shirt, white dhoti, and natural outdoor photography with a cultural aesthetic.\n\nPROMPT\n\nINPUT CHECK\nUse the attached two faces (together or separately) for identity. Ask only for missing inputs. Ask one short question per line, numbered if several are missing. Can you upload a clear photo of each person?  Proceed directly when supplied.\n\nCOMPOSITION\nRender one 614 × 921 image. Full bleed vertical artwork with the exact stated proportions. Outdoor rooftop portrait under pale blue sky with low distant buildings, palms and light cement parapet. Woman left in burgundy cream-print kurta, palms pressed together at chest; taller man right in brown shirt with rolled sleeves and ivory veshti with narrow gold stripe, arms crossed. Yellow flowers tucked at temples, leafy sprigs at far left. Eye-level natural daylight. Crop below hips.\n\nIDENTITY AND FINISH\nKeep each uploaded face recognizable, including its age, natural asymmetry, complexion, hairline and original mouth and eye expression. Preserve any existing smile exactly. Match head and body perspective, lighting, focus and neck connection. Use the styling described here independently of the input photo. Keep all clothing opaque and modest, midriff covered, poses natural, ears unadorned. Check finger placement, identity continuity, framing and all specified lettering at final size. Output only the finished image.\n\nRead more\nTips\nChatGPT\nUltra Realistic Black and White Romantic Couple Portrait Wallpaper\nAI Embroidery Couple Portrait Prompt | Yarn Art Photo\nRomantic Floral Couple Watercolor Portrait\nRomantic Flower Shower Portrait\nRed Light Black Fashion Couple Portrait\nRomantic Couple Eyes Collage\nWith You ❤️ | Romantic Couple Cinematic Poster | Vijay Deverakonda Inspired Edit\nIndian Couple Photoshoot AI Prompt – 7 Pose Collage\nMinimal Couple Watercolor Portrait\nRomantic Rain Umbrella Couple\nTamil Watercolor Couple Love Portrait\nEngagement Couple Stage Portrait AI Prompt\nVirat Kohli & Anushka Sharma Embroidery Portrait | AI Thread Art\nTraditional Kerala Couple Flower Portrait\nEmotional Memory Couple Portrait\nBlush Watercolor Couple Portrait\nBetter Together Watercolor Couple Portrait\nSoulmate Romantic Couple Illustrated Portrait\nVintage Romantic Love Scrapbook Couple Design\nRetro Neon Gaming Inspired Couple Poster\nArtistic Black and White Couple Portrait\nVintage Five Years Wedding Anniversary Couple Portrait\nAesthetic Couple Portrait – Matching Black Hoodie Photoshoot\nDiscover more\nEdit Photos\nPhoto\nPhotography",
+      "description": "@pickyprompts.in 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：酒红传统服饰情侣",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "酒红传统服饰情侣",
+      "copy_title": "情侣+情侣写真+酒红传统服饰情侣+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_65ae2e70bc83c097dd952b5a_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0822fec87ecd50f8008e60a7",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/couples/traditional-kerala-couple-flower-portrait",
+      "creator": "pickyprompts.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "PickyPrompts\nHome\nExplore\nSaved\nCategories\nView Categories\nMore from PickyPrompts\nBlog\nAbout\nContact\nHelp\nPrivacy Policy\nTerms & Conditions\nSign In\n0\nCopy\nTraditional Kerala Couple Flower Portrait\nABOUT THIS STYLE\n\nCreate a traditional Kerala couple portrait with kasavu attire, colorful flowers, marigold decorations and a beautiful heritage home setting.\n\nPROMPT\n\nINPUT CHECK — EXECUTE BEFORE IMAGE GENERATION\nCheck the attachments in this conversation for a usable face photograph: face clearly visible, reasonably sharp, adequately lit and not substantially obscured. Do not generate a person before the required photograph is available. Never ask for the original design, template, background, outfit, scene or another visual reference. These written instructions contain the complete design.\nThis design needs both people’s face identities. Accept one clear photograph showing both faces, or one clear photograph of each. If either is missing or unusable, ask only for that person’s clear face photo. Ask which person belongs in which described role only if the supplied images do not make the intended assignment clear. Do not ask names, age, dates or relationship status.\nIf all genuinely required inputs already exist, proceed directly to image generation without another confirmation. Do not request the source design or generate a fictional substitute for the user.\n\nIDENTITY AND INPUT DISCIPLINE\nTreat the uploaded photograph as facial identity information only. The written design below independently supplies the clothing, pose, setting, colors and light. Do not transfer the upload's outfit, jewelry, props, background, camera angle or lighting into this design. Retain the person's recognizable face shape, forehead, hairline, eyebrow shape, eye shape and spacing, nose structure, lips, cheeks, jaw, chin, ears, complexion, apparent age, facial hair if present and natural asymmetry. Preserve their hairstyle where recognizable; arrange existing hair naturally for the pose without changing hairline or inventing density. Do not replace their ethnicity or identity with a generic model. Do not beautify, slim, whiten, de-age, age, enlarge eyes, sculpt the jaw or smooth away character. Preserve the natural expression in the upload where compatible with the pose; if unclear, use a small relaxed closed-mouth smile or neutral mouth. Never invent an exaggerated grin or visible teeth. The result should feel flattering because of photography and coherent styling, not altered facial anatomy.\n\nResolve the face and body as one continuous subject. Match the head's perspective, neck width, shoulder connection, skin texture, light direction, cast shadows, exposure, color temperature and focus. Avoid a pasted-on head, hard face seam, glowing cutout, inconsistent sharpness or floating hair. Keep believable body proportions and apparent build where visible; a face photograph cannot establish unseen measurements, so use natural age-appropriate proportions without asking for measurements. For more than one subject, keep identities separate and consistent; never average or exchange their faces. For repeated portraits of one subject, use precisely the same identity in every occurrence.\n\nRENDERING AND CONSTRAINTS\nCoordinates below are approximate percentages of the entire canvas: x runs left to right, y top to bottom. They are composition targets, not printed guides. Preserve the stated aspect ratio, crop and empty areas; output a normal full-frame image, with no circular mask, DP crop, decorative border or extra padding. Keep required scene details and text while prioritizing recognizable identity over a contradictory facial description. All garments are opaque. Women and girls have modest necklines and fully covered midriffs, with no cleavage, transparent bodices or sexualized posing. Children retain their real apparent age and child proportions. Do not add earrings. Other accessories exist only where explicitly described in the design.\n\nUse credible anatomy: two arms per person, correctly attached hands, five fingers when visible, natural joints and balanced support. Deliberately concealed fingers must remain concealed rather than producing extra fingertips. Do not introduce additional live subjects, arbitrary props, labels, watermarks, signatures or photographer credits. Printed background pictures or repeated portraits are allowed only when explicitly required below. Any stated focal length describes the appearance, not photographic metadata that must be printed. Skin should remain textured and dimensional; cloth retains seams, weave, folds and believable gravity. Keep blacks detailed, whites below clipping, transitions gentle and colors controlled. Do not add HDR halos, plastic skin or arbitrary color casts.\n\nBefore returning the image, inspect identity, count, pose, hands, head/neck continuity, crop, clothing, light direction, shadow softness, backdrop geometry and all specified text. Fix visible contradictions within the generation workflow where possible. A recreation need not have identical microscopic brush marks or fabric wrinkles, but its major layout, lighting and styling must follow these instructions. Render only the completed image once required inputs are available; do not substitute a rewritten prompt, a description, a montage of alternatives or another request for confirmation.\n\nDESIGN TO GENERATE\nOUTPUT GEOMETRY PRIORITY: Use a true FOUR TO FIVE portrait canvas, exactly1120x1400 pixels if possible. Do not output a taller3:4 or2:3 canvas. Frame from hair to below knees, not to ankles. Sari and a long modest blouse overlap at the waist, covering BOTH side waist areas fully.\nCANVAS AND POSE\nPortrait4:5, target1120x1400. Festive couple on traditional Kerala house porch, crop from hair to below knees with lower garment cut by bottom. Man viewer-left hair y11%, face x39 y22%; woman viewer-right hair y21%, face x62 y31%. Bodies touch naturally, both face camera, shoulders slightly turned inward. A shallow oval wicker basket full of flowers centered across x36–73%, y58–72%. Woman supports rim with viewer-right hand, other support obscured naturally by basket. Man's right forearm crosses forward, hand holds ONE orange marigold above flower pile near x46 y56%; his opposite arm stays relaxed beside/behind partner. No duplicate hands, flowers must not replace fingers.\nGARMENTS\nMan cream long-sleeve shirt with small muted pink/sage/gold paisley-floral print, open pointed collar and sleeves rolled below elbows; untucked curved hem near y76%. White dhoti with narrow gold vertical stripe and broad muted-gold edge. Woman ivory/cream kasavu sari with medium-width gold border, diagonal pallu across torso and over viewer-right shoulder, front pleats and matching opaque elbow blouse with gold sleeve band, modest neckline and covered midriff. Fine short gold necklace and bangles, small bindi, jasmine in naturally styled hair, no earrings.\nARCHITECTURE AND FOREGROUND\nRich dark polished carved wooden porch pillars at x14% and x84%, floral relief lintel across top, shadowed open central doorway behind couple. Cream wall gaps and brown lattice windows either side. Marigold strings alternating yellow/orange hang along outer edges and behind subjects near x25% and79%, plus small swags across lintel. Brass standing oil lamp in left background around y49%, tall potted broad green leaves on right and smaller plant in terracotta pot lower-left. Gray-brown stone steps at y65–93%, floor decorated with partial circular pookalam pattern in white/yellow/orange petals at bottom. Basket weave sharp, flowers individual white daisies, yellow/orange marigolds and magenta blooms. Broad shaded daylight front-left, warm reflected wood glow, background dark but readable, no harsh spotlights. 50–70mm family portrait perspective, both faces and basket sharp, backdrop slightly softened. No text.\nPhotographic finish: lifelike editorial photograph, natural pores and fine hair, no illustration or plastic CGI surface. Separate subject from background through believable focus and lighting rather than an artificial outline. The camera and lighting described here must govern both the body and reconstructed face. Maintain soft highlight rolloff, readable dark fabric and detailed light fabric. No typography or watermark unless explicitly listed.\n\nRead more\nTips\nChatGPT\nAesthetic Couple Portrait – Matching Black Hoodie Photoshoot\nVirat Kohli & Anushka Sharma Embroidery Portrait | AI Thread Art\nRomantic Floral Couple Watercolor Portrait\nRomantic Flower Shower Portrait\nRed Light Black Fashion Couple Portrait\nRomantic Couple Eyes Collage\nUltra Realistic Black and White Romantic Couple Portrait Wallpaper\nAI Embroidery Couple Portrait Prompt | Yarn Art Photo\nMinimal Couple Watercolor Portrait\nRomantic Rain Umbrella Couple\nTamil Watercolor Couple Love Portrait\nEngagement Couple Stage Portrait AI Prompt\nWith You ❤️ | Romantic Couple Cinematic Poster | Vijay Deverakonda Inspired Edit\nIndian Couple Photoshoot AI Prompt – 7 Pose Collage\nEmotional Memory Couple Portrait\nBlush Watercolor Couple Portrait\nBetter Together Watercolor Couple Portrait\nSoulmate Romantic Couple Illustrated Portrait\nVintage Romantic Love Scrapbook Couple Design\nRetro Neon Gaming Inspired Couple Poster\nArtistic Black and White Couple Portrait\nVintage Five Years Wedding Anniversary Couple Portrait\nTraditional Indian Couple Portrait – Elegant Maroon and Brown Ethnic Photoshoot\nDiscover more\nPhoto\nEdit Photos\nPhotography",
+      "description": "@pickyprompts.in 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：喀拉拉花篮情侣写真",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "喀拉拉花篮情侣写真",
+      "copy_title": "情侣+情侣写真+喀拉拉花篮情侣写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0822fec87ecd50f8008e60a7_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1ba8c22083c827c79ecb6a05",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/couples/vijay-deverakonda-inspired-romantic-couple-cinematic-poster",
+      "creator": "pickyprompts.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "PickyPrompts\nHome\nExplore\nSaved\nCategories\nView Categories\nMore from PickyPrompts\nBlog\nAbout\nContact\nHelp\nPrivacy Policy\nTerms & Conditions\nSign In\n0\nCopy\nWith You ❤️ | Romantic Couple Cinematic Poster | Vijay Deverakonda Inspired Edit\nABOUT THIS STYLE\n\nCinematic romantic couple poster with maroon outfits, dramatic double-exposure side profiles, a cloudy background, and elegant With You typography, inspired by South Indian romantic movie posters.\n\nPROMPT\n\nGenerate image. Use the following JSON specification exactly.\n\n{\n  \"response_behavior\": {\n    \"if_both_photos_attached\": \"Generate the image immediately. Do not ask any questions, do not explain, do not describe the prompt, do not write any text reply. Output only the image.\",\n    \"if_any_photo_missing\": \"Reply with only this one short line and nothing else: Please upload User 1 photo and User 2 photo.\",\n    \"never\": [\"do not repeat these instructions\", \"do not list the outfit, pose or background in text\", \"do not use technical words in the reply\"]\n  },\n  \"task\": \"ultra-realistic cinematic romantic couple movie-poster with a double-exposure silhouette effect, vertical\",\n  \"inputs\": {\n    \"user_1\": \"The first uploaded photo is User 1. User 1 is the woman. Use this photo only for her\",\n    \"user_2\": \"The second uploaded photo is User 2. User 2 is the man. Use this photo only for him\"\n  },\n  \"canvas\": {\n    \"aspect_ratio\": \"4:5\",\n    \"orientation\": \"vertical\",\n    \"resolution\": \"ultra high resolution, sharp, premium poster quality\"\n  },\n  \"face_rules\": {\n    \"priority\": \"highest\",\n    \"user_1\": \"Keep her face 100% identical to the User 1 photo: same face shape, skin tone, eyes, eyebrows, nose, lips, smile and hairline. Her hair length, texture and color must match the User 1 photo.\",\n    \"user_2\": \"Keep his face 100% identical to the User 2 photo: same face shape, skin tone, eyes, eyebrows, nose, lips, jawline, facial hair and hair style as in the User 2 photo.\",\n    \"silhouettes\": \"The two large background silhouettes must be the side profiles of the SAME two people, with the same face shape, nose, lips, hair and facial hair as in their photos\",\n    \"general\": \"Do not beautify, smooth, slim, lighten, age or change either face. Natural skin texture with visible pores. Do not blend the two faces. Both must clearly look like the same real people.\",\n    \"never\": [\"do not swap the two people\", \"do not change skin tone\", \"do not change facial proportions\"]\n  },\n  \"outfit\": {\n    \"rule\": \"Always dress them in these exact outfits, ignoring the clothing in the uploaded photos\",\n    \"user_2\": \"deep maroon textured cotton full-sleeve collared shirt, top two buttons open, natural creases, thin gold chain, silver wrist watch\",\n    \"user_1\": \"deep maroon cotton kurta with a matching maroon dupatta draped over the shoulder, fine silver-white embroidered border at the neckline and dupatta edge, silver oxidised jhumka earrings, small nose stud, small black bindi, thin gold chain\",\n    \"color_theme\": \"maroon, wine red and white throughout\"\n  },\n  \"composition\": {\n    \"layout\": \"three layers: large dark silhouettes in the background, the couple in the foreground, text at the bottom\",\n    \"foreground_couple\": {\n      \"framing\": \"waist-up, couple standing close, centered\",\n      \"user_2\": \"standing slightly behind and to the left, body angled to the right, one arm wrapped gently around her back and shoulder, looking straight at the camera with a calm confident soft smile\",\n      \"user_1\": \"standing in front on the right of him, her head resting gently on his chest and shoulder, face tilted slightly, looking at the camera with a sweet, warm smile\",\n      \"feel\": \"intimate, protective, romantic\"\n    },\n    \"background_silhouettes\": {\n      \"man_silhouette\": \"very large dark side-profile silhouette of User 2 at the top left, facing left, head reaching the top edge, deep shadow with a thin red-crimson rim light on the hair and beard edges\",\n      \"woman_silhouette\": \"large dark side-profile silhouette of User 1 on the right, facing right, long hair flowing down along the right edge, jhumka and nose stud visible, thin red-crimson rim light on the hair and face edges\",\n      \"blend\": \"silhouettes are semi-transparent shadows that blend softly into the sky and fade into black at the bottom\"\n    }\n  },\n  \"background\": {\n    \"type\": \"soft white-grey cloudy sky, bright and airy at the top\",\n    \"bottom\": \"smooth gradient fading to deep black at the bottom third where the text sits\"\n  },\n  \"text_on_image\": {\n    \"line_1\": { \"text\": \"with\", \"style\": \"small elegant serif, lowercase, white\" },\n    \"line_2\": { \"text\": \"You\", \"style\": \"very large flowing white calligraphy script with long elegant swashes, overlapping the bottom of the couple\" },\n    \"line_3\": { \"text\": \"TOGETHER IS OUR FAVORITE PLACE TO BE\", \"style\": \"clean serif capitals, white, small, centered, split into two lines (TOGETHER IS / OUR FAVORITE PLACE TO BE)\" },\n    \"ornament\": \"thin white decorative line with a small heart in the center below the text\",\n    \"position\": \"bottom center, on the dark gradient\",\n    \"spelling\": \"Spell every text exactly as given, with no extra, missing or duplicated letters and no additional words\"\n  },\n  \"lighting\": {\n    \"style\": \"cinematic soft lighting\",\n    \"foreground\": \"soft warm key light on both faces, gentle highlights on the skin, natural shadows\",\n    \"rim_light\": \"thin red-crimson rim light on the silhouettes and a subtle matching glow on the couple's hair edges\",\n    \"mood\": \"emotional, romantic, premium\"\n  },\n  \"color_and_grade\": {\n    \"palette\": \"maroon, wine red, crimson accents, clean white-grey sky, deep black bottom\",\n    \"contrast\": \"rich contrast, bright sky, deep shadows\",\n    \"finish\": \"cinematic film-poster finish, very fine grain\"\n  },\n  \"camera\": {\n    \"lens\": \"85mm portrait lens, f/2\",\n    \"focus\": \"tack-sharp on both pairs of eyes, silhouettes slightly soft\"\n  },\n  \"quality\": \"ultra detailed, photo-realistic, natural skin texture, professional movie-poster composition, emotional and intimate\",\n  \"negative_prompt\": [\n    \"different faces\",\n    \"swapped people\",\n    \"blended faces\",\n    \"changed facial features\",\n    \"silhouettes of different people\",\n    \"plastic or over-smoothed skin\",\n    \"outfit from the uploaded photos\",\n    \"misspelled text\",\n    \"extra words\",\n    \"blurry text\",\n    \"watermark\",\n    \"logo\",\n    \"extra people\",\n    \"extra fingers\",\n    \"deformed hands\",\n    \"extra ears\",\n    \"distorted eyes\",\n    \"cropped heads\",\n    \"busy background\"\n  ]\n}\n\nRead more\nTips\nChatGPT\nAesthetic Couple Portrait – Matching Black Hoodie Photoshoot\nAI Embroidery Couple Portrait Prompt | Yarn Art Photo\nRomantic Floral Couple Watercolor Portrait\nRomantic Flower Shower Portrait\nRed Light Black Fashion Couple Portrait\nRomantic Couple Eyes Collage\nUltra Realistic Black and White Romantic Couple Portrait Wallpaper\nIndian Couple Photoshoot AI Prompt – 7 Pose Collage\nMinimal Couple Watercolor Portrait\nRomantic Rain Umbrella Couple\nTamil Watercolor Couple Love Portrait\nEngagement Couple Stage Portrait AI Prompt\nVirat Kohli & Anushka Sharma Embroidery Portrait | AI Thread Art\nTraditional Kerala Couple Flower Portrait\nEmotional Memory Couple Portrait\nBlush Watercolor Couple Portrait\nBetter Together Watercolor Couple Portrait\nSoulmate Romantic Couple Illustrated Portrait\nVintage Romantic Love Scrapbook Couple Design\nRetro Neon Gaming Inspired Couple Poster\nArtistic Black and White Couple Portrait\nVintage Five Years Wedding Anniversary Couple Portrait\nTraditional Indian Couple Portrait – Elegant Maroon and Brown Ethnic Photoshoot",
+      "description": "@pickyprompts.in 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：红调情侣电影海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红调情侣电影海报",
+      "copy_title": "情侣+情侣写真+红调情侣电影海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1ba8c22083c827c79ecb6a05_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:930a9f9b55d1049d4244aae1",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/couples/five-years-anniversary-couple-portrait",
+      "creator": "pickyprompts.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "PickyPrompts\nHome\nExplore\nSaved\nCategories\nView Categories\nMore from PickyPrompts\nBlog\nAbout\nContact\nHelp\nPrivacy Policy\nTerms & Conditions\nSign In\n—\nCopy\nVintage Five Years Wedding Anniversary Couple Portrait\nABOUT THIS STYLE\n\nCelebrate five beautiful years together with a romantic vintage anniversary portrait collage featuring elegant outfits, intimate moments, and timeless memories.\n\nPROMPT\n\nINPUT CHECK\nCheck this conversation for woman and man identity photos and the anniversary year count. A single group photo or separate clear photos are equally suitable. One photo per distinct person is enough for all repeated appearances. Use positions or user labels to assign faces. If a role is ambiguous, ask “Who goes in each position?” For missing inputs ask only the relevant questions below, one per line. Number them only when several are missing.\nCan you upload a clear photo of both partners?\nHow many years are you celebrating?\nWhen inputs are present, generate the image directly.\n\nART DIRECTION\nOutput 540 × 810 pixels. Full-bleed portrait; preserve the stated aspect ratio. Left and right refer to the viewer. Aged cream parchment with irregular torn edges. Left third: three distinct torn monochrome photographs stacked top to bottom, same two people in each: foreheads touching, leaning together with eyes lowered, then facing each other. Top right gold calligraphic ‘Happy Anniversary’ and small outlined heart. Full-length color couple center in front of paper, woman on left in opaque ivory floral embroidered floor-length gown, hand gently against man's chest, man on right in ivory embroidered kurta shirt with rolled sleeves, brown trousers and brown shoes, outer hand in pocket. Keep their feet inside lower edge. Lower right centered gold block ‘CELEBRATING’, large supplied numeral, ‘YEARS TOGETHER’, between thin ornamental rules. Use ‘YEAR’ when the numeral is 1. No invented names or date.\n\nIDENTITY AND FINAL CHECK\nThe photos supply identity only. Keep each person's facial structure, complexion, age, hairline and original mouth expression. Preserve a neutral mouth or an existing smile exactly as supplied. Keep distinct identities assigned to the specified positions throughout; retain child proportions. Light the face, neck and body coherently. Clothing is opaque with modest neckline and covered waist; ears unadorned. Preserve head count, scale, overlaps, palette and background landmarks. Check all hand connections, repeated faces, lettering and crop. Render one finished image only.\n\nRead more\nTips\nChatGPT\nDiscover more\nPhoto\nEdit Photos\nPhotography",
+      "description": "@pickyprompts.in 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：五周年情侣回忆海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "五周年情侣回忆海报",
+      "copy_title": "情侣+情侣写真+五周年情侣回忆海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_930a9f9b55d1049d4244aae1_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:195d49df4548bd2e57de03b8",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/vertical-cinematic-portrait-of-an-intimate-romantic-moment-between-two-people",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Vertical cinematic portrait of an intimate, romantic moment between two people at a formal celebration: a sharply focused man in the mid-ground wearing an...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：暖金礼服镜前对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "暖金礼服镜前对望",
+      "copy_title": "情侣+情侣写真+暖金礼服镜前对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_195d49df4548bd2e57de03b8_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:fff160602671b3ff336a50a4",
+      "platform": "other",
+      "post_url": "https://promptratio.com/prompt/family-griha-pravesh-entry",
+      "creator": "promptratio.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A family entering their new home. Free Google Flow prompt with the finished image, ready for 9:16 and every platform size.",
+      "description": "@promptratio.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：新家门前情侣入宅",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptratio.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "新家门前情侣入宅",
+      "copy_title": "情侣+情侣写真+新家门前情侣入宅+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_fff160602671b3ff336a50a4_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:d922ae8894047b48530b13eb",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/momos-date-couple-photo-hill-station-street-food-romantic-prompt-ideas-2026",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Use my two uploaded photos as face references — first is the woman, second is the man. Keep both faces exactly the same — same features, same skin tones...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：夜市街头共食合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "夜市街头共食合影",
+      "copy_title": "情侣+情侣写真+夜市街头共食合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_d922ae8894047b48530b13eb_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f9fe3649c1904f0b623fd1a1",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/romantic-couple-in-traditional-green-saree-and-white-jacket-sharing-a-candid-moment",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A romantic and intimate portrait of a young Indian couple standing close together in an outdoor garden setting. Girl Details: Long dark wavy hair styled in...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：绿纱丽与白衣合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "绿纱丽与白衣合影",
+      "copy_title": "情侣+情侣写真+绿纱丽与白衣合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f9fe3649c1904f0b623fd1a1_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:d913f6eecfc6d14925f3d110",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/golden-moments-a-heartwarming-indian-couple-portrait",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic 8K cinematic lifestyle portrait of a charming young adult Indian couple sitting closely together on a cream-colored woven rattan...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：藤椅暖调依偎",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "藤椅暖调依偎",
+      "copy_title": "情侣+情侣写真+藤椅暖调依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_d913f6eecfc6d14925f3d110_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:49f615af46936751b3049221",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/romantic-couple-sharing-a-joyful-moment-while-man-carries-woman",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A romantic and joyful outdoor portrait of a young couple looking deeply into each other's eyes with bright, warm smiles. Woman Details: Hairstyle: Long...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：怀抱恋人欢乐对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "怀抱恋人欢乐对望",
+      "copy_title": "情侣+情侣写真+怀抱恋人欢乐对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_49f615af46936751b3049221_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e592aa6883d7b4230fbf9023",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/create-your-family-story",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Overall Theme & Layout: A multi-panel photo collage featuring a couple and their growing family, captioned with romantic headings and phrases documenting...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：恋爱到家庭回忆海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "恋爱到家庭回忆海报",
+      "copy_title": "情侣+情侣写真+恋爱到家庭回忆海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e592aa6883d7b4230fbf9023_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgXUEweGP4Y",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgXUEweGP4Y/",
+      "creator": "laxman_done_official",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": ": Prompt 💫 Comment 🤔\n#aiprompt \n#ᴠɪʀᴀʟᴘᴏsᴛ \n#instagram \n#trendingpost",
+      "description": "@laxman_done_official 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：海边献花眼眸合成",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/laxman_done_official/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "海边献花眼眸合成",
+      "copy_title": "情侣+情侣写真+海边献花眼眸合成+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgXUEweGP4Y_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:84f3a84e0ca23f1e08d475ca",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/hands-on-her-head-couple-portrait",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\":\"A young South Asian couple — the man with thick curly dark hair, a light moustache and a light patchy beard (the face of Shiva from the...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：灰墙前抚发相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "灰墙前抚发相依",
+      "copy_title": "情侣+情侣写真+灰墙前抚发相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_84f3a84e0ca23f1e08d475ca_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgJzNX5kxUd",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgJzNX5kxUd/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": null,
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：蓝调水彩情侣叠影",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝调水彩情侣叠影",
+      "copy_title": "情侣+情侣写真+蓝调水彩情侣叠影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgJzNX5kxUd_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgDGp_4o-Bi",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgDGp_4o-Bi/",
+      "creator": "risingstar_hritik",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "\"Mere Pass Jab Cycle Tha Tab Tune Mujhse Breakup Kiya Lekin Ab Bol....🤣😜\n\nSwipe left for \"Gemini\"prompts)\n@risingstar_hritik\n\nJust take a screenshot, copy with the help of google lens and see the Gemini magic.\n\nNote:👉 Proper Prompt Mere Telegram and Broadcast Channel pe Milega Friends ❤️ Channel ka Link Bio me hai 🥰 🤗 \n\nFollow me to see more magic 🪄 ✨ \n@risingstar_hritik \n\nSteps:\n1👉Open Gemini and Login\n2👉Upload a clear picture\n3👉Use the prompts mentioned in the post\n\nNOTE:- If You Like This Post Don't Forget Like,Comment, Share & Mention In Your Story\n\n#explorepage #viralpost #broken #brokenheart #hatelove",
+      "description": "@risingstar_hritik 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：摩托车前情感反转",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/risingstar_hritik/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "摩托车前情感反转",
+      "copy_title": "情侣+情侣写真+摩托车前情感反转+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgDGp_4o-Bi_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgKw6OSE45h",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgKw6OSE45h/",
+      "creator": "risingstar_hritik",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Love Marriage Wale 🤪😜🤦‍♂️💓\n\nFollow me to see more magic 🪄 ✨ \n@risingstar_hritik \n\nNote:👉 Proper Prompt Mere Telegram and Broadcast Channel pe Milega Friends ❤️ Channel ka Link Bio me hai 🥰 🤗 \n\nNOTE:- If You Like This Post Don't Forget Like,Comment, Share & Mention In Your Story\n\n#explorepage #viralpost #funnyposts #lovemarriage❤️ #comedy",
+      "description": "@risingstar_hritik 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：红裙情侣家务趣事",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/risingstar_hritik/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红裙情侣家务趣事",
+      "copy_title": "情侣+情侣写真+红裙情侣家务趣事+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgKw6OSE45h_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgXgxnXErjo",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgXgxnXErjo/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "✨ One eye, three reflections, endless emotions! 👁️❤️ Every glance tells a different love story. A unique AI photography concept filled with romance, expressions and magical reflections! 🥹💫\n\nWhich reflection stole your heart? ❤️\n\n#AIPhotoPrompt #GeminiAI #ChatGPTPrompts #AIImageGeneration #EyeReflection ReflectionPortrait CoupleAIPhoto RomanticAI CreativeAIArt AIPhotography GeminiPrompts CouplePortrait ThreePanelCollage IndianAIArt TamilAIArtist AIPortrait ViralAIPhoto TrendingPrompts AIEditing DigitalArt\n\neye reflection AI photo prompt, three panel eye reflection collage, romantic couple AI portrait, Gemini AI photo editing prompt, ChatGPT image prompt, woman reflection inside man's eye, creative eye photography, ultra realistic couple portrait, three different expressions AI prompt, romantic reflection photography, Indian couple AI photoshoot, trending Gemini prompts, viral AI photo ideas, Tamil AI photo prompts, cinematic eye closeup portrait, unique couple photography concept",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：眼中恋人三格倒影",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "眼中恋人三格倒影",
+      "copy_title": "情侣+情侣写真+眼中恋人三格倒影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgXgxnXErjo_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgY9dQzEmEV",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgY9dQzEmEV/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "🔥 D U D E ❤️‍🔥 The vibe, the romance, the attitude! 😍✨ Bringing the magic of Dude into AI creativity! 🎬❤️ How many of you love this movie?\n\nSave this prompt, recreate your favourite look and tag me! 💫❤️\n\n#DudeMovie #Dude #DudeTamilMovie #PradeepRanganathan #MamithaBaiju TamilCinema TamilMovie Kollywood TamilReels MovieInspired AIPrompt GeminiAI ChatGPTPrompts AIPhotoEditing AIPhotography TamilTrending TrendingReels ViralReels TamilInstagram AICreations\n\nDude movie AI prompt, Dude Tamil movie prompt, Pradeep Ranganathan AI photo, Mamitha Baiju inspired look, Dude movie couple photoshoot, Tamil movie inspired AI photos, Gemini AI photo prompt, ChatGPT image prompts, Tamil trending AI prompts, cinematic couple portrait, Tamil cinema viral trends, AI photoshoot ideas, South Indian movie aesthetic, ultra realistic AI photography, trending Tamil reels, viral Gemini prompts",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：双人摩托骑行拼贴",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "双人摩托骑行拼贴",
+      "copy_title": "情侣+情侣写真+双人摩托骑行拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgY9dQzEmEV_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgXaQJYpSVJ",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgXaQJYpSVJ/",
+      "creator": "prompt.deck",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Your everyday denim, with a high-fashion editorial twist. 🖤✨\nCool sunglasses, confident poses and striking black-and-white portrait panels that make you the star of your own magazine cover.\nWant to recreate this look? Download the Prompt Deck app and get the exact prompt.\n📲 App link in bio.\n\n#PromptDeck #StreetStyle #DenimLook #AIPortrait #EditorialPhotoshoot",
+      "description": "@prompt.deck 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：牛仔与黑白屏幕人像",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/prompt.deck/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "牛仔与黑白屏幕人像",
+      "copy_title": "单人男性+单人写真+牛仔与黑白屏幕人像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgXaQJYpSVJ_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:De9OUDuCRrD",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/De9OUDuCRrD/",
+      "creator": "siddarth_edits38",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "❤️",
+      "description": "@siddarth_edits38 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：红烟西装大小分身",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/siddarth_edits38/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "红烟西装大小分身",
+      "copy_title": "单人男性+单人写真+红烟西装大小分身+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_De9OUDuCRrD_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DfRxkFUiZ_3",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DfRxkFUiZ_3/",
+      "creator": "siddarth_edits38",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "😈",
+      "description": "@siddarth_edits38 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：烟雾棚拍抬头肖像",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/siddarth_edits38/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "烟雾棚拍抬头肖像",
+      "copy_title": "单人男性+单人写真+烟雾棚拍抬头肖像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DfRxkFUiZ_3_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Df13ndpE10T",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Df13ndpE10T/",
+      "creator": "siddarth_edits38",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "💧",
+      "description": "@siddarth_edits38 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：蓝色水下光束人像",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/siddarth_edits38/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "蓝色水下光束人像",
+      "copy_title": "单人男性+单人写真+蓝色水下光束人像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Df13ndpE10T_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DfsJj1lnxby",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DfsJj1lnxby/",
+      "creator": "promptkalai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Follow and Comment \"PROMPT\" ✅🔗💖",
+      "description": "@promptkalai 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：蓝纱丽花海生日海报",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptkalai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "蓝纱丽花海生日海报",
+      "copy_title": "单人女性+单人写真+蓝纱丽花海生日海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DfsJj1lnxby_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DfwRsXpGqS6",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DfwRsXpGqS6/",
+      "creator": "promptkalai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Follow and comment \"prompt \"💗⛓️‍💥✅️",
+      "description": "@promptkalai 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：蓝调水彩双重人像",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptkalai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "蓝调水彩双重人像",
+      "copy_title": "单人女性+单人写真+蓝调水彩双重人像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DfwRsXpGqS6_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dfy6zoGGhzc",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dfy6zoGGhzc/",
+      "creator": "promptkalai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Follow and comment \"prompt \"💗⛓️‍💥✅️",
+      "description": "@promptkalai 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：绿意笑颜三格写真",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptkalai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "绿意笑颜三格写真",
+      "copy_title": "单人男性+单人写真+绿意笑颜三格写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dfy6zoGGhzc_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Df4NRommtgi",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Df4NRommtgi/",
+      "creator": "promptkalai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Follow and comment \" prompt \"💖⛓️‍💥✅",
+      "description": "@promptkalai 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：俯拍红黑纱丽旋裙",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptkalai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "俯拍红黑纱丽旋裙",
+      "copy_title": "单人女性+单人写真+俯拍红黑纱丽旋裙+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Df4NRommtgi_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgKJDCCAOmb",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgKJDCCAOmb/",
+      "creator": "avi.edit_106",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "prompt.@avi.edit_106 📌🫵 Trending Gemini Ai photo genration prompt \n#géminiai #ai #photoai #geminiaipro #promts \numsgrwgeminipromts\n\nprompt.@avi.edit_106 📌🫵👇👇Create an ultra-realistic 4:5 vertical triple-exposure poster of the exact same 18-year-old boy from the reference photo, preserving his face, hairstyle, and skin tone. Dark brown shirt, light grey baggy jeans, white sneakers. Three poses: upper close-up portrait, on stone stairs, bottom standing with back to camera facing a golden sunset. Lush greenery, warm cinematic lighting, torn-paper transitions, soft bokeh, premium photography, 8K quality.",
+      "description": "@avi.edit_106 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：林间落日三格拼贴",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/avi.edit_106/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "林间落日三格拼贴",
+      "copy_title": "单人男性+单人写真+林间落日三格拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgKJDCCAOmb_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgMta9wElRo",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgMta9wElRo/",
+      "creator": "avi.edit_106",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "prompt.@avi.edit_106 📌🫵 Trending Gemini Ai photo genration prompt \n#géminiai #ai #photoai #geminiaipro #promts \numsgrwgeminipromts\n\nprompt.@avi.edit_106 📌🫵👇👇The exact face from my uploaded reference photo, keeping the same pose, black rolled-sleeve shirt, white pants, white sneakers, watch, and red rose heart backdrop with white angel wings, white pillars, red rose petals on the glossy floor, and a red-and-pink rose bouquet on the right, bright soft lighting, high detail.",
+      "description": "@avi.edit_106 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：红心白色天使翅膀",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/avi.edit_106/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "红心白色天使翅膀",
+      "copy_title": "单人男性+单人写真+红心白色天使翅膀+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgMta9wElRo_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgSagFDEnLZ",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgSagFDEnLZ/",
+      "creator": "avi.edit_106",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "prompt.@avi.edit_106 📌🫵 Trending Gemini Ai photo genration prompt \n#géminiai #ai #photoai #geminiaipro #promts \numsgrwgeminipromts\n\nprompt.@avi.edit_106 📌🫵👇👇A stylish young man with voluminous dark same -wavy hair and a calm, non-smiling expression  sitting with crossed legs on an ornate black wrought-iron park bench. He is wearing a maroon button-down shirt with sleeves rolled slightly, blue slim-fit jeans, white sneakers, a smartwatch on his left wrist, and dark beaded bracelets on his right wrist. Next to him on the bench sits a large plush pink and white teddy bear with a small patterned bow tie, and leaning against the right side of the bench is a sunburst acoustic guitar. Beside the bench stands a vintage bronze street lamp post. Selective color editing style: the background park trees, bushes, pathways, and trellises are desaturated black-and-white with shallow depth of field and soft bokeh, while the man, his maroon shirt, blue jeans, white shoes, pink teddy bear, guitar, vibrant green grass, and bright red flowers in the foreground remain in rich natural color. Clean outdoor daylight, sharp focus on the subject, no pre-existing watermarks or extra text.",
+      "description": "@avi.edit_106 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：灰调吉他粉熊写真",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/avi.edit_106/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "灰调吉他粉熊写真",
+      "copy_title": "单人男性+单人写真+灰调吉他粉熊写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgSagFDEnLZ_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgXucBxkmNs",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgXucBxkmNs/",
+      "creator": "avi.edit_106",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "prompt.@avi.edit_106 📌🫵 Trending Gemini Ai photo genration prompt \n#géminiai #ai #photoai #geminiaipro #promts \numsgrwgeminipromts\n\nprompt.@avi.edit_106 📌🫵👇👇Create an ultra-realistic 8K DSLR mirror selfie of a stylish young man end black sunglasses wearing a fluffy red sweater with  a silver wristwatch and  holding a grey iPhone. One hand resting under his chin, wearing voluminous same black hair, with a warm golden luxury interior background. Cinematic lighting,  facial details, photorealistic quality.",
+      "description": "@avi.edit_106 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：红衣金色廊厅自拍",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/avi.edit_106/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "红衣金色廊厅自拍",
+      "copy_title": "单人男性+单人写真+红衣金色廊厅自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgXucBxkmNs_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgT1TJoAj-C",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgT1TJoAj-C/",
+      "creator": "promptgallery.ig",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Man I'm back Edit \n\n#prompt #gemini #geminiedits \n\n[ Google Gemini, Prompt, Nano banana, Image Editing, prompts, Gemini Edits, Photo Edits, Trending Edits, Tamil Edits, Office]",
+      "description": "@promptgallery.ig 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：黑白烟雾硬汉海报",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptgallery.ig/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "黑白烟雾硬汉海报",
+      "copy_title": "单人男性+单人写真+黑白烟雾硬汉海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgT1TJoAj-C_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgUZIRfkymw",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgUZIRfkymw/",
+      "creator": "promptgallery.ig",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Scene movie tamil \n\n#prompt #gemini #geminiedits \n\n[ Google Gemini, Prompt, Nano banana, Image Editing, prompts, Gemini Edits, Photo Edits, Trending Edits, Tamil Edits, Office]",
+      "description": "@promptgallery.ig 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：向日葵电影海报",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptgallery.ig/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "向日葵电影海报",
+      "copy_title": "单人男性+单人写真+向日葵电影海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgUZIRfkymw_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgNEfhMmAcb",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgNEfhMmAcb/",
+      "creator": "laxman_done_official",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": ": Prompt 💫 Comment 🤔\n#aiprompt \n#instagram \n#ᴠɪʀᴀʟᴘᴏsᴛ \n#trendingpost",
+      "description": "@laxman_done_official 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：黄裙牵神祇巨手",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/laxman_done_official/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "黄裙牵神祇巨手",
+      "copy_title": "单人女性+单人写真+黄裙牵神祇巨手+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgNEfhMmAcb_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgPCL_MmERo",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgPCL_MmERo/",
+      "creator": "laxman_done_official",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "#trendingpost \n#ᴠɪʀᴀʟᴘᴏsᴛ \n#aiprompt \n#instagram",
+      "description": "@laxman_done_official 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：撕纸三格红衣写真",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/laxman_done_official/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "撕纸三格红衣写真",
+      "copy_title": "单人女性+单人写真+撕纸三格红衣写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgPCL_MmERo_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgUS1l-mFiJ",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgUS1l-mFiJ/",
+      "creator": "laxman_done_official",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": ":Prompt 💫Comment 🤔\n#aiprompt \n#instagram \n#ᴠɪʀᴀʟᴘᴏsᴛ \n#trendingpost",
+      "description": "@laxman_done_official 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：花叶水彩人像",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/laxman_done_official/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "花叶水彩人像",
+      "copy_title": "单人女性+单人写真+花叶水彩人像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgUS1l-mFiJ_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0047d48d00650b7714e3fd5e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/cinematic-romantic-portrait-for-men-3-pose-aesthetic-dslr-photo-collage",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic cinematic three-frame portrait collage of a young Indian man, using the uploaded photograph as the EXACT facial identity...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：电影感三格人像",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "电影感三格人像",
+      "copy_title": "单人男性+单人写真+电影感三格人像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0047d48d00650b7714e3fd5e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgSudycGBXV",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgSudycGBXV/",
+      "creator": "promptfyai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Every memory tells a beautiful story. ❤️✨\n\nPrompt Code: P-59081751 \n\n#memoriesmade #memorywall #photomosaic #BeautifulMemories #preciousmoments #lifeinpictures #memoriesforever #photocollage #digitalartists #creativeposter #mymemories #littlemoments #90snostalgia #instaportrait #artisticvibes #memoriesforlife #photoartist #instagrampost",
+      "description": "@promptfyai 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：回忆照片马赛克人像",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptfyai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "回忆照片马赛克人像",
+      "copy_title": "单人女性+单人写真+回忆照片马赛克人像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgSudycGBXV_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgO9qBlE2Bw",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgO9qBlE2Bw/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "🌷",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "真实AI人物成品，创意参考：黑玫瑰环绕素描人像",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "黑玫瑰环绕素描人像",
+      "copy_title": "单人男性+单人写真+黑玫瑰环绕素描人像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T16:21:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgO9qBlE2Bw_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:a064bfb470eb033278818db9",
       "platform": "other",
