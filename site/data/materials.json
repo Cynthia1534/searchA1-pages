@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T16:21:56+00:00",
+  "generated_at": "2026-12-01T23:37:20+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -26,7 +26,7 @@
   },
   "export_stats": {
     "formal": 1800,
-    "candidates": 131,
+    "candidates": 130,
     "confirmed_duplicates_skipped": 1459,
     "suspected_duplicates_included": 1
   },
@@ -115421,69 +115421,6 @@
           "kind": "image",
           "preview": "assets/instagram_Ddnxe61kihV_0.jpg",
           "preview_status": "image_http_200_verified",
-          "result_status": "unknown",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:412b77aa0f48020ecdf7e852",
-      "platform": "other",
-      "post_url": "https://pickyprompts.in/prompt/general/family/vintage-indian-family-portrait-prompt",
-      "creator": "pickyprompts.in",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-01",
-      "last_collected_at": "2026-12-01T16:01:47+00:00",
-      "duration_seconds": null,
-      "caption": "PickyPrompts\nHome\nExplore\nSaved\nCategories\nView Categories\nMore from PickyPrompts\nBlog\nAbout\nContact\nHelp\nPrivacy Policy\nTerms & Conditions\nSign In\n—\nCopy\nVintage Indian Family\nABOUT THIS STYLE\n\nTransform your family photo into a warm vintage Indian portrait featuring parents and their young son with this ready-to-use AI prompt.\n\nPROMPT\n\nGENERATE ONLY AFTER THE REQUIRED FACIAL-IDENTITY PHOTOGRAPHS ARE AVAILABLE. Once all required inputs are available, generate the finished image immediately, without another confirmation. Output only the finished image; do not rewrite or explain this prompt.\n\nINPUT CHECK\nThis design requires clear facial photographs for three people: adult man left, child center, adult woman right. If missing, ask only for each missing person’s clear face photograph. For a single face, say: \"Please upload your clear face photo.\" Ask for position labels only when their assignment is unclear.\nAsk only for missing or unusable required photographs. A usable photograph shows a sufficiently large, sharp, well-lit, unobstructed face. If multiple people appear and the intended identity is ambiguous, ask only which person belongs to the missing role. A single group photo is acceptable if every required face is clear and the role mapping is unambiguous. Never infer a person's family relationship from facial appearance. No names, ages, dates, custom titles, numbers or other personalized text are needed for this design.\n\nThis prompt is completely self-contained. Never request an original design, reference image, template, scene, clothing image, background image or any other visual design reference. The uploaded photographs supply facial identity only. Their clothing, accessories, pose, lighting, framing and backgrounds must not control this composition. If required photographs are absent, stop after the missing-input request; do not invent identities or generate a preview.\n\nFACIAL IDENTITY — HIGHEST PRIORITY\nPreserve each uploaded person's recognizable face shape and proportions, forehead, natural hairline, eyebrows, eye and eyelid shapes and spacing, nose bridge/width/tip/nostrils, lips and mouth width, cheeks, jawline, chin, ears, natural complexion, apparent age, existing facial-hair pattern, and natural asymmetry. Do not beautify, reshape, slim, lighten, age, de-age, add facial hair or replace the face with an idealized model. Preserve a natural smile when present in the identity photograph; otherwise keep a relaxed closed mouth and do not invent visible teeth. Retain individual identity separately for each role and consistently across reflections, panels and repeated exposures. Do not average or exchange faces. Style hair as described only where compatible with the person's actual hairline and hair length; do not change identity to force a hair silhouette.\n\nRender the identity naturally within the prescribed head angle, body, lighting and medium. Match skin texture, perspective, shadow softness, contact shadows, exposure and color temperature across face, ears, neck and hands. There must be no pasted-on face, cutout seam, mask, mismatched skin or obvious face-swap effect. No earrings. Do not copy incidental accessories from the uploaded photograph.\n\nDESIGN SPECIFICATION\nCreate a wholesome square1:1 vintage family studio photograph of three people seated together: father left, mother right and preschool son between them. Father face x39%,y23%, hair top6%; mother face x65%,y29%, hair top14%; boy face x49%,y46%, hair top32%. Frame full heads through adult knees and lower legs cropped by bottom. All seated on one dark polished wood bench. Parents lean gently inward. Natural relaxed closed-mouth smiles, direct camera gaze, each a distinct face.\n\nFather wears a loose beige short-sleeve collared cotton shirt and beige trousers, fine weave and vertical folds. Mother wears an opaque cream sari printed with small muted brick-red roses and sage leaves, broad brick-red/gold patterned border, matching high-neck short-sleeve blouse, complete traditional coverage. Small bindi, fine gold necklace and bracelet, jasmine at back of tied hair, ears without jewelry. Child wears a brown/tan/cream muted-red plaid short-sleeve button shirt and matching full-length trousers. His hands loosely joined on his own lap. Father's hand rests gently beside child's knee, mother's hand beside child's joined hands. All limbs connected and naturally supported by the bench; natural child proportions.\n\nWarm ochre and umber painted backdrop, a blurred dark green plant at far-left, small visible portions of wooden bench along lower-left. Large soft front-left light, warm reflected fill, coherent face-to-neck skin and shadows. Fine grain, soft vintage lens, faded warm black levels, restrained golden palette. Subtle aged cream speckles at outer1–2% border only, no marks on faces. Normal portrait perspective, all faces in focus. One coherent family photograph with believable head/body scale. No text or watermark.\n\nFINAL CHECK BEFORE OUTPUT\nKeep the specified aspect ratio, subject count, subject scale, crop boundaries, pose, outfit, background arrangement, lighting and color treatment. All positions are approximate percentages of the full image, measured from the top-left. Viewer-left/right describe the image; anatomical left/right describe the person's body. Do not add captions, signatures, watermarks, borders or props unless explicitly specified above. Check fingers and limbs for plausible anatomy, identity consistency, and natural occlusion. Render only the finished image.\n\nRead more\nTips\nChatGPT\nFamily Portrait AI Prompt – Father, Mother & Daughter Cute Matching Pose\nFamily Heart Pose Studio Portrait\nMonochrome Family Embrace Portrait\nSage Watercolor Family Portrait\nCreative Family Peek Portrait\nElegant Elder Couple Formal Portrait\nFormal Four Person Family Portrait\nTraditional Kerala Family Portrait\nMother Son Watercolor Portrait\nRed Saree Formal Family Portrait\nVintage Seated Family Portrait\nClassic Black Family\nEmotional Black and White Father Daughter Family Portrait\nElegant Formal Family Studio Portrait\nBlack and White Family Love Heart Portrait\nTraditional South Indian Family Studio Portrait\nFour Generations Family Portrait – Black Studio Photography\nTraditional Indian Mother and Daughters Temple Portrait\nDiscover more\nEdit Photos\nPhoto\nPhotography",
-      "description": "@pickyprompts.in 的素材",
-      "recommendation_reason": "真实AI人物成品，创意参考：奶油色三口贴肩合照",
-      "content_nature": "unknown",
-      "suitability": "review",
-      "initial_screening": "unverified",
-      "screening_scope": "none",
-      "record_stage": "candidate",
-      "candidate_status": "pending",
-      "verification_notes": [
-        "AI属性待确认"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://pickyprompts.in/",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "亲子家庭",
-      "theme_tag": "亲子家庭写真",
-      "image_description": "奶油色三口贴肩合照",
-      "copy_title": "亲子家庭+亲子家庭写真+奶油色三口贴肩合照+图片+原",
-      "tags": {
-        "audience_tags": [
-          "亲子家庭"
-        ],
-        "theme_tags": [
-          "亲子家庭写真"
-        ]
-      },
-      "tag_source": "codex_handoff",
-      "tag_checked_at": null,
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": null,
-      "metric_snapshots": [],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/candidate_other_412b77aa0f48020ecdf7e852_0.webp",
-          "preview_status": "fetched",
           "result_status": "unknown",
           "visual_analysis": null
         }
