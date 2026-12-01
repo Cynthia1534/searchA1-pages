@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-25T03:38:21+00:00",
+  "generated_at": "2026-12-01T07:01:29+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,2492 @@
     ]
   },
   "export_stats": {
-    "formal": 1640,
+    "formal": 1680,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 1299,
+    "confirmed_duplicates_skipped": 1339,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:051f2067be0fabae75f0cdcf",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-making-heart-with-hands-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with curly black hair, a moustache and a short goatee in a white shirt, and a woman with long dark hair in a...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：蓝天下爱心手势",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝天下爱心手势",
+      "copy_title": "情侣+情侣写真+蓝天下爱心手势+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_051f2067be0fabae75f0cdcf_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:dc830b4f845c48cd1f17cae4",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-night-selfie-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with wavy black hair, a moustache and a short goatee in a white t-shirt holding the camera behind, and a woman...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：夜色俯拍前后合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "夜色俯拍前后合影",
+      "copy_title": "情侣+情侣写真+夜色俯拍前后合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_dc830b4f845c48cd1f17cae4_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4d606b61180ec2dd40bd64c1",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/golden-hour-rooftop-couple-portrait-93358490",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\":\"A young South Asian couple in their early twenties sitting close together on a rooftop at golden hour. The young man has wavy dark hair, thick...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：落日天台贴脸合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "落日天台贴脸合影",
+      "copy_title": "情侣+情侣写真+落日天台贴脸合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4d606b61180ec2dd40bd64c1_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e2077fe8ee61822777223da5",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/romantic-couple-portrait-24813292",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A WALK TO REMEMBER ❤️ @promptwala_shivam A vertical cinematic pre-wedding couple portrait, sweet nostalgic romantic mood, soft muted grade with indigo blue...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：河岸单车同行",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "河岸单车同行",
+      "copy_title": "情侣+情侣写真+河岸单车同行+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e2077fe8ee61822777223da5_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:5dbc1a747a3225218c47cba7",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/ultra-realistic-romantic-couple-portrait-88619373",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Ultra-realistic cinematic full-body portrait of a stylish young South Asian couple walking together at night against a dark, softly blurred background. The...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：黑金双人夜色漫步",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑金双人夜色漫步",
+      "copy_title": "情侣+情侣写真+黑金双人夜色漫步+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_5dbc1a747a3225218c47cba7_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:28d5962c1669db08131cc42b",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-cenematic-photography-69438399",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Ultra-photorealistic outdoor daytime cinematic couple portrait, vertical 3:4, same young man on right and same young woman on left, both preserve identity...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：台阶托腮双人写真",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "台阶托腮双人写真",
+      "copy_title": "情侣+情侣写真+台阶托腮双人写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_28d5962c1669db08131cc42b_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:26012bae3b3f0c78ebcd270a",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/the-couple-enjoying-for-the-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create a high-quality, close-up selfie (uploaded image)taken inside a car during daytime, featuring an Indian woman in the foreground and a man slightly...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：车内俏皮情侣自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "车内俏皮情侣自拍",
+      "copy_title": "情侣+情侣写真+车内俏皮情侣自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_26012bae3b3f0c78ebcd270a_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9e5f2cc70d55d7b701d155a5",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/emerald-love-romantic-south-asian-couple-at-golden-sunset",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic, cinematic romantic portrait of a young South Asian couple standing together beside a peaceful lakeside during a breathtaking...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：金色夕阳绿衣依偎",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金色夕阳绿衣依偎",
+      "copy_title": "情侣+情侣写真+金色夕阳绿衣依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9e5f2cc70d55d7b701d155a5_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f6a9b1cb3022c53a104d63e6",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/timeless-indian-couple-warm-aesthetic-portrait",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic cinematic portrait of a stylish young Indian couple posing together against a rustic beige textured wall. The woman has a...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：奶油色双人暖调肖像",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "奶油色双人暖调肖像",
+      "copy_title": "情侣+情侣写真+奶油色双人暖调肖像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f6a9b1cb3022c53a104d63e6_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:10f86b424444a60342248971",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/royal-blue-elegance-indian-couple-in-traditional-and-modern-style",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic cinematic portrait of a young Indian couple posing together in a beautiful outdoor garden surrounded by lush green trees and soft...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：宝蓝传统服饰合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "宝蓝传统服饰合影",
+      "copy_title": "情侣+情侣写真+宝蓝传统服饰合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_10f86b424444a60342248971_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:091f1e244f66222d29da15bc",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/emerald-elegance-beautiful-indian-couple-portrait",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic 8K cinematic portrait of a beautiful young Indian couple posing together on an elegant traditional veranda. The woman has a...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：祖母绿纱丽并肩",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "祖母绿纱丽并肩",
+      "copy_title": "情侣+情侣写真+祖母绿纱丽并肩+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_091f1e244f66222d29da15bc_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9b4f8b297b24adeb73ab0638",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/romantic-photoshoot-of-a-young-adult-couple-in-a-flower-garden-the-man-with-wavy-black-hair-and-light-beard-wearing-a-b",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Romantic photoshoot of a young adult couple in a flower garden. The man with wavy black hair and light beard wearing a black shirt with sleeves folded...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：玫瑰花园含笑对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "玫瑰花园含笑对望",
+      "copy_title": "情侣+情侣写真+玫瑰花园含笑对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9b4f8b297b24adeb73ab0638_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:02998f748a6cdbbf22c40bdf",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-portrait-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Ultra-detailed hyper-realistic outdoor cinematic couple portrait, vertical 3:4 portrait, featuring the exact same young man and exact same young woman from...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：黑白印花情侣街拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白印花情侣街拍",
+      "copy_title": "情侣+情侣写真+黑白印花情侣街拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_02998f748a6cdbbf22c40bdf_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:12ee30619f205c014e63deba",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/dreamy-snowy-photoshoot-of-a-young-couple-walking-on-a-snow-covered-path-girl-in-front-long-wavy-black-hair-soft-smi",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Dreamy snowy photoshoot of a young couple walking on a snow-covered path. Girl in front - long wavy black hair, soft smile with eyes closed, wearing a...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：雪地白裙回眸追随",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雪地白裙回眸追随",
+      "copy_title": "情侣+情侣写真+雪地白裙回眸追随+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_12ee30619f205c014e63deba_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:64b416a5dca807be7536986d",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-cinematic-photorealistic-full-body-portrait-of-a-romantic-couple",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A cinematic, photorealistic full-body portrait of a romantic couple standing on a rocky shoreline with turquoise ocean waves crashing behind them, water...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：雪花中长裙相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雪花中长裙相拥",
+      "copy_title": "情侣+情侣写真+雪花中长裙相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_64b416a5dca807be7536986d_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f48747c28e3280a08d9a93d0",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/create-a-romantic-save-the-date-wedding-invitation",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create a romantic Save-the-Date wedding invitation featuring a smiling South Asian couple in traditional attire centered on a soft cream background with...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：花边婚礼日期海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花边婚礼日期海报",
+      "copy_title": "情侣+情侣写真+花边婚礼日期海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f48747c28e3280a08d9a93d0_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:6d6d0225c8d9ea5b2928c587",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/romantic-indian-wedding-couple-portrait-royal-bedroom-golden-fairy-lights",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{ \"subject\": \"A romantic Indian wedding couple. The groom is the same person as the uploaded photo — uploaded photo ka face bilkul same rakho: thick wavy...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：金色灯帘新婚相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金色灯帘新婚相拥",
+      "copy_title": "情侣+情侣写真+金色灯帘新婚相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_6d6d0225c8d9ea5b2928c587_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:3fc8b7c002790f392c4c9a69",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/close-up-mid-shot-of-a-joyful-romantic-couple",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Close-up, mid-shot of a joyful romantic couple in a snowy alpine setting: a woman in a shimmering red saree with intricate sequin embroidery and matching...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：红衣雪地披纱相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红衣雪地披纱相拥",
+      "copy_title": "情侣+情侣写真+红衣雪地披纱相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_3fc8b7c002790f392c4c9a69_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4765dbab87d2878a031cf395",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/peace-sign-couple-selfie-red-traditional-outfit-bougainvillea-wall",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{ \"subject\": \"A young Indian couple in a playful tilted selfie. The woman is a young Indian woman with long dark brown wavy hair, deep brown almond eyes, a...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：三角梅下手势自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "三角梅下手势自拍",
+      "copy_title": "情侣+情侣写真+三角梅下手势自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4765dbab87d2878a031cf395_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c367bdf72cbcc6ebb681db67",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-beautiful-couple-festive-outdoor-walk-coral-saree-and-maroon-shirt",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{ \"subject\": \"A young South Asian couple walking side by side toward the camera, both shown nearly full-length. The woman is a slim young woman with medium...",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：珊瑚纱丽庭院漫步",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "unverified",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "珊瑚纱丽庭院漫步",
+      "copy_title": "情侣+情侣写真+珊瑚纱丽庭院漫步+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c367bdf72cbcc6ebb681db67_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DZsM27EF699",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DZsM27EF699/",
+      "creator": "da_statuz",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "540 likes, 236 comments - da_statuz on June 17, 2026: \"She🫰 Then. Now. Always. ❤️♾️\nComment “PROMPT” to get this ✨\".",
+      "description": "@da_statuz 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：河畔红纱丽牵手",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/da_statuz/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "河畔红纱丽牵手",
+      "copy_title": "情侣+情侣写真+河畔红纱丽牵手+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DZsM27EF699_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DeBUktkk5az",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DeBUktkk5az/",
+      "creator": "da_statuz",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "3,372 likes, 3,082 comments - da_statuz on October 2, 2026: \"Just you. just us ♾️🖤\nNeed the exact prompt? “PROMPT” 👇🖤\".",
+      "description": "@da_statuz 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：黑白前后贴肩特写",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/da_statuz/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白前后贴肩特写",
+      "copy_title": "情侣+情侣写真+黑白前后贴肩特写+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:29+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DeBUktkk5az_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DeE1mbnk8Tq",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DeE1mbnk8Tq/",
+      "creator": "da_statuz",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "389 likes, 134 comments - da_statuz on October 4, 2026: \"This close ❤️🥰\nNeed the exact prompt? “PROMPT” 👇🖤\".",
+      "description": "@da_statuz 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：黑白逆光鼻尖相依",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/da_statuz/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白逆光鼻尖相依",
+      "copy_title": "情侣+情侣写真+黑白逆光鼻尖相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DeE1mbnk8Tq_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DeyO183kys0",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DeyO183kys0/",
+      "creator": "da_statuz",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "320 likes, 100 comments - da_statuz on October 21, 2026: \"A smile meant for you. 🫰❣️\nThis visual story PROMPT want?, drop any COMMENT to get❤️‍🔥\".",
+      "description": "@da_statuz 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：复古列车窗边对望",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/da_statuz/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "复古列车窗边对望",
+      "copy_title": "情侣+情侣写真+复古列车窗边对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DeyO183kys0_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgSYYVIGC0p",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgSYYVIGC0p/",
+      "creator": "laxman_done_official",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "512 likes, 3 comments - laxman_done_official on November 28, 2026: \": Prompt 💫 Comment 🤔\n#trendingpost \n#ᴠɪʀᴀʟᴘᴏsᴛ \n#aiprompt \n#instagram\".",
+      "description": "@laxman_done_official 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：黑白回忆双重曝光",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/laxman_done_official/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白回忆双重曝光",
+      "copy_title": "情侣+情侣写真+黑白回忆双重曝光+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgSYYVIGC0p_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgUhy1dmDDT",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgUhy1dmDDT/",
+      "creator": "laxman_done_official",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "1,132 likes, 10 comments - laxman_done_official on November 29, 2026: \": Prompt 💫Comment 🤔\n#ᴠɪʀᴀʟᴘᴏsᴛ \n#aiprompt \n#instagram \n#trendingpost\".",
+      "description": "@laxman_done_official 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：神龛前红纱丽婚照",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/laxman_done_official/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "神龛前红纱丽婚照",
+      "copy_title": "情侣+情侣写真+神龛前红纱丽婚照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgUhy1dmDDT_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgVSFtkRbG1",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgVSFtkRbG1/",
+      "creator": "hepsi_chubbyqueen",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "1,522 likes, 6 comments - hepsi_chubbyqueen on November 29, 2026: \"தூரங்கள் நம்மைப் பிரித்தாலும், நீ தீண்டிய நினைவுகள் இன்னும் என்னை அணைத்துக் கொண்டே இருக்கின்றன.💋👩‍❤️‍👨💜🫂\n\n#picoftheday #explore #instalike #instagram #trending\".",
+      "description": "@hepsi_chubbyqueen 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：雨夜霓虹深情拥抱",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/hepsi_chubbyqueen/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雨夜霓虹深情拥抱",
+      "copy_title": "情侣+情侣写真+雨夜霓虹深情拥抱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgVSFtkRbG1_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgXnMe_GRjW",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgXnMe_GRjW/",
+      "creator": "hepsi_chubbyqueen",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "hepsi_chubbyqueen on November 30, 2026: \"TRENDING SIRU THODUTHALILE SONG RECREATION 💕🫂💜 \n\nDO Follow 👉 COMMENT 💭 LIKE 👍 and SHARE for More 💞 \n\nSWIPE till the END 🔚 for PROMPT 💕 ⏩💜\n\n#picoftheday #explore #instagram #instalike #trending\".",
+      "description": "@hepsi_chubbyqueen 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：花瓣床边怀中安睡",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/hepsi_chubbyqueen/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花瓣床边怀中安睡",
+      "copy_title": "情侣+情侣写真+花瓣床边怀中安睡+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgXnMe_GRjW_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgMJLO8iBud",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgMJLO8iBud/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "gb_creativeimages on November 25, 2026: \"Haldi prompt 🩷🩷🩷\".",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：金黄哈尔迪拥抱",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金黄哈尔迪拥抱",
+      "copy_title": "情侣+情侣写真+金黄哈尔迪拥抱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgMJLO8iBud_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dc08nEYkz2b",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dc08nEYkz2b/",
+      "creator": "da_statuz",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "4,387 likes, 6,741 comments - da_statuz on September 3, 2026: \"POV: ONE PROMPT turned a wedding moment into THIS. 🥹✨\n\nComment PROMPT to get this visual😍\".",
+      "description": "@da_statuz 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：落花婚礼额头轻吻",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/da_statuz/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "落花婚礼额头轻吻",
+      "copy_title": "情侣+情侣写真+落花婚礼额头轻吻+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dc08nEYkz2b_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DdJqWL6COvk",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DdJqWL6COvk/",
+      "creator": "da_statuz",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "837 likes, 654 comments - da_statuz on September 11, 2026: \"Caught in a love loop. ♾️\nComment “PROMPT” to get this ✨\".",
+      "description": "@da_statuz 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：花衬衫贴脸相依",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/da_statuz/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花衬衫贴脸相依",
+      "copy_title": "情侣+情侣写真+花衬衫贴脸相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DdJqWL6COvk_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dewld0BkyMF",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dewld0BkyMF/",
+      "creator": "da_statuz",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "776 likes, 359 comments - da_statuz on October 21, 2026: \"A love story in 3 frames. 🫶🏻❤️\n3 in 1 PROMPT..comment PROMPT to get✨\".",
+      "description": "@da_statuz 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：蓝纱丽耳畔亲吻",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/da_statuz/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝纱丽耳畔亲吻",
+      "copy_title": "情侣+情侣写真+蓝纱丽耳畔亲吻+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dewld0BkyMF_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DfPgEaCCK13",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DfPgEaCCK13/",
+      "creator": "shotiq_ai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "268 likes, 165 comments - shotiq_ai on November 2, 2026: \"You + my silly side. 🤭❣️\nComment “CUTE” 💌 to get this couple click recreated with YOUR image! 🫶✨\".",
+      "description": "@shotiq_ai 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：花间贴脸甜蜜合影",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/da_statuz/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花间贴脸甜蜜合影",
+      "copy_title": "情侣+情侣写真+花间贴脸甜蜜合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DfPgEaCCK13_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgSd-RxGtqL",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgSd-RxGtqL/",
+      "creator": "shotiq_ai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "248 likes, 150 comments - shotiq_ai on November 28, 2026: \"The way she looks at him 💙\nComment “LOVE” for the prompt🫰\".",
+      "description": "@shotiq_ai 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：暖光托脸深情对望",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/da_statuz/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "暖光托脸深情对望",
+      "copy_title": "情侣+情侣写真+暖光托脸深情对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgSd-RxGtqL_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgUIchHkkq_",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgUIchHkkq_/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "minushankar3117 on November 28, 2026: \"Two souls, one beautiful story… ❤️✨ Turn your favourite memories into a stunning personalised 2027 calendar! 🗓️💫 Create your own with AI and make every month unforgettable! 😍🔥 Save this prompt and try it now!\n\n#Calendar2027 #2027Calendar #AICalendar #AIPrompt #AIPhotoPrompt GeminiAI GeminiPrompt ChatGPTImages AICouplePortrait CoupleGoals PersonalisedCalendar CalendarDesign AICreation TrendingAI TamilReels\n\n2027 calendar AI prompt, calendar 2027 photo editing, personalised calendar AI, Gemini AI photo prompt, ChatGPT image prompt, couple calendar design, romantic couple calendar, pencil sketch couple portrait, AI calendar creation, full year calendar 2027, viral AI photo editing, trending Gemini prompts, Tamil AI prompts, creative AI photo ideas, realistic couple portrait, AI calendar poster, aesthetic calendar design, Instagram trending AI reels\".",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：双眼特写纪念日历",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "双眼特写纪念日历",
+      "copy_title": "情侣+情侣写真+双眼特写纪念日历+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgUIchHkkq__0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgSjH4sGjkq",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgSjH4sGjkq/",
+      "creator": "promptfyai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "promptfyai on November 28, 2026: \"Some love stories don't need words… just a look, a smile, and a thousand unspoken feelings. ❤️🌿✨\n\nPrompt Code: P-73102459 \n\n#couplegoals💑 #indiancouple #lovestory #romanticmoments #desilove #traditionallove #sareelover #goldenhourmagic #cinematicphotography #coupleportrait #forevertogether #soulmatevibes #loveintheair #aestheticphotography #promptfyai\".",
+      "description": "@promptfyai 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：林间树下相视而笑",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptfyai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "林间树下相视而笑",
+      "copy_title": "情侣+情侣写真+林间树下相视而笑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgSjH4sGjkq_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgOxKDdE_VK",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgOxKDdE_VK/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "gb_creativeimages on November 26, 2026: \"💕 Drop a ❤️ if you believe in forever!\n\n#WeddingVibes #SouthIndianWedding #TamilWedding #BrideAndGroom #WeddingPortrait\n\n[ CoupleGoals TraditionalWedding IndianBride IndianGroom WeddingElegance ForeverTogether WeddingInspiration LoveAndTradition CherryBlossomLove DreamWedding WeddingPhotography InstaWedding ExplorePage ViralReels TrendingNow]\".",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：樱花花墙南印婚礼",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "樱花花墙南印婚礼",
+      "copy_title": "情侣+情侣写真+樱花花墙南印婚礼+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgOxKDdE_VK_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgRRuIpk4Y-",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgRRuIpk4Y-/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "gb_creativeimages on November 27, 2026: \"When love meets art, magic happens! 🎨🌹\n\n❤️ Tag your favourite person!\n💜 Share this with someone who deserves a beautiful love story.\n🌸 Save this post for your next AI portrait inspiration!\n\nWould you choose PURPLE or PINK for your dream couple portrait? 👇\n\n#AIPortrait #AICouplePortrait #AIArt #AIArtwork #WatercolorArt\n\n PurpleAesthetic RoseArt CoupleGoals LoveStory RomanticPortrait DigitalArt AIPhotoEditing AIPrompt InstagramArt ViralReels\".",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：紫玫瑰环绕双人写真",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "紫玫瑰环绕双人写真",
+      "copy_title": "情侣+情侣写真+紫玫瑰环绕双人写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgRRuIpk4Y-_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgT9-3zE0dC",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgT9-3zE0dC/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "gb_creativeimages on November 28, 2026: \"Would you use this aesthetic for your couple portrait? 👀\n\nSave this post for your next AI couple portrait idea & share it with your favourite person. ❤️\n\n#AICouplePortrait #AIPrompt #AIArt #AIPhotography #AIImageGeneration\n\n[ CouplePortrait AIArtCommunity DigitalArt AIPhotoEditing CreativeAI GeminiAI AIArtPrompt CoupleGoals MotorcycleCouple WatercolorArt VectorArt AIPortraits PromptEngineering InstagramAI GBCreatimages]\".",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：水墨飞溅摩托同游",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "水墨飞溅摩托同游",
+      "copy_title": "情侣+情侣写真+水墨飞溅摩托同游+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgT9-3zE0dC_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgZC2HWE-rL",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgZC2HWE-rL/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "gb_creativeimages on November 30, 2026: \"Want to turn your favourite couple picture into this beautiful AI watercolor artwork? \n\n❤️ Tag your favourite person\n✨ Save this for your dream couple portrait\n💞 Share with someone who loves romantic art!\n\n[AI couple portrait, romantic watercolor art, couple illustration, AI photo editing, love portrait, digital painting, personalized couple art AIPhotoEditing CoupleGoals DigitalArt LoveStory TrendingArt InstagramArt]\n\n#AICouplePortrait #CoupleArt #AIArt #WatercolorPortrait #RomanticPortrait\".",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：水彩暖光双人依偎",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "unverified",
+      "screening_scope": "none",
+      "record_stage": "formal",
+      "verification_notes": [
+        "内容信息待核实"
+      ],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "水彩暖光双人依偎",
+      "copy_title": "情侣+情侣写真+水彩暖光双人依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T07:00:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgZC2HWE-rL_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:f1c34f6c65a2961f86b8594d",
       "platform": "other",
