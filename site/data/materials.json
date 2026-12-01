@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T08:40:56+00:00",
+  "generated_at": "2026-12-01T09:42:45+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,1812 @@
     ]
   },
   "export_stats": {
-    "formal": 1710,
+    "formal": 1740,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 1369,
+    "confirmed_duplicates_skipped": 1399,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:735469df57ee6f75290876ff",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/cinematic-south-indian-marriage-photo-prompt",
+      "creator": "promptbird.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic cinematic South Indian Marriage photograph",
+      "description": "@promptbird.in 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：金色宫门婚礼回眸",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金色宫门婚礼回眸",
+      "copy_title": "情侣+情侣写真+金色宫门婚礼回眸+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_735469df57ee6f75290876ff_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:6af500d230d05e87aba8a256",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/authentic-indian-wedding-photograph-prompt",
+      "creator": "promptbird.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic, emotionally authentic Indian wedding photograph",
+      "description": "@promptbird.in 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：亲友见证新婚花环",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "亲友见证新婚花环",
+      "copy_title": "情侣+情侣写真+亲友见证新婚花环+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_6af500d230d05e87aba8a256_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:38d7508741fafb40fd5e4266",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/wedding-countdown-prompt-for-chatgpt",
+      "creator": "promptbird.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create a luxury Indian wedding countdown poster with a romantic sepia couple portrait, rose-pink number 5 and a royal palace lakeside wedding photograph.",
+      "description": "@promptbird.in 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：宫殿婚礼倒数五天",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "宫殿婚礼倒数五天",
+      "copy_title": "情侣+情侣写真+宫殿婚礼倒数五天+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_38d7508741fafb40fd5e4266_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0770f7a04703050c83b159f9",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/double-exposure-indian-couple-ai-photo-prompt",
+      "creator": "promptbird.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an artistic double-exposure portrait with a monochrome male portrait and a graceful Indian woman in an ivory saree with golden highlights.",
+      "description": "@promptbird.in 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：黑白与金光双重曝光",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白与金光双重曝光",
+      "copy_title": "情侣+情侣写真+黑白与金光双重曝光+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0770f7a04703050c83b159f9_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e5c53f79f1a9f7371bb92a62",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/together-is-my-favourite-place-romantic-couple-vibes",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic, premium-quality romantic couple bedroom selfie portrait in vertical 9:16 aspect ratio, inspired by the reference image.\n\nSTRICT FACE IDENTITY LOCK – MOST IMPORTANT:\n\nUse the uploaded male photo as the PRIMARY and STRICT FACE IDENTITY REFERENCE for the male subject. Use the uploaded female photo as the PRIMARY and STRICT FACE IDENTITY REFERENCE for the female subject.\n\nPreserve BOTH original faces exactly as they are. Do not change, modify, beautify, replace, or redesign either face.\n\nMaintain original face shape, forehead, natural hairline, eyebrows, eyes, nose, lips, cheeks, jawline, chin, ears, natural skin tone, skin texture, facial hair (for male), and all unique facial characteristics.\n\nBoth people must look exactly like their uploaded reference photos. No AI-generated replacement faces, no face swapping, no artificial beauty filters, and no facial distortion.\n\nMALE MODEL:\nA handsome young Indian man sitting comfortably on the bedroom floor in a relaxed pose. He is wearing a stylish fitted black full-sleeve Henley T-shirt and blue denim jeans. A premium wristwatch is visible on his left wrist. He has naturally voluminous, slightly wavy hair, maintaining his original hairstyle and facial identity.\n\nHe holds a modern lavender-colored smartphone in his right hand, taking a casual selfie. His face is clearly visible, looking directly toward the camera with a natural, confident expression.\n\nFEMALE MODEL:\nA beautiful young Indian woman sitting closely behind the man on the bed, wearing a simple elegant black sleeveless top. Her long, natural dark hair falls beautifully over her shoulders. She gently leans forward, resting one hand naturally on the man's shoulder and chest area. Her other hand is relaxed.\n\nHer face is clearly visible, looking directly into the camera with a soft, romantic expression. Preserve her original face and natural skin complexion.\n\nPOSE AND COMPOSITION:\nRecreate the reference image's exact couple arrangement, body positioning, camera angle, and framing. The man sits in front with one leg comfortably folded and the other knee slightly raised. The woman sits behind him, leaning affectionately toward him. Keep their body proportions natural and realistic.\n\nBACKGROUND AND LIGHTING:\nA beautiful modern bedroom with a bed, dark floral-patterned bedsheet, pink illuminated wall, and elegant brown curtains. Use soft pink and magenta ambient lighting throughout the room. Create a romantic, cozy bedroom atmosphere.\n\nPHOTOGRAPHY STYLE:\nUltra-realistic professional smartphone photography, natural human skin texture, realistic hands and fingers, accurate anatomy, detailed clothing fabric, cinematic pink lighting, balanced exposure, sharp facial details, premium Instagram aesthetic, natural shadows, 4K HD quality.\n\nFINAL REQUIREMENTS:\n\n- Both original faces must remain 100% recognizable and unchanged.\n- Both faces must be clearly visible.\n- Keep the reference pose and bedroom background.\n- Maintain natural Indian skin tones. Do not make skin excessively white.\n- No extra fingers, distorted hands, duplicate body parts, or artificial facial features.\n- No cartoon effect, no painting effect, no plastic skin.\n- Vertical portrait 9:16, high-resolution, photorealistic output.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：紫红灯光镜前相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "紫红灯光镜前相依",
+      "copy_title": "情侣+情侣写真+紫红灯光镜前相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e5c53f79f1a9f7371bb92a62_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c741d17526c4295b19707da5",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-beautiful-bond-traditional-couple-aesthetic",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic 4K UHD cinematic couple fashion portrait in vertical 9:16 ratio. A stylish young Indian couple standing close together against a beautiful warm beige textured wall, creating a natural, elegant and romantic atmosphere.\n\nFACE IDENTITY PRESERVATION – HIGHEST PRIORITY: Use the uploaded male and female face reference photos as their exact identity references. Both faces must remain 100% identical and naturally recognizable. Preserve their original face shapes, forehead, eyebrows, eyes, nose, lips, jawlines, chin, natural skin tones, hairstyles and all unique facial features. Do not replace, alter, beautify or generate different faces. Keep both individuals looking exactly like their respective reference photos.\n\nMALE OUTFIT: The man wears a premium dark chocolate-brown oversized full-sleeve button-down shirt with the top buttons casually open and sleeves rolled up, light blue relaxed-fit baggy jeans, clean white sneakers and a stylish silver wristwatch.\n\nFEMALE OUTFIT: The woman wears an elegant ivory-white traditional Indian embroidered kurta with matching straight-fit trousers, delicate brown floral embroidery around the neckline, sleeves and hem, paired with a beautiful dark chocolate-brown embroidered dupatta draped over one arm. White sneakers complete the outfit.\n\nPOSE AND COMPOSITION: Recreate the exact reference pose. The man stands on the left side, leaning casually against the wall with both hands inside his front pockets and legs crossed naturally. The woman stands close beside him on the right, holding her dupatta gently with both hands. Both are looking into each other's eyes with soft, natural expressions. Maintain the same body positions, distance and full-body framing.\n\nBACKGROUND AND LIGHTING: Warm beige textured wall with beautiful natural tree-leaf shadows falling diagonally across it. Soft golden natural daylight, subtle cinematic shadows, warm neutral color grading and a clean minimal outdoor setting.\n\nProfessional DSLR couple photography, realistic skin texture, detailed fabric embroidery, natural body proportions, premium editorial fashion photography, sharp facial details, soft cinematic atmosphere and ultra-realistic 4K quality.\n\nMaintain the exact reference composition, outfits, poses, background, lighting and overall aesthetic. No face changes, no extra fingers, no distorted hands, no artificial skin, no cartoon effects.\n\nAspect Ratio: 9:16 | Quality: Ultra-realistic 4K UHD",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：斑驳光影双人漫步",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "斑驳光影双人漫步",
+      "copy_title": "情侣+情侣写真+斑驳光影双人漫步+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c741d17526c4295b19707da5_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:723308b4bcfec9a72d20fc5e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/south-indian-wedding-couple",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic cinematic South Indian Hindu wedding couple portrait recreating the provided reference image as closely as possible in composition, standing couple pose, facial expressions, heart-shaped hand gesture, traditional red-and-gold wedding attire, long white jasmine-and-rose garlands, antique-gold jewelry, bridal mehendi, sacred forehead threads, warm golden wedding lighting, floral mandap background, shallow depth of field, camera perspective and joyful newlywed atmosphere. Compose the photograph natively in a strict 4:5 Instagram post aspect ratio, exactly 1080 × 1350 pixels, without cropping from another format. Show a newlywed South Indian bride and groom in an extremely intimate candid wedding moment, photographed in a very tight close-up. Position the groom on the left side of the frame and the bride on the right, with their faces turned directly toward one another. Show the bride and groom standing closely side by side, their heads gently leaning toward each other, with both smiling.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：婚礼花环爱心手势",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "婚礼花环爱心手势",
+      "copy_title": "情侣+情侣写真+婚礼花环爱心手势+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_723308b4bcfec9a72d20fc5e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:74f9c31bd9993c3f25a010e2",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-seeing-in-eyes-to-eyes",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A romantic portrait of a young adult South Asian couple standing close together, framed from the waist up against a plain warm beige wall. The man is positioned on the left, with medium-brown skin, thick tousled black hair, a light mustache and beard, and a gentle smile as he looks down at the woman. He wears a black button-up shirt, light trousers, and a dark wristwatch; one arm rests around her while his other hand tenderly rests atop her head. The woman stands on the right, with medium-brown skin and long dark hair, gazing up at him with a soft, affectionate smile. She wears small earrings and a flowing ivory traditional outfit with delicate pastel floral details, and lightly holds his shirt near his chest. Their bodies lean toward one another in an intimate, relaxed pose. A vertical composition leaves generous empty space above them; soft, even natural light, muted colors, and a clean uncluttered background create a warm, tender, understated photographic atmosphere.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：素墙前抚发对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "素墙前抚发对望",
+      "copy_title": "情侣+情侣写真+素墙前抚发对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_74f9c31bd9993c3f25a010e2_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0b455bc30c326e061e68657e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-beautiful-couple",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "A young South Asian couple walks side by side toward the camera in a festive outdoor setting, both shown nearly full-length. On the left, a slim woman with medium-brown skin, dark eyes, and long black hair adorned with a thick white jasmine garland wears gold earrings, bangles, and a vivid coral-orange sari with a patterned red-and-white skirt and gold trim. She holds one hand near her chest and gathers the sari at her waist, her expression composed and serious. On the right, a young man with medium-brown skin, short wavy black hair, and a neatly trimmed beard wears a deep maroon shirt and a white dhoti with a narrow colored border; he walks with a relaxed expression, lifting its edge slightly. Behind them, warm strings of lights, decorative draped fabric, and steps create a celebratory venue. The couple fills the foreground, framed in a vertical composition with softly blurred architectural details behind them. Bright, diffused light, rich colors, and a polished cinematic realism create a festive, romantic atmosphere.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：庆典灯下传统服饰同行",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "庆典灯下传统服饰同行",
+      "copy_title": "情侣+情侣写真+庆典灯下传统服饰同行+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0b455bc30c326e061e68657e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:360cf0e65fe47738e0a7301c",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/traditional-indian-couple-mirror-selfie",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Style & Composition:\nA candid, intimate medium-length vertical mirror selfie of a young South Asian couple in their early 20s, dressed in traditional Indian attire. Captured from the waist up with a natural, unedited smartphone camera aesthetic, the image features soft, warm indoor lighting, crisp details, and authentic skin textures against a clean, minimalist background. Subjects & Pose:The Woman: Positioned in the foreground with her back mostly to the mirror, she stands close to the man with her head turned in a soft side profile, smiling gently as she looks toward him. Her dark hair is styled in a messy, textured low bun with loose, wispy tendrils framing her face and neck. She wears ornate traditional jhumka earrings, a delicate gold chain, and a tiny nose stud, with natural makeup and a deep berry-red lip tint. The Man: Standing directly behind and facing her, he looks toward his phone screen in the mirror with a calm, confident expression. He has thick, voluminous messy dark wavy hair, a light mustache and goatee, and wears dark-tinted rectangular sunglasses with a gold bridge. His right arm is wrapped affectionately around her lower back/waist, while his left hand is raised to hold a dark grey/black triple-lens smartphone to take the selfie. He wears a gold ring on his left ring finger and a black smartwatch on his left wrist. Outfits:The Woman: She wears a graceful white saree adorned with intricate black floral prints and a detailed patterned border, draped over her left shoulder. She pairs it with a fitted black half-sleeve blouse featuring a deep U-shaped back, delicate white-and-silver floral embroidery along the neckline and sleeve hems, and a thin black tie-up dori across the upper back finished with hanging beaded tassels (latkans). The Man: He wears a traditional Indian kurta in a rich, textured deep maroon and rust-red tone, accented with earthy olive-green patterned fabric on the sleeves, which are casually rolled up to his forearms. Setting & Background:\nThe couple stands in front of a plain, smooth warm-beige indoor wall with no distractions. Soft, warm overhead lighting illuminates the scene, casting gentle highlights on their hair, jewelry, and the rich textures of their traditional outfits.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：黑白纱丽镜前相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白纱丽镜前相依",
+      "copy_title": "情侣+情侣写真+黑白纱丽镜前相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_360cf0e65fe47738e0a7301c_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9b31532a1aa480ee132cff74",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/sky-high-couple-selfie",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\":\"A young Indian couple under a bright sky. The man is a young Indian man in his early 20s with long wavy black hair reaching the neck at the back, thick eyebrows, brown eyes, a thick moustache and a trimmed beard, and warm medium skin tone. The woman is a young Indian woman with shoulder-length wavy brown hair, deep brown almond eyes, full pink lips, soft sculpted features, a small bindi, and warm medium skin tone.\",\"clothing\":\"Both wear plain white shirts. Both wear black oval sunglasses.\",\"pose\":\"A low-angle couple selfie: the man leans in from the top right, the woman pouts playfully at the camera from below, both looking into the lens.\",\"environment\":\"A bright blue sky filled with fluffy white clouds, shot from a low angle so the sky fills the whole background.\",\"photography\":\"Photorealistic daylight selfie photography, crisp detail, bright natural sunlight, vertical framing, shot on a smartphone.\",\"visual_style\":\"Fresh airy daylight photography, vivid blue sky, realistic skin texture, high detail.\",\"negative_prompt\":\"blurry, distorted face, extra fingers, cartoon, painting, illustration, deformed hands, bad anatomy, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：蓝天白衣墨镜自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝天白衣墨镜自拍",
+      "copy_title": "情侣+情侣写真+蓝天白衣墨镜自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9b31532a1aa480ee132cff74_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ebcae941cc27dd17e992b4fe",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/gym-couple-mirror-selfie-in-black-nike",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\":\"A young Indian couple in a gym. The man is a young Indian man in his early 20s with long wavy black hair reaching the neck at the back, thick eyebrows, brown eyes, a thick moustache and a trimmed beard, and warm medium skin tone. The woman is a young Indian woman with long wavy dark brown hair, deep brown almond eyes, full lips, soft sculpted features, a small bindi, and warm medium skin tone.\",\"clothing\":\"The man wears a fitted black Nike t-shirt. The woman wears a black Nike zip-up training jacket.\",\"pose\":\"A vertical two-panel collage. Top panel: the man takes a mirror selfie, one hand running through his hair, wearing clear-frame sunglasses. Bottom panel: the woman takes a mirror selfie holding a black smartphone, one hand in her hair, wearing matching clear-frame sunglasses.\",\"environment\":\"A dark modern gym interior with large mirrors, black walls and soft ceiling lights behind them.\",\"photography\":\"Photorealistic mirror selfie photography, sharp detail, natural indoor lighting, vertical 9:16 framing, shot on a smartphone front camera look.\",\"visual_style\":\"Cinematic gym photography, dark moody tones with crisp highlights, realistic skin texture, high detail.\",\"negative_prompt\":\"blurry, distorted face, extra fingers, cartoon, painting, illustration, deformed hands, bad anatomy, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：黑衣健身房双格拼贴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑衣健身房双格拼贴",
+      "copy_title": "情侣+情侣写真+黑衣健身房双格拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ebcae941cc27dd17e992b4fe_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:d6eb1bcb9d2feb16bc6374a1",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-with-red-roses-at-night-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with wavy black hair, a moustache and a short goatee, and a woman with long wavy dark brown hair\", \"clothing\": \"Man in a dark shirt, woman in an elegant dark outfit\", \"pose\": \"Standing close together at night, holding a bouquet of red roses, looking at the camera with soft smiles\", \"environment\": \"Night setting with warm golden lights and soft bokeh in the background\", \"photography\": \"Shot on a DSLR with an 85mm lens, shallow depth of field, warm romantic night light\", \"visual_style\": \"Cinematic, photorealistic, romantic and premium\", \"negative_prompt\": \"cartoon, illustration, painting, blurry, distorted face, extra fingers, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：夜色红玫瑰情绪对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "夜色红玫瑰情绪对望",
+      "copy_title": "情侣+情侣写真+夜色红玫瑰情绪对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_d6eb1bcb9d2feb16bc6374a1_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:5567f0bc8e39334b722f50a6",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/under-the-blue-sky-couple-portrait",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\":\"A young Indian couple smiling at each other. The man is a young Indian man in his early 20s with curly wavy black hair, thick eyebrows, brown eyes, a thick moustache and a trimmed beard, and warm medium skin tone. The woman is a young Indian woman with long dark brown hair, deep brown almond eyes, a bright smile, soft sculpted features, a small bindi, and warm medium skin tone.\",\"clothing\":\"The woman wears a green embroidered traditional outfit with red and gold floral patterns and a matching dupatta. The man wears a light beige linen shirt.\",\"pose\":\"A low-angle shot of the couple standing close together, both smiling and looking at each other, the woman leaning slightly toward the man.\",\"environment\":\"Outdoors under a bright blue sky with scattered white clouds, natural daylight.\",\"photography\":\"Photorealistic low-angle portrait photography, sharp detail, bright natural sunlight, vertical framing.\",\"visual_style\":\"Cinematic outdoor couple photography, vivid sky, warm natural colours, realistic skin texture, high detail.\",\"negative_prompt\":\"blurry, distorted face, extra fingers, cartoon, painting, illustration, deformed hands, bad anatomy, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：蓝天下低角度相望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝天下低角度相望",
+      "copy_title": "情侣+情侣写真+蓝天下低角度相望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_5567f0bc8e39334b722f50a6_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:d72b03c09427c4051396dbe7",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/romantic-photo-79743156",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic 4K romantic couple portrait. A beautiful young Indian woman with long, thick, wavy black hair, wearing a pink floral sleeveless dress, smiling naturally at the camera. A handsome young Indian man with thick, stylish black hair, wearing a navy blue T-shirt, standing closely behind her with his face gently leaning near her cheek, looking at her lovingly. Soft romantic atmosphere, beautiful white flowers blurred in the foreground, clean bright white background, natural soft daylight, cinematic photography, realistic skin texture, professional DSLR portrait, shallow depth of field, 85mm lens, high detail, 9:16 vertical composition. Preserve the exact facial identity of both reference photos.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：花前粉裙耳畔依偎",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花前粉裙耳畔依偎",
+      "copy_title": "情侣+情侣写真+花前粉裙耳畔依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_d72b03c09427c4051396dbe7_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:fc699ec9c854b783f9e44f89",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-lying-on-grass-by-the-lake-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with wavy black hair, a moustache and a short goatee, and a woman with long wavy dark brown hair\", \"clothing\": \"Man in a casual shirt, woman in a light dress\", \"pose\": \"Lying together on green grass by a lake, heads close, looking up at the camera with relaxed smiles\", \"environment\": \"Lush green grass, calm lake water and soft daylight in the background\", \"photography\": \"Shot on a DSLR with a 50mm lens, natural daylight, soft tones, sharp focus on the couple\", \"visual_style\": \"Cinematic, photorealistic, dreamy and romantic\", \"negative_prompt\": \"cartoon, illustration, painting, blurry, distorted face, extra fingers, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：庭院花影礼服合照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "庭院花影礼服合照",
+      "copy_title": "情侣+情侣写真+庭院花影礼服合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_fc699ec9c854b783f9e44f89_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:b3409682aa9f825a539ae954",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-by-the-window-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with wavy black hair, a moustache and a short goatee in a white shirt, and a woman with long wavy dark brown hair and a small bindi peeking from behind his shoulder\", \"clothing\": \"Man in a white shirt, woman in a light traditional outfit\", \"pose\": \"Standing by a window, the man in front and the woman peeking from behind his shoulder, both looking at the camera\", \"environment\": \"Bright window light with sheer curtains and soft daylight\", \"photography\": \"Shot on a DSLR with a 50mm lens, soft window light, shallow depth of field\", \"visual_style\": \"Cinematic, photorealistic, soft and romantic couple portrait\", \"negative_prompt\": \"cartoon, illustration, painting, blurry, distorted face, extra fingers, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：窗边白衬衫电影合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "窗边白衬衫电影合影",
+      "copy_title": "情侣+情侣写真+窗边白衬衫电影合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_b3409682aa9f825a539ae954_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a3aada185c56d602890dcd4e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-at-sunset-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with wavy black hair, a moustache and a short goatee in a black shirt, and a woman with long wavy dark brown hair in a white dress with a blue floral print\", \"clothing\": \"Man in a black shirt, woman in a white dress with blue floral print\", \"pose\": \"Sitting together at sunset, the woman resting her head on the man's shoulder, both looking at the camera with soft smiles\", \"environment\": \"Golden-orange sunset sky with soft clouds in the background\", \"photography\": \"Shot on a DSLR with an 85mm lens, warm golden hour light, shallow depth of field\", \"visual_style\": \"Cinematic, photorealistic, dreamy romantic golden hour portrait\", \"negative_prompt\": \"cartoon, illustration, painting, blurry, distorted face, extra fingers, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：落日山间双人相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "落日山间双人相依",
+      "copy_title": "情侣+情侣写真+落日山间双人相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a3aada185c56d602890dcd4e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:36cc1510d7f53eb132cd8b6e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-against-white-brick-wall-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with wavy black hair, a moustache and a short goatee in a black shirt, and a woman with long wavy dark brown hair in a white top\", \"clothing\": \"Man in a black shirt, woman in a white top\", \"pose\": \"Standing close against a white brick wall, the man leaning toward the woman and holding her collar gently, both looking at the camera\", \"environment\": \"White painted brick wall in soft daylight\", \"photography\": \"Shot on a DSLR with a 50mm lens, shallow depth of field, soft natural light\", \"visual_style\": \"Cinematic, photorealistic, romantic couple portrait\", \"negative_prompt\": \"cartoon, illustration, painting, blurry, distorted face, extra fingers, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：黑白衣角牵手对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白衣角牵手对望",
+      "copy_title": "情侣+情侣写真+黑白衣角牵手对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_36cc1510d7f53eb132cd8b6e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:91384630d46f47c8fc8c6689",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-selfie-with-sunglasses-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with wavy black hair, a moustache and a short goatee wearing rectangular dark sunglasses and a white shirt, and a woman with long wavy dark brown hair peeking from behind his shoulder\", \"clothing\": \"Man in a white shirt, woman in a light casual top\", \"pose\": \"Close selfie together, the man in front and the woman peeking from behind his shoulder, both smiling at the camera\", \"environment\": \"Bright daylight outdoors with a soft blurred background\", \"photography\": \"Shot on a smartphone selfie camera, natural daylight, sharp focus on the couple\", \"visual_style\": \"Cinematic, photorealistic, warm and candid couple portrait\", \"negative_prompt\": \"cartoon, illustration, painting, blurry, distorted face, extra fingers, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：白衬衫前后贴肩",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "白衬衫前后贴肩",
+      "copy_title": "情侣+情侣写真+白衬衫前后贴肩+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_91384630d46f47c8fc8c6689_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e1515203f509ff6dbd619a9a",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-lying-on-bed-two-panel-collage-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with wavy black hair, a moustache and a short goatee, and a woman with long wavy dark brown hair\", \"clothing\": \"Man in a casual t-shirt, woman in a light top\", \"pose\": \"Two-panel vertical collage of the couple lying together on a bed: top panel the woman looks at the camera while the man lies upside down, bottom panel she smiles with her eyes closed\", \"environment\": \"Cozy bedroom with soft warm light and bedsheets\", \"photography\": \"Shot on a DSLR with a 50mm lens, soft warm indoor light, shallow depth of field\", \"visual_style\": \"Cinematic, photorealistic, soft and intimate couple portrait collage\", \"negative_prompt\": \"cartoon, illustration, painting, blurry, distorted face, extra fingers, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：枕边依偎双格拼贴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "枕边依偎双格拼贴",
+      "copy_title": "情侣+情侣写真+枕边依偎双格拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e1515203f509ff6dbd619a9a_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0b0f59bda2bb5cdb5aefb5dc",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/couple-peace-sign-selfie-cinematic-photography",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\": \"A young Indian couple — a man with curly black hair, a moustache and a short goatee wearing glasses and doing a peace sign, and a woman with long wavy brown hair smiling beside him\", \"clothing\": \"Man in a casual shirt, woman in a light casual top\", \"pose\": \"Selfie together under a blue sky, the man making a peace sign with his fingers, the woman smiling beside him\", \"environment\": \"Bright blue sky with soft clouds in the background\", \"photography\": \"Shot on a smartphone selfie camera, natural daylight, sharp focus on the couple\", \"visual_style\": \"Cinematic, photorealistic, cheerful and candid couple portrait\", \"negative_prompt\": \"cartoon, illustration, painting, blurry, distorted face, extra fingers, low quality, watermark, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：蓝天下眼镜手势合照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝天下眼镜手势合照",
+      "copy_title": "情侣+情侣写真+蓝天下眼镜手势合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0b0f59bda2bb5cdb5aefb5dc_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:52693ac37c7ba061720e347f",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/night-couple-selfie-in-traditional-wear",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "{\"subject\":\"A young South Asian couple in a close night selfie: a young woman with long dark wavy hair and a young man with thick wavy dark hair, a light moustache and a light patchy beard, leaning their heads close together\",\"clothing\":\"The woman wears a dark embellished outfit with large gold jhumka earrings with pearl drops and a thin gold chain; the man wears a brown embroidered kurta with gold paisley and floral patterns and small decorative buttons\",\"pose\":\"Selfie framing, heads tilted toward each other cheek to cheek, the woman pouting playfully at the camera with her eyes open, the man smiling softly beside her\",\"environment\":\"Outdoors at night under green tree leaves, warm golden light on their faces, soft string lights glowing in the dark background\",\"photography\":\"Vertical selfie-style portrait, phone camera look, warm night lighting, natural skin texture, sharp focus on both faces, softly blurred leafy background\",\"visual_style\":\"Photorealistic candid night selfie, warm festive glow, real-photo look, natural colours\",\"negative_prompt\":\"cartoon, illustration, painting, CGI, AI-looking skin, plastic skin, distorted faces, extra fingers, blurry faces, watermark, logo, text\"}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：夜色传统服饰俏皮自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "夜色传统服饰俏皮自拍",
+      "copy_title": "情侣+情侣写真+夜色传统服饰俏皮自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_52693ac37c7ba061720e347f_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1e404810fb20791f4d2ea883",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/timeless-together-romantic-pencil-sketch-couple-portrait",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Create an ultra-realistic, highly detailed black-and-white graphite pencil sketch portrait of a young South Asian couple sitting closely together in a relaxed, affectionate pose. The woman has a completely unique facial identity, expressive dark eyes, natural eyebrows, soft facial features, and long, thick, slightly wavy dark hair. She wears a white puff-sleeve blouse, relaxed vintage denim jeans, classic white sneakers, dangling earrings, a pendant necklace, metallic bangles, and a wristwatch. Beside her sits a young South Asian man with a distinct facial identity, thick curly dark hair, a neatly trimmed beard, expressive eyes, and a gentle smile. He wears a dark textured button-down shirt with rolled-up sleeves, denim jeans, white sneakers, and a classic wristwatch. Both sit comfortably on the floor with bent knees, leaning naturally toward each other. The man gently rests one arm around the woman's shoulders while both look toward the camera. Render the entire scene as a premium hand-drawn graphite pencil sketch with realistic pencil strokes, fine cross-hatching, delicate facial shading, intricate hair textures, detailed clothing folds, smooth grayscale transitions, a softly shaded charcoal-gray background, subtle diagonal pencil textures, natural anatomy, soft diffused lighting, museum-quality fine-art composition, ultra-detailed 8K resolution, vertical 2:3 framing, no text, no watermark.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：石墨素描相拥而坐",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "石墨素描相拥而坐",
+      "copy_title": "情侣+情侣写真+石墨素描相拥而坐+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1e404810fb20791f4d2ea883_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgXzCdvGoPQ",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgXzCdvGoPQ/",
+      "creator": "promptkalai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Follow and comment \"PROMPT\" ✅📲",
+      "description": "@promptkalai 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：旧信札双人回忆拼贴",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptkalai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "旧信札双人回忆拼贴",
+      "copy_title": "情侣+情侣写真+旧信札双人回忆拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgXzCdvGoPQ_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Df4wD-TIzEi",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Df4wD-TIzEi/",
+      "creator": "risingstar_hritik",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Tera Hoon Jaan Le.......🫂❣️🥰\n\nSwipe left for \"Gemini\"prompts)\n@risingstar_hritik\n\nJust take a screenshot, copy with the help of google lens and see the Gemini magic.\n\nNote:👉 Proper Prompt Mere Telegram and Broadcast Channel pe Milega Friends ❤️ Channel ka Link Bio me hai 🥰 🤗 \n\nFollow me to see more magic 🪄 ✨ \n@risingstar_hritik \n\nSteps:\n1👉Open Gemini and Login\n2👉Upload a clear picture\n3👉Use the prompts mentioned in the post\n\nNOTE:- If You Like This Post Don't Forget Like,Comment, Share & Mention In Your Story\n\n#explorepage #viralpost #coupleshoot #sweetdreams #lovelife",
+      "description": "@risingstar_hritik 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：红纱丽俏皮双人互动",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/risingstar_hritik/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红纱丽俏皮双人互动",
+      "copy_title": "情侣+情侣写真+红纱丽俏皮双人互动+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Df4wD-TIzEi_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgFsoakowL0",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgFsoakowL0/",
+      "creator": "risingstar_hritik",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "रात 🌃को गांव में गर्लफ्रेंड❣️से मिलने जाने का अंजाम...😅😲🐕\n\nप्यार में जान जोखिम में डालना इसे ही कहते हैं....\nभाई लोग! किस-किस के साथ ऐसा हुआ है? जल्दी कमेंट में बताओ!\n\nSwipe left for \"Gemini\"prompts)\n@risingstar_hritik\n\nJust take a screenshot, copy with the help of google lens and see the Gemini magic.\n\nNote:👉 Proper Prompt Mere Telegram and Broadcast Channel pe Milega Friends ❤️ Channel ka Link Bio me hai 🥰 🤗 \n\nFollow me to see more magic 🪄 ✨ \n@risingstar_hritik \n\nSteps:\n1👉Open Gemini and Login\n2👉Upload a clear picture\n3👉Use the prompts mentioned in the post\n\nNOTE:- If You Like This Post Don't Forget Like,Comment, Share & Mention In Your Story\n\n#explorepage #viralpost #funnyposts #secretlove #comedyvideos",
+      "description": "@risingstar_hritik 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：夜色阳台牵手救场",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/risingstar_hritik/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "夜色阳台牵手救场",
+      "copy_title": "情侣+情侣写真+夜色阳台牵手救场+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgFsoakowL0_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgXs1ZnI778",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgXs1ZnI778/",
+      "creator": "risingstar_hritik",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "💓❣️🥹\n\nFollow me to see more magic 🪄 ✨ \n@risingstar_hritik\n\nNote:👉 Proper Prompt Mere Telegram and Broadcast Channel pe Milega Friends ❤️ Channel ka Link Bio me hai 🥰 🤗 \n\nNOTE:- If You Like This Post Don't Forget Like, Comment, Share & Mention In Your Story.\n\n#explorepage #viralpost #coupleshoot #swaraj #tractor",
+      "description": "@risingstar_hritik 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：田间拖拉机浪漫相遇",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/risingstar_hritik/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "田间拖拉机浪漫相遇",
+      "copy_title": "情侣+情侣写真+田间拖拉机浪漫相遇+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgXs1ZnI778_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgWZIrjIHNC",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgWZIrjIHNC/",
+      "creator": "promptgallery.ig",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "When an olive-green saree meets a crisp white veshti—pure South Indian vintage romance! ✨🌿\n\n#chatgpt #prompt #couplegoals #southindianwedding #aitrends\n\n[south indian couple aesthetic, couple ai photo editing, olive green saree look, traditional veshti outfit, viral instagram couple trend, gemini ai photo prompt, candid romantic portrait, kerala traditional wear, pre wedding photoshoot ideas, celebrity couple ai edit]",
+      "description": "@promptgallery.ig 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：青绿纱丽树下相依",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptgallery.ig/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "青绿纱丽树下相依",
+      "copy_title": "情侣+情侣写真+青绿纱丽树下相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgWZIrjIHNC_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgY-9-3iB_F",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgY-9-3iB_F/",
+      "creator": "promptgallery.ig",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-01",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-01",
+      "caption": "Step into timeless South Indian bridal elegance where intricate gold temple jewelry meets vibrant magenta silk.\n\n#SouthIndianBridal #TempleJewellery #SilkSareeStyle #IndianWeddingVibes #BridalGoals\n\n[South Indian bridal look, traditional silk saree, gold temple jewelry, magenta bridal saree, jasmine hair gajra, mehndi bridal hands, wedding portrait inspiration, Indian bridal fashion, vaddanam gold belt, festive ethnic wear]",
+      "description": "@promptgallery.ig 的创意素材",
+      "recommendation_reason": "真实情侣AI成品，创意参考：玫红纱丽金饰婚照",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptgallery.ig/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "玫红纱丽金饰婚照",
+      "copy_title": "情侣+情侣写真+玫红纱丽金饰婚照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-01T09:41:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgY-9-3iB_F_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:bedc90b89e68cf4e7afa4583",
       "platform": "other",
