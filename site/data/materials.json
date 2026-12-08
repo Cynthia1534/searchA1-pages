@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T23:37:20+00:00",
+  "generated_at": "2026-12-08T02:26:37+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,792 @@
     ]
   },
   "export_stats": {
-    "formal": 1800,
+    "formal": 1813,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 1459,
+    "confirmed_duplicates_skipped": 1472,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "facebook:1345903937597544",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/eppashk/videos/1345903937597544/",
+      "creator": "Eppash K Sangma",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": 10.005,
+      "last_collected_at": "2026-12-07",
+      "caption": null,
+      "description": "@Eppash K Sangma 的创意素材",
+      "recommendation_reason": "作者名下平台 AI 内容标签；播放后画面变化（蓝色灵魂升起后消失、女子伸手），连续动态、竖屏、写实、纱丽着装体面；FLAG：死亡/来世敏感主题——女子跪于亡夫身旁、其发光蓝色灵魂升起，需敏感性复核，非本身失败",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/eppashk/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "other_ai_video",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "新品类探索",
+      "image_description": "月夜蓝光灵魂升起",
+      "copy_title": "情侣+新品类探索+月夜蓝光灵魂升起+视频+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "新品类探索"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:59+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "video_cover",
+          "preview": "assets/facebook_1345903937597544_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:1070293759090852",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/sbcreatesofficial/posts/1070293759090852/",
+      "creator": "SB Creates",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-07",
+      "caption": null,
+      "description": "@SB Creates 的创意素材",
+      "recommendation_reason": "平台标记 AI 内容＋#AIEditing #geminiprompt＋作者置顶评论完整 Gemini 生成提示词；已放大查看原图：Munnar 茶园金色时刻，男士指日落、女士玫红纱丽，恰好 2 人，无不雅；地点显示印度·喀拉拉邦·Munnar；URL 说明：原帖为 permalink.php 形式（story_fbid＋页面 id），此处按 Facebook 自身等价形式改写为 /100083307139386/posts/pfbid... 以满足导入器规范，Codex 请确认可打开",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/sbcreatesofficial/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "茶园夕阳指向远方",
+      "copy_title": "情侣+情侣写真+茶园夕阳指向远方+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:59+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/facebook_1070293759090852_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dd0VDfayMN1",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dd0VDfayMN1/",
+      "creator": "insta__king_300",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-07",
+      "caption": "♡1M ❍50K ⎙20K ⌲10K\n.\n.\n.@insta__king_300 \n.\n#ai #photo #trending #instagood #photography\n.\n PROMPT 🫵👇 insta King📸🌍\n\"Ultra-realistic cinematic photo of a young couple flying like superheroes above a lush green mountain valley at golden sunset. The boy in a white shirt, grey jeans and white sneakers sits on the girl's back, while the girl wears a black shirt, blue jeans and white sneakers, arms stretched forward. Dramatic sunset sky, realistic faces, natural lighting, detailed landscape, DSLR quality, 4K, vertical portrait.\" less",
+      "description": "@insta__king_300 的创意素材",
+      "recommendation_reason": "平台 AI content 标签＋文案完整提示词；嵌入页渲染：女子粉色 kurta 双臂张开超人式飞行、男子骑在其背上，恰好 2 人，蓝天绿树背景，着装体面、无近吻；注：实拍为白天蓝天，与提示词金色日落山谷/黑衫蓝牛仔裤描述不符",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/insta__king_300/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "新品类探索",
+      "image_description": "情侣背负空中飞行",
+      "copy_title": "情侣+新品类探索+情侣背负空中飞行+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "新品类探索"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:59+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dd0VDfayMN1_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Db3CGqXitbb",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/reel/Db3CGqXitbb/",
+      "creator": "itz.bs.bhanuu19",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": 8.033991,
+      "last_collected_at": "2026-12-07",
+      "caption": "Love emotional scene ❤️ 😍 \n#reel #ᴠɪʀᴀʟᴘᴏsᴛ #ai #instagood #explore",
+      "description": "@itz.bs.bhanuu19 的创意素材",
+      "recommendation_reason": "平台 AI content 标签＋#ai；播放中画面由雨夜对视推进至额头相贴、紧紧拥抱，连续运动确认；女子红色传统服装、男子皮夹克，写实、体面、无接吻",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/itz.bs.bhanuu19/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "other_ai_video",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雨街红衣情侣相拥",
+      "copy_title": "情侣+情侣写真+雨街红衣情侣相拥+视频+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:59+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "video_cover",
+          "preview": "assets/instagram_Db3CGqXitbb_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DfRSbBUT1oY",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/reel/DfRSbBUT1oY/",
+      "creator": "mithileshdeewaua",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": 10.091,
+      "last_collected_at": "2026-12-07",
+      "caption": null,
+      "description": "@mithileshdeewaua 的创意素材",
+      "recommendation_reason": "平台 AI content 标签；幽灵新娘特写切至双手相触特写，连续运动确认；写实电影感，无血腥，体面",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/mithileshdeewaua/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "other_ai_video",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "新品类探索",
+      "image_description": "迷雾丧尸婚礼牵手",
+      "copy_title": "情侣+新品类探索+迷雾丧尸婚礼牵手+视频+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "新品类探索"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:59+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "video_cover",
+          "preview": "assets/instagram_DfRSbBUT1oY_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Df_moDWH8Eb",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Df_moDWH8Eb/",
+      "creator": "itsprinceram",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-07",
+      "caption": "Swipe left for \"Gemini\" prompts) @itsprinceram\n\n📲Just take a screenshot, copy with the help of google lens and see the Gemini magic💎✨\n\n🚀Follow me for see more magic 🎩💫\n\nSteps:👇\n\n1.Open Gemini and Login\n\n2.Upload a clear picture\n\n3.Use the prompts mentioned in the post\n\nWarning This image is made for entertainment purposes only, please No one takes it seriously\n\n📌NOTE:- If You Like This Post Don't Forget Like, Comment, Share & Mention In Your Story\n.\n.\n#WinterVibes #BonfireNights #AestheticPhotography #MensFashion #InstagramReels",
+      "description": "@itsprinceram 的创意素材",
+      "recommendation_reason": "Swipe left for Gemini prompts＋文案 Use the prompts mentioned in the post，第 2/4/6 张为完整 Gemini 提示词；6 张轮播冬夜篝火情侣；FLAG：提示词分享/引流（截图＋Google Lens、Follow me）；第 1 张为单人男士非情侣；第 5 张男士手轻搭女士颈部（提示词称 playfully，女士笑着握住其手腕，未见近吻/透视/露背）",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/itsprinceram/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "冬夜篝火并肩取暖",
+      "copy_title": "情侣+情侣写真+冬夜篝火并肩取暖+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:59+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Df_moDWH8Eb_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:29907308372289235",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/yogendra.rajput.47909/videos/29907308372289235/",
+      "creator": "Yogendra Rajput",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": 12.11941,
+      "last_collected_at": "2026-12-07",
+      "caption": null,
+      "description": "@Yogendra Rajput 的创意素材",
+      "recommendation_reason": "作者名旁平台 AI 内容标签；文案 Car fire vfx effect；黑皮夹克男子单人夜走高速路，身后跑车爆炸成火球，连续运动；FLAG：生成工具未具名，仅 AI 标签＋VFX 文案，未见 Hailuo/MiniMax；发现端 H3 说法在页面上未证实",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/yogendra.rajput.47909/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "other_ai_video",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "耍帅",
+      "image_description": "跑车爆炸冷酷前行",
+      "copy_title": "单人男性+耍帅+跑车爆炸冷酷前行+视频+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "耍帅"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:58+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "video_cover",
+          "preview": "assets/facebook_29907308372289235_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:2215726372620697",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/groups/1400964070763602/posts/2215726372620697/",
+      "creator": "Resmi Rechu",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": 11.423991,
+      "last_collected_at": "2026-12-07",
+      "caption": null,
+      "description": "@Resmi Rechu 的创意素材",
+      "recommendation_reason": "画面顶部 CapCut Ai 水印；花色纱丽雨夜独舞，连续播放至 0:09/0:11；FLAG：飘动纱丽披肩为薄纱/半透明质地、腰部隐约透肤，但上衣不透明、背面有遮盖、无露背低胸、非性化构图（边界项，复核保留）",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/groups/1400964070763602/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "human_ai_dance_video",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "舞蹈",
+      "image_description": "雨夜花纱丽旋转舞",
+      "copy_title": "单人女性+舞蹈+雨夜花纱丽旋转舞+视频+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "舞蹈"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:58+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "video_cover",
+          "preview": "assets/facebook_2215726372620697_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dee0Sn2nSrv",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dee0Sn2nSrv/",
+      "creator": "k.r.a.khushboo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-07",
+      "caption": null,
+      "description": "@k.r.a.khushboo 的创意素材",
+      "recommendation_reason": "平台 AI 标签；轮播 2 张均已查看：绿金蛇女神、黑金蛇女神，眼镜蛇、传统服饰，单人得体",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/k.r.a.khushboo/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "新品类探索",
+      "image_description": "金蛇相伴女神写真",
+      "copy_title": "单人女性+新品类探索+金蛇相伴女神写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "新品类探索"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:58+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dee0Sn2nSrv_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DYmpRr5zX1x",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DYmpRr5zX1x/",
+      "creator": "mirdarima",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-07",
+      "caption": null,
+      "description": "@mirdarima 的创意素材",
+      "recommendation_reason": "平台 AI 标签；镜前自拍女子＋至少 5 个同人 AI 迷你娃娃，方形；FLAG：同 idx 14，主角疑似真实照片",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/mirdarima/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "新品类探索",
+      "image_description": "镜前黑衣迷你分身",
+      "copy_title": "单人女性+新品类探索+镜前黑衣迷你分身+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "新品类探索"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:58+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DYmpRr5zX1x_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DYoTjSEoMxX",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DYoTjSEoMxX/",
+      "creator": "anjana.dwivedi",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-07",
+      "caption": "Clone pic❤️❤️❤️\n.\n.\n.\n. \n#aiart \n#photo \n#clone \n#exploremore \n#explorepage",
+      "description": "@anjana.dwivedi 的创意素材",
+      "recommendation_reason": "平台 AI 标签；紫纱丽女子坐长椅＋4-5 个同人 AI 迷你娃娃；FLAG：主角疑似真实照片，AI 部分为迷你复制体",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/anjana.dwivedi/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "新品类探索",
+      "image_description": "紫裙台阶迷你分身",
+      "copy_title": "单人女性+新品类探索+紫裙台阶迷你分身+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "新品类探索"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:58+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DYoTjSEoMxX_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DYU4dVkz6aT",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DYU4dVkz6aT/",
+      "creator": "gautam_hi_bolte",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-07",
+      "caption": null,
+      "description": "@gautam_hi_bolte 的创意素材",
+      "recommendation_reason": "平台 AI 标签；单名成年男性＋同人迷你复制体（红帽、芥黄锚纹衫、作坊）；迷你体为同一人，不计第二人；地点 Kanpur",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gautam_hi_bolte/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "新品类探索",
+      "image_description": "红帽黄衫工坊分身",
+      "copy_title": "单人男性+新品类探索+红帽黄衫工坊分身+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "新品类探索"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:58+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DYU4dVkz6aT_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DbXXVQYhuqO",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DbXXVQYhuqO/",
+      "creator": "crazy_kalpna_90",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-07",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-07",
+      "caption": "🥰😽😽",
+      "description": "@crazy_kalpna_90 的创意素材",
+      "recommendation_reason": "© Meta AI 水印已放大核实；黑纱丽强背光光晕，单人得体",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/crazy_kalpna_90/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "黑纱丽逆光光环写真",
+      "copy_title": "单人女性+单人写真+黑纱丽逆光光环写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-08T02:23:58+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DbXXVQYhuqO_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:90b7474a735d2349eefa212f",
       "platform": "other",
