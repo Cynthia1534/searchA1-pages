@@ -116,7 +116,7 @@ const postURL = item => {
       : item.platform === 'other' ? [url.hostname] : ['tiktok.com','www.tiktok.com'];
     const path = item.platform === 'instagram'
       ? /^\/(?:[A-Za-z0-9._]+\/)?(?:p|reel)\/[A-Za-z0-9_-]+\/?$/
-      : item.platform === 'facebook' ? /^(?:\/reel\/\d+|\/[A-Za-z0-9._-]+\/(?:posts|videos)\/(?:pfbid[A-Za-z0-9]+|\d+)|\/groups\/\d+\/(?:posts|permalink)\/\d+)\/?$/
+      : item.platform === 'facebook' ? /^(?:\/reel\/\d+|\/[A-Za-z0-9._-]+\/(?:posts|videos)\/(?:pfbid[A-Za-z0-9]+|\d+)|\/groups\/[A-Za-z0-9][A-Za-z0-9._-]*\/(?:posts|permalink)\/[1-9]\d*)\/?$/
       : item.platform === 'threads' ? /^\/@[A-Za-z0-9._]+\/post\/[A-Za-z0-9_-]+\/?$/
       : item.platform === 'other' ? (url.hostname.replace(/^www\./,'')==='snapchat.com'
         ? /^\/@[A-Za-z0-9._-]+\/spotlight\/[A-Za-z0-9_-]+\/?$/
