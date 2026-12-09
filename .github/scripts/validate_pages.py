@@ -43,7 +43,7 @@ def valid_post_url(platform, value):
             return False
         if platform == 'other' and post.hostname == 'pickyprompts.in':
             return (not post.query and not post.fragment and re.fullmatch(
-                r'/prompt/general/(?:family|couples)/[a-z0-9]+(?:-[a-z0-9]+)*/?', post.path) is not None)
+                r'/prompt/general/(?:family|couples|birthday|girls|posters|wedding-anniversary)/[a-z0-9]+(?:-[a-z0-9]+)*/?', post.path) is not None)
         if platform == 'other' and post.hostname in {'hixa.in', 'www.hixa.in'}:
             return (not post.query and not post.fragment and re.fullmatch(
                 r'/prompt/[a-z0-9]+(?:-[a-z0-9]+)*/?', post.path) is not None)
