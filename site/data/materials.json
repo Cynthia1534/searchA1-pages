@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T09:16:57+00:00",
+  "generated_at": "2026-12-09T10:44:31+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,9 +25,9 @@
     ]
   },
   "export_stats": {
-    "formal": 1863,
+    "formal": 1911,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 1522,
+    "confirmed_duplicates_skipped": 1570,
     "suspected_duplicates_included": 1
   },
   "materials": [
@@ -3025,6 +3025,2886 @@
           "position": 0,
           "kind": "image",
           "preview": "assets/instagram_DgiCDc2JQ-s_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:Db7PoTiiDZd",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@ashadkhan433/post/Db7PoTiiDZd",
+      "creator": "ashadkhan433",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "portrait of a young couple on a tropical beach at dusk. Man maroon T-shirt with white cursive heart design, distressed white jeans, brown belt, and dark sneakers, gently resting his arm on the woman’s shoulder. Woman  earrings, green-beaded choker, red embroidered saree, . Calm turquoise ocean, fairy-lit tropical hut, vibrant pink/magenta/orange bougainvillea, and glowing crescent moon in a deep blue twilight sky. Cinematic lighting, ultra-realistic details, 8K.",
+      "description": "@ashadkhan433 的创意素材",
+      "recommendation_reason": "暮色海滩+三角梅+弯月小屋",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@ashadkhan433",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "月下花径红纱丽",
+      "copy_title": "情侣+情侣写真+月下花径红纱丽+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:12+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_Db7PoTiiDZd_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:931809332939296",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/sbcreatesofficial/posts/931809332939296/",
+      "creator": "SB Creates",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Create This Beautiful Couple Photo With Google Gemini | Prompt Given Below 👇\n\n\"HD portrait of a young couple. The man wears a olive green plaid shirt open over a black t-shirt with black pants, while...",
+      "description": "@SB Creates 的创意素材",
+      "recommendation_reason": "彩蝶印花纱丽+蝴蝶拼图角标",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/sbcreatesofficial/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花纱丽暖光合照",
+      "copy_title": "情侣+情侣写真+花纱丽暖光合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:12+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/facebook_931809332939296_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DUQWysBk2xs",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@bittu_ki_tech/post/DUQWysBk2xs",
+      "creator": "bittu_ki_tech",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "GEMINI prompt 😍\nIndian couple in yellow-red silk saree and beige kurta sitting affectionately on a stone terrace beside a pillar at dusk, smiling, with a blurred South Indian temple gopuram in the background, soft cinematic lighting, romantic traditional portrait. Use my pictures as a reference. 200% faes  8k ultra HD Cinematic",
+      "description": "@bittu_ki_tech 的创意素材",
+      "recommendation_reason": "三图轮播同模特多构图,日落石台",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@bittu_ki_tech",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金纱丽庙前石台",
+      "copy_title": "情侣+情侣写真+金纱丽庙前石台+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:12+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DUQWysBk2xs_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:1143097335143827",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/sbcreatesofficial/posts/1143097335143827/",
+      "creator": "SB Creates",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Romantic Couple Photo PROMPT 👇🔥 \n\n#AIEditing \n#couplephotography \n#romanticphoto \n#geminiprompt \n#sbcreates",
+      "description": "@SB Creates 的创意素材",
+      "recommendation_reason": "男方轻触女方发丝,奶油光斑",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/sbcreatesofficial/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "灰粉纱丽温柔依偎",
+      "copy_title": "情侣+情侣写真+灰粉纱丽温柔依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:12+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/facebook_1143097335143827_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DgnAleQGJGI",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@bittu_ki_tech/post/DgnAleQGJGI",
+      "creator": "bittu_ki_tech",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "IN YOUR SILENCE, I FOUND HOME 🏡💛 @hey_for_ai Create a vertical 2:3 cinematic realistic romantic portrait of a married adult couple.",
+      "description": "@bittu_ki_tech 的创意素材",
+      "recommendation_reason": "暗背景金光+英文情话字幕海报感",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@bittu_ki_tech",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金色暖光闭眼相拥",
+      "copy_title": "情侣+情侣写真+金色暖光闭眼相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:12+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DgnAleQGJGI_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DZh-bxFj3mA",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DZh-bxFj3mA/",
+      "creator": "simpleytofficials",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Haan tu hain tu😘❤️🔥❣️\n.\n.\n#haantuhaintu #coupleimage #geminiprompt #couplelove #explorepage",
+      "description": "@simpleytofficials 的创意素材",
+      "recommendation_reason": "蓝调窗边/夜咖啡/黑底特写多构图",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/simpleytofficials/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "玻璃幕墙粉纱丽",
+      "copy_title": "情侣+情侣写真+玻璃幕墙粉纱丽+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:12+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DZh-bxFj3mA_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DgcxjNYjf99",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@ansariarbaj5184/post/DgcxjNYjf99",
+      "creator": "ansariarbaj5184",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "❄️ Snow Winter Couple Moment ❄️ With My Sweet Firand 🥰 @santhosh_shiva11 💙🩷🖤 Create an ultra-realistic, romantic winter couple photograph in a beautiful snowy location in Manali, Himachal Pradesh. A young Indian couple standing very close to each other, sharing a sweet romantic moment while looking into each other's eyes with loving smiles. Woman's Appearance: She is wearing a beautiful pink knitted woolen beanie with a fluffy pom-pom, a navy-blue soft winter coat, and a pink scarf.",
+      "description": "@ansariarbaj5184 的创意素材",
+      "recommendation_reason": "粉色针织帽围巾+雪松山景",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@ansariarbaj5184",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "粉帽雪地相望",
+      "copy_title": "情侣+情侣写真+粉帽雪地相望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:12+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DgcxjNYjf99_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DQMNmn5EtbT",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DQMNmn5EtbT/",
+      "creator": "manisenkuttuvan",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Prompt in the pinned comment 📌 \n\n#coupleshoot #coupleportrait #trendingreels #gemini #googlegemini #nanobanana #ai #aiดันคลิป \n\nALL PROMPTS IN WHATSAPP AND TELEGRAM CHANNELS. LINK IN BIO 🔗 \n\nPrompt 1\nA cheerful Indian couple(keep the faces identical to the uploaded image, with no alteration or morphing) stands casually in front of a vintage cream-colored car on a quiet residential street. The woman wears a pastel green linen saree with a subtle silver border, draped in a neat Nivi style over a white half-sleeve blouse. Her hair is tied in a low bun with a side parting, and she wears small stud earrings, gold chain, gold bangles, and sandals. She smiles warmly, looking to the camera, holding her saree pallu gracefully. The man beside her wears a geometric-patterned cotton shirt in earthy orange, blue, and beige tones, paired with charcoal-grey jeans and brown sandals. He has sunglasses, a wristwatch, and laughs naturally while leaning slightly toward her with one hand on his hip. They stand under soft, golden-hour sunlight filtering through green leaves above, casting warm highlights and mild shadows on the faded wall and car behind. The mood is relaxed and candid, with a nostalgic, everyday Indian vibe. Shot at eye level in a full-body frame, with moderate depth of field to slightly blur the background and focus on the couple. Warm colour tone, natural lighting, and balanced composition centred on the pair.\n\nRemaining prompts in comment section below 👇",
+      "description": "@manisenkuttuvan 的创意素材",
+      "recommendation_reason": "踏板车/老爷车/旧巴士三场景怀旧",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/manisenkuttuvan/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "绿纱丽复古车并肩",
+      "copy_title": "情侣+情侣写真+绿纱丽复古车并肩+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:12+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DQMNmn5EtbT_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DbFbLlaiL9Z",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@rav_iranjan95/post/DbFbLlaiL9Z",
+      "creator": "rav_iranjan95",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "A realistic couple portrait, a young South Indian man and woman sitting @im_kochu_bubblie together on traditional temple steps. The woman is wearing a traditional Kerala Kasavu saree with a red blouse and a golden border, her hair adorned with white jasmine flowers (gajra), and delicate mehndi designs on her hands. The man has curly dark hair and is wearing an off-white cotton kurta with a matching traditional mundu (dhoti) featuring a gold border.",
+      "description": "@rav_iranjan95 的创意素材",
+      "recommendation_reason": "石阶+铜钟+Nataraja像+孔雀羽",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@rav_iranjan95",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "寺庙台阶闭眼依偎",
+      "copy_title": "情侣+情侣写真+寺庙台阶闭眼依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:12+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DbFbLlaiL9Z_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DRqz0BHkfJe",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DRqz0BHkfJe/",
+      "creator": "ajuu_d07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "When love feels carefree and the feeling turns royal Just us… living in our own little world.🌍❤️🫶\n\n#CoupleGoals #IndianCouple #RomanticCouple #LuxuryPortrait #CinematicPortrait #8KPortrait #BackCameraSelfie #PalaceShoot #RoyalVibes #DesiCouple #IndianFashionStyle #KundanJewelry #BlackVelvetKurta #MensFashionIndia #StylishCouple #RomanticVibes #PremiumLook #SoftBokeh #InstaCouple #ViralPhoto",
+      "description": "@ajuu_d07 的创意素材",
+      "recommendation_reason": "宫殿镜面皇室风；首图真实性需核验",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/ajuu_d07/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "宫殿黑衣对镜合照",
+      "copy_title": "情侣+情侣写真+宫殿黑衣对镜合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DRqz0BHkfJe_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DgsDfzzFcap",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@ansariarbaj5184/post/DgsDfzzFcap",
+      "creator": "ansariarbaj5184",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "💞 Kerala Traditional Couple Moment 💞 With My Sweet Firand 🥰 @santhosh_shiva11 💛💚💜 Create an ultra-realistic, beautiful South Indian traditional couple portrait in a lush green outdoor garden. Woman's Appearance: A beautiful South Indian woman wearing a traditional golden-yellow silk saree with a rich dark emerald-green and antique-gold border. A matching dark green blouse with elegant golden embroidery and three-quarter sleeves.",
+      "description": "@ansariarbaj5184 的创意素材",
+      "recommendation_reason": "金黄绿边纱丽+茉莉花,花园阳光",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@ansariarbaj5184",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "林间绿纱丽相拥",
+      "copy_title": "情侣+情侣写真+林间绿纱丽相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DgsDfzzFcap_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DgedH4Dj2TA",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@santhosh_shiva11/post/DgedH4Dj2TA",
+      "creator": "santhosh_shiva11",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "How a simple friendship turned into the most unexpected winter chapter. 💙🤍 With my dearest friend @_t__s__k_ \n\nPrompt @santhosh_shiva11 : A vertical 9:16 ultra-realistic candid portrait of a young Indian couple seated side-by-side on a rustic wooden log in a serene, snow-covered forest during gentle snowfall.",
+      "description": "@santhosh_shiva11 的创意素材",
+      "recommendation_reason": "雪地原木+同色蓝装+毛毯,额头相抵",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@santhosh_shiva11",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雪地蓝衣额头相抵",
+      "copy_title": "情侣+情侣写真+雪地蓝衣额头相抵+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DgedH4Dj2TA_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DgrQs91k1JB",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@official_shivam_jii/post/DgrQs91k1JB",
+      "creator": "official_shivam_jii",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "LOVING DECEMBER♥️✨\n Created by: @promptwala_shivam | @aicanvas_x \n📸 AI PHOTO PROMPT 👇 👇 \nA cinematic, romantic portrait of a young Indian couple riding a vintage black bicycle down a wet, misty, curving road. The man is pedaling from behind, dressed in traditional Uttar Pradesh/Bihar style: a crisp white cotton Kurta Pyjama, layered with a stylish deep maroon Nehru jacket (Sadri), and traditional brown leather mojaris.",
+      "description": "@official_shivam_jii 的创意素材",
+      "recommendation_reason": "复古单车+提灯+雾路,LOVING DECEMBER海报字",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@official_shivam_jii",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "薄雾自行车相依",
+      "copy_title": "情侣+情侣写真+薄雾自行车相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DgrQs91k1JB_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DVuU5XoiOGO",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@ashadkhan433/post/DVuU5XoiOGO",
+      "creator": "ashadkhan433",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Realistic of a beautiful young South Asian couple standing close together in light rain, romantic mood, soft natural lighting, blurred green nature background (bokeh). The woman has fair skin, long wet dark brown hair over one shoulder, natural makeup with red lipstick, wearing an elegant dark green sari with a gold border. The man has stylish black hair, light stubble, wearing a dark green sweater and black jeans with aviator sunglasses. They are standing side-by-side holding hands,",
+      "description": "@ashadkhan433 的创意素材",
+      "recommendation_reason": "同色系绿装+细雨对称构图",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@ashadkhan433",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "细雨绿纱丽相依",
+      "copy_title": "情侣+情侣写真+细雨绿纱丽相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DVuU5XoiOGO_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:Dgo4dGCpa55",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@sanjana_samyukta/post/Dgo4dGCpa55",
+      "creator": "sanjana_samyukta",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "🥰Golden Hour Traditional Joy🥰\n(Couple Prompt)\n💛🤎💛\n{With My Kannu Kutty @arunrishikesh}\nPrompt👉🏻 Photorealistic soft warm outdoor wedding DSLR editorial portrait, close-up head and shoulders of a young South Indian couple, cheek to cheek, both laughing and looking directly into camera, joyful romantic mood.",
+      "description": "@sanjana_samyukta 的创意素材",
+      "recommendation_reason": "贴脸大笑特写,水天金色背景",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@sanjana_samyukta",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金纱丽婚礼笑容合照",
+      "copy_title": "情侣+情侣写真+金纱丽婚礼笑容合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_Dgo4dGCpa55_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DdJf7ajkknZ",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DdJf7ajkknZ/",
+      "creator": "mrrajput_sk",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Comment ( bullet ) | Picture Swipe left side ⬅️ for prompt 📌)\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#bullet #punjabivibes #trend #viralpost #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+      "description": "@mrrajput_sk 的创意素材",
+      "recommendation_reason": "机车金色时刻三构图",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/mrrajput_sk/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "粉裙黑衣摩托情侣",
+      "copy_title": "情侣+情侣写真+粉裙黑衣摩托情侣+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DdJf7ajkknZ_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DYgSV20DwxA",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DYgSV20DwxA/",
+      "creator": "aryacreations_x01",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "New gemini prompt ☺️\n.\n.\n#gemini #geminipro #geminiai #nanobananaai #photoedits edits editors aiedits trending trend explorepage",
+      "description": "@aryacreations_x01 的创意素材",
+      "recommendation_reason": "护栏绿野多姿势；广告末页风险",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/aryacreations_x01/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "山路护栏并肩",
+      "copy_title": "情侣+情侣写真+山路护栏并肩+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DYgSV20DwxA_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DbfN4FNkSM8",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DbfN4FNkSM8/",
+      "creator": "m7x__ae",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "( @m7x__ae ) Ai Prompt Venum Na Follow Pannitu Comment Pannunga Guys 😽🤍..!!\nIntha Maari Editing Venum Na ( 8778394864 ) \nIntha Number Iku Contact Pannunga Guys 🙌🏻🪄",
+      "description": "@m7x__ae 的创意素材",
+      "recommendation_reason": "女方为男方点额的仪式动作；提示词封面风险",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/m7x__ae/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "寺庙抬手整理头发",
+      "copy_title": "情侣+情侣写真+寺庙抬手整理头发+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DbfN4FNkSM8_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DYBkR97ET2W",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DYBkR97ET2W/",
+      "creator": "m7x__ae",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": ">> 🎀🩷🪄 -  Dm For Editz ( @m7x__ae ) Intha Prompt Venum Na Follow Pannitu Dm Pannunga Guys 😩🫴🏻✨👀",
+      "description": "@m7x__ae 的创意素材",
+      "recommendation_reason": "同色系粉装+运动机车",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/m7x__ae/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "粉衣摩托门前对望",
+      "copy_title": "情侣+情侣写真+粉衣摩托门前对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DYBkR97ET2W_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DfrjzO-jfuJ",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@vijay47parmar/post/DfrjzO-jfuJ",
+      "creator": "vijay47parmar",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "શેરવાની વાળો ધરવિકનો ફોટો.#Foryou #Fyp #Explore #viralversetips #Reach #Boostyourreel #Trendingnow #aiviral #geminiai #aitrend #aiphotoediting #kidsphoto #trend #ai #aiphoto #gemini #aitools #reels #prompt #trending #viral #tipsandtricks #instagood #viralreels #aiphotorealistic #kidsprompt #trendingpost #fbreels #reelsindia #gujaratireels",
+      "description": "@vijay47parmar 的创意素材",
+      "recommendation_reason": "暗调棚拍儿童礼服，数据未知",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@vijay47parmar",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "宝宝儿童写真",
+      "image_description": "黑金童装暗调棚拍",
+      "copy_title": "宝宝儿童+宝宝儿童写真+黑金童装暗调棚拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "宝宝儿童写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DfrjzO-jfuJ_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DeZYBIMk8mg",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DeZYBIMk8mg/",
+      "creator": "edit_10x_k",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Follow me for  prompts 🫶📌❤️‍🩹\n👉all Copy paste prompts 👈 whatsapp and telegram channel (link in bio)🔗\"\n.\n.\n.\n.\n.\n..\n.\n.\n.\n.\n#figurine #figurinechallenge #gemini #geminiai #aiart chatgpt 3dmodel 3dtrend aireels instaviral trending viralreels trendingnow explorepage fyp instareels reelitfeelit reelsviral instatrend vira viralpost2025 \nphoto explore reels edit",
+      "description": "@edit_10x_k 的创意素材",
+      "recommendation_reason": "同模特多构图户外写真，数据较好",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/edit_10x_k/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "白衣紫花手扶耳饰",
+      "copy_title": "单人女性+单人写真+白衣紫花手扶耳饰+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DeZYBIMk8mg_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:1965414664326255",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/groups/713424389525295/posts/1965414664326255/",
+      "creator": "Geethu KS",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Baby Prompt 📝 \nA baby girl (in the uploaded image without changing the facial details), wearing a pastel yellow Bear sweater,98k ultra pro  kneels and gently embraces a large, glowing, hyperrealistic...",
+      "description": "@Geethu KS 的创意素材",
+      "recommendation_reason": "云端触月幻想场景，数据低",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/groups/713424389525295/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "宝宝儿童写真",
+      "image_description": "云端宝宝抱月",
+      "copy_title": "宝宝儿童+宝宝儿童写真+云端宝宝抱月+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "宝宝儿童写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/facebook_1965414664326255_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:2296003377823854",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/groups/Rahitv62942/posts/2296003377823854/",
+      "creator": "S Sathish Kumar",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Single Text Meta AI Prompt 👉 Indian King 👑",
+      "description": "@S Sathish Kumar 的创意素材",
+      "recommendation_reason": "宫殿庭院日落王座",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/groups/Rahitv62942/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "金色王服王座",
+      "copy_title": "单人男性+单人写真+金色王服王座+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/facebook_2296003377823854_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:2934604376893523",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/mintukumar.das.161/posts/2934604376893523/",
+      "creator": "Mintu Kumar Das",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Feeling like royalty today! 👑 Huge thanks to Gemini for this amazing transformation. Loving this regal look! ✨ #RoyalVibes #KingForADay . 😁 #Thank you Gemini.",
+      "description": "@Mintu Kumar Das 的创意素材",
+      "recommendation_reason": "城堡背景金色时刻",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/mintukumar.das.161/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "蓝金王服宫门",
+      "copy_title": "单人男性+单人写真+蓝金王服宫门+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/facebook_2934604376893523_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:122131885611093755",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/FreeAIPromptsForGemini/posts/122131885611093755/",
+      "creator": "Free AI Prompt For Gemini",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Prompt:\n\nMake this girl as A high-quality, professional photograph, rendered in a 9:16 vertical aspect ratio, depicting a beautiful young Indian woman seated outdoors in a chair. She is wearing a...",
+      "description": "@Free AI Prompt For Gemini 的创意素材",
+      "recommendation_reason": "闭眼宁静姿态+暖光斑",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/FreeAIPromptsForGemini/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "黄婚纱双手交叠",
+      "copy_title": "单人女性+节庆+黄婚纱双手交叠+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/facebook_122131885611093755_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:Da4HehGE37P",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@jeebiteshkumar/post/Da4HehGE37P",
+      "creator": "jeebiteshkumar",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "A hyper-realistic cinematic royal portrait of a confident young Indian man seated on an ornate gold Baroque throne with cream-white leather upholstery, wearing an ivory-white three-piece suit with luxurious gold embroidery, black sunglasses, a lion-head pendant, rings, and a luxury watch. Two massive roaring white lions stand symmetrically behind him inside a grand palace with towering columns. @jeebiteshkumar",
+      "description": "@jeebiteshkumar 的创意素材",
+      "recommendation_reason": "双狮+王座+3D字，土味皇室风",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@jeebiteshkumar",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "耍帅",
+      "image_description": "白西装双狮王座",
+      "copy_title": "单人男性+耍帅+白西装双狮王座+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "耍帅"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_Da4HehGE37P_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DakA1LjgVPF",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@its_saini_world_07/post/DakA1LjgVPF",
+      "creator": "its_saini_world_07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "An 8k ultra-realistic medium shot photo of a beautiful, curvy Indian woman in her early 30s with a serene expression. She has warm, olive skin, expressive dark eyes, and elegant features. She is wearing a classic solid grey-taupe cotton-silk saree draped elegantly, paired with a matching fitted short-sleeve blouse. Her black hair is softly tied back in a neat, slightly loose bun.",
+      "description": "@its_saini_world_07 的创意素材",
+      "recommendation_reason": "日常感纱丽，非棚拍",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@its_saini_world_07",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "灰纱丽花园静坐",
+      "copy_title": "单人女性+单人写真+灰纱丽花园静坐+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DakA1LjgVPF_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "facebook:1067021449418083",
+      "platform": "facebook",
+      "post_url": "https://www.facebook.com/sbcreatesofficial/posts/1067021449418083/",
+      "creator": "SB Creates",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Birthday Photo PROMPT 👇💯\n\n#birthdayphotography \n#aiphotography \n#geminiprompt \n#PromptEngineering \n#digitechlive",
+      "description": "@SB Creates 的创意素材",
+      "recommendation_reason": "五图同模特多场景，生日选题数据好",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.facebook.com/sbcreatesofficial/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "蓝纱丽生日切蛋糕",
+      "copy_title": "单人女性+节庆+蓝纱丽生日切蛋糕+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/facebook_1067021449418083_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DgbzFzuE18R",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@gemini_editor_post_prompt/post/DgbzFzuE18R",
+      "creator": "gemini_editor_post_prompt",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Ultra HDR 16k, hyper-realistic Full-body portrait of a young Indian woman with long dark hair, a small black bindi, and silver jhumka earrings, wearing a black organza saree with sequin hand-painted purple floral motifs and black sleeves blouse, black sandals heeled. looking at smiling camera, She is gracefully walking white stone steps in front of an ornate, carved black wooden double door. Soft natural daylight, cinematic, Ultra HD, crisp fabric texture --ar 9:16 --v 6.1 --stylize 250",
+      "description": "@gemini_editor_post_prompt 的创意素材",
+      "recommendation_reason": "黑底紫花对比强；袖子透薄需核验",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@gemini_editor_post_prompt",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "黑紫花裙台阶",
+      "copy_title": "单人女性+单人写真+黑紫花裙台阶+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DgbzFzuE18R_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DanbCAajxA8",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DanbCAajxA8/",
+      "creator": "ai_._editz",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Girl With Butterfly 🦋 Aesthetic Image \n. \n. \n. \n#geminiprompts \n#trend \n#foryou \n#explore \n#butterfly",
+      "description": "@ai_._editz 的创意素材",
+      "recommendation_reason": "蝴蝶停花+金色时刻，梦幻但数据一般",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/ai_._editz/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "蝴蝶花丛紫纱丽",
+      "copy_title": "单人女性+单人写真+蝴蝶花丛紫纱丽+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DanbCAajxA8_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Db2RBPPkvfp",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Db2RBPPkvfp/",
+      "creator": "_itz_indrajit_10k",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "NEW Prompt girls✨😊🫰😍 | Follow And Share | Ai Photo Editing✨😊🤌😍\n.\n.\n.\n#newprompt #aiphotoediting #googlegeminiphotoediting✨️🥰😍😘 \n#hilightsシ゚ \n#tindinphoto",
+      "description": "@_itz_indrajit_10k 的创意素材",
+      "recommendation_reason": "玫瑰园抱大花束，三色纱丽同场景",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/_itz_indrajit_10k/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "红纱丽手捧彩花",
+      "copy_title": "单人女性+单人写真+红纱丽手捧彩花+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:11+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Db2RBPPkvfp_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DYuPgWSiahY",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@arunrishikesh/post/DYuPgWSiahY",
+      "creator": "arunrishikesh",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Bridal Choli Prompt ❤️❤️❤️\nMy Baby @sanjana_samyukta ✨\nHigh-end cinematic fashion photography shot of a beautiful young South Asian bride smiling elegantly. She is wearing a luxurious maroon and deep crimson lehenga choli intricately embroidered with heavy gold zardozi work, sequins, and crystals.",
+      "description": "@arunrishikesh 的创意素材",
+      "recommendation_reason": "双图同构图，需核是否重复图",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@arunrishikesh",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "宫殿酒红新娘",
+      "copy_title": "单人女性+节庆+宫殿酒红新娘+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DYuPgWSiahY_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DfkBBVKD2fu",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@mainarabha51/post/DfkBBVKD2fu",
+      "creator": "mainarabha51",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Conversation with Gemini { \"title\": \"Pink Saree Closeup Traditional Look\", \"prompt\": \"Create a hyper-realistic, full-color photograph using the face from the attached reference photo. Keep the exact same face, same eyes, same lips, same face shape, same skin tone. Do not change the identity. Hair must be jet black, long, wavy. Outfit: light pink saree with white-gold embroidered border.@mainarabha51",
+      "description": "@mainarabha51 的创意素材",
+      "recommendation_reason": "近景特写+山景晚霞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@mainarabha51",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "粉纱丽山野微笑",
+      "copy_title": "单人女性+单人写真+粉纱丽山野微笑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DfkBBVKD2fu_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DbilCKzE1OK",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DbilCKzE1OK/",
+      "creator": "ponni6383",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "“Ultra-realistic full-body portrait of a beautiful South Indian woman in a bright orange heavily embroidered lehenga saree and matching blouse, wearing elaborate antique-gold temple jewellery and bangles. Very long, thick dark-brown side braid falling over the front, traditional maang tikka, jhumkas and layered necklaces. Calm expression, direct eye contact, natural skin texture. Standing gracefully in a lush green forest with soft sunlight and bokeh background.",
+      "description": "@ponni6383 的创意素材",
+      "recommendation_reason": "森林光斑+重工寺庙金饰，华丽但端庄",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/ponni6383/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "橙金纱丽林间",
+      "copy_title": "单人女性+单人写真+橙金纱丽林间+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DbilCKzE1OK_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DbpJO_QGuGa",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DbpJO_QGuGa/",
+      "creator": "pooja_______official_______",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Prompt: Follow Me For Prompts 💝📌 Girl Ai photo editing Ai Gemini Photo Editor 👈 \n\n#prompt #trendingpost #viralphoto #photoshoot #photo",
+      "description": "@pooja_______official_______ 的创意素材",
+      "recommendation_reason": "金色时刻花园+三色上衣变化，清爽",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/pooja_______official_______/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "白金纱丽粉衫花园",
+      "copy_title": "单人女性+单人写真+白金纱丽粉衫花园+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DbpJO_QGuGa_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DYzxObsk7SE",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@sweetheart01271/post/DYzxObsk7SE",
+      "creator": "sweetheart01271",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "8k HD ultra realistic medium shot portrait, A young beautiful girl Use the original face exactly as it is, without changing a details. A beautiful young woman her brown wavy hair is with bun, some hair falls her face, soft glowing skin, and a calm gentle expression while looking down at a bouquet of fresh red roses in her hands. She has striking glam makeup, including defined wide eyebrows, smokey eyeshadow,, winged eyeliner and plump, matte pink lips.@sweetheart01271 ▓\n\n🤍✨🌹",
+      "description": "@sweetheart01271 的创意素材",
+      "recommendation_reason": "宫殿拱廊逆光光晕",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@sweetheart01271",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "金婚纱手捧红玫瑰",
+      "copy_title": "单人女性+节庆+金婚纱手捧红玫瑰+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DYzxObsk7SE_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DZwQcnLEZZZ",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DZwQcnLEZZZ/",
+      "creator": "sruthi.justme",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "👉Swipe Left for Gemini and ChatGPT prompts 👉🤌💕",
+      "description": "@sruthi.justme 的创意素材",
+      "recommendation_reason": "独木舟+睡莲湖面多套纱丽，场景清新少见",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/sruthi.justme/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "独木舟落日长发",
+      "copy_title": "单人女性+单人写真+独木舟落日长发+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DZwQcnLEZZZ_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:Df1m_uamrlx",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@mainarabha51/post/Df1m_uamrlx",
+      "creator": "mainarabha51",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Conversation with Gemini { \"title\": \"Black Saree Hand On Face - Shy Pose\", \"prompt\": \"Create a 100% realistic, full colour, hyper-realistic photograph, NOT cartoon, NOT black and white. Use the exact same face as my attached reference photo. Woman has jet black hair. Scene: Indoor beige wall, golden frame and wooden shelf in background, green plant. Woman wearing black Kalamkari saree with maroon border, black sleeveless blouse, silver choker, silver jhumka, black-silver bangles and gold bangle.",
+      "description": "@mainarabha51 的创意素材",
+      "recommendation_reason": "手遮半脸构图有记忆点",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@mainarabha51",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "黑红纱丽掩面",
+      "copy_title": "单人女性+单人写真+黑红纱丽掩面+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_Df1m_uamrlx_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DPbMAmJkvjA",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DPbMAmJkvjA/",
+      "creator": "ajuu_d07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Gemini Imege ❤️ \n\nDijital Ai Image \n\n#MensFashionIndia #IndianModel #LuxuryLifestyleIndia #CinematicPortrait #MensStyleGoals #DesiSwag #StreetStyleIndia #IndianMenStyle #LuxuryVibes #SupercarIndia #FashionPhotographyIndia #StyleIconIndia #EditorialPhotography #UrbanFashionIndia #LuxuryLifeStyle #DesiModel #MensWearIndia #CinematicLook #IndianInfluencer #FashionShootIndia",
+      "description": "@ajuu_d07 的创意素材",
+      "recommendation_reason": "跑车城市天际线杂志风",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/ajuu_d07/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "耍帅",
+      "image_description": "黑西装银跑车",
+      "copy_title": "单人男性+耍帅+黑西装银跑车+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "耍帅"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DPbMAmJkvjA_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DahA0wdASyI",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DahA0wdASyI/",
+      "creator": "ai_wala_bhaiya_07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Best boy gemini prompt🖇😎\n. \n. \n. \nBio me telegram channel hai uspe sara prompt upload hai 👇✅\n. \n. \n. \n#aiimage #aiphotography #geminiprompt #aiediting #ᴛʀᴇɴᴅɪɴɢpost @ai_wala_bhaiya_07",
+      "description": "@ai_wala_bhaiya_07 的创意素材",
+      "recommendation_reason": "同一摩托五套穿搭换装系列",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/ai_wala_bhaiya_07/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "酒红衬衫摩托",
+      "copy_title": "单人男性+单人写真+酒红衬衫摩托+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DahA0wdASyI_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DQwdOYciFDn",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DQwdOYciFDn/",
+      "creator": "minutesofpositivity",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "#Geminicreated\nSouth Indian Look prompts ✨\n\nFollow @minutesofpositivity for more 🌸 \n\n@googlegemini @meta @meta.ai \n\n#ai #aiartwork #aitrend2025 #geminitrend #geminipost #geminiai #googlegemini #aipost #geminireels #aiartwork #fyp #foryoupage #exolorepage #explore #southindianprompts #nanobanana",
+      "description": "@minutesofpositivity 的创意素材",
+      "recommendation_reason": "同一木门背景六色纱丽换装，系列感强",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minutesofpositivity/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "单人写真",
+      "image_description": "木门金纱丽茉莉",
+      "copy_title": "单人女性+单人写真+木门金纱丽茉莉+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DQwdOYciFDn_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DZSQdlyCbIE",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DZSQdlyCbIE/",
+      "creator": "satish_bambhaniya000",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Follow for more AI edits \n #aiart\n#geminiai\n#aiphoto\n#digitalart\n#aiartcommunity \nPrompt 👇 \nUltra-realistic 8K cinematic luxury portrait of a stylish young Indian man sitting confidently on the bonnet of a glossy all-black Mahindra Scorpio. Wearing a premium designer shirt in an elegant yellow and soft white color combination with a perfect tailored fit, luxury white trousers, exclusive VIP designer white sneakers with a futuristic luxury design, premium craftsmanship, high-end fashion look, and ultra-stylish VIP luxury sunglasses with a sophisticated celebrity-inspired appearance.\nConfident pose, relaxed body language, natural facial expression, sharp jawline, realistic skin texture, detailed eyes, perfectly groomed hairstyle, premium fashion model look. The black Scorpio features mirror-like reflections, luxury detailing, aggressive styling, and a powerful road presence.\nBackground includes a luxurious city boulevard with modern architecture, cinematic street lights, exotic palm trees, premium urban atmosphere, glowing bokeh lights, luxury lifestyle environment, and dramatic depth. Golden-hour sunlight mixed with cinematic ambient lighting creates a rich, expensive visual mood.\nHyper-realistic HDR photography, ultra-detailed textures, volumetric light rays, realistic shadows, cinematic color grading, luxury editorial fashion shoot, magazine-cover composition, breathtaking reflections, depth of field, razor-sharp focus, extraordinary realism, elite billionaire lifestyle aesthetic.\nShot on Sony A7R V, 85mm GM lens, f/1.2 aperture, professional fashion photography, ultra-high dynamic range, crystal-clear details, masterpiece quality, award-winning composition, next-level photorealism, 8K UHD, Instagram viral luxury post, luxury automotive fashion campaign, highly detailed, premium visual storytelling, unreal clarity, maximum sharpness, premium skin details, luxury fashion advertisement quality.",
+      "description": "@satish_bambhaniya000 的创意素材",
+      "recommendation_reason": "坐引擎盖耍帅构图，印度本土SUV",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/satish_bambhaniya000/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "耍帅",
+      "image_description": "黄白衫越野车",
+      "copy_title": "单人男性+耍帅+黄白衫越野车+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "耍帅"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DZSQdlyCbIE_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgB-5KbD7-T",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgB-5KbD7-T/",
+      "creator": "aryacreations_x01",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Try Prompt 🔥💞 \n\nFollow for me @aryacreations_x01\n.\n.\n.\n#protrait \n#nature \n#photoediting \n#trending \n#prompt",
+      "description": "@aryacreations_x01 的创意素材",
+      "recommendation_reason": "林间摩托多姿势（末尾有App广告页待核）",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/aryacreations_x01/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "林间黑衫摩托",
+      "copy_title": "单人男性+单人写真+林间黑衫摩托+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgB-5KbD7-T_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DO-3RevjP7L",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DO-3RevjP7L/",
+      "creator": "ajuu_d07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Gemini Imege ❤️ \n\nDijital Ai Image \n\n#LuxuryLifestyle #MensFashionIndia #DesiSwag #IndianMenStyle #MensStyleGoals #IndianFashionBlogger #LuxuryCarsIndia #AudiIndia #IndianLuxuryLifestyle #StyleInspirationIndia #MenswearIndia #IndianInfluencer #LuxuryGardenShoot #FashionWithLuxury #LuxuryVibesIndia #AudiLoveIndia #MensOOTDIndia #DesiFashion #LuxuryEditorial #IndianGroomStyle",
+      "description": "@ajuu_d07 的创意素材",
+      "recommendation_reason": "豪车+花束浪漫奢华风",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/ajuu_d07/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "耍帅",
+      "image_description": "西装花束蓝跑车",
+      "copy_title": "单人男性+耍帅+西装花束蓝跑车+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "耍帅"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DO-3RevjP7L_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DaSPEWPCdNQ",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@arunrishikesh/post/DaSPEWPCdNQ",
+      "creator": "arunrishikesh",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Beautiful Radhe Getup Prompt 🩷🩷🩷\nMy Dear Friend @santhosh_shiva11 ✨\nA cinematic, photorealistic portrait of a beautiful young Indian woman dressed as a traditional bride. She is wearing an exquisite pastel pink lehenga choli with intricate floral embroidery and gold zari work, with a sheer matching dupatta draped over her head.",
+      "description": "@arunrishikesh 的创意素材",
+      "recommendation_reason": "孔雀羽毛+莲花双道具，数据本线最高；纱丽头纱透薄需核验",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@arunrishikesh",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "粉婚纱莲花孔雀羽",
+      "copy_title": "单人女性+节庆+粉婚纱莲花孔雀羽+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DaSPEWPCdNQ_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DX3IK8ID5f8",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DX3IK8ID5f8/",
+      "creator": "aryacreations_x01",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "New gemini prompt ☺️\n.\n.\n#gemini #geminipro #geminiai #nanobananaai #photoedits edits editors aiedits trending trend explorepage",
+      "description": "@aryacreations_x01 的创意素材",
+      "recommendation_reason": "锈蚀车厢铁路场多姿势，场景粗粝有创意",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/aryacreations_x01/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "格衫旧车厢",
+      "copy_title": "单人男性+单人写真+格衫旧车厢+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DX3IK8ID5f8_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DOnwU15EtgD",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DOnwU15EtgD/",
+      "creator": "mekshakhatri",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Swipe for prompts! 💖\n\n#mekshakhatri \n\n#ai #prompt #vintagelook #saree #babygirl #daughter #ethnicwear #kidswear #influencer",
+      "description": "@mekshakhatri 的创意素材",
+      "recommendation_reason": "浅水墨镜/红纱丽抱书/湖面日落，40K赞数据突出",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/mekshakhatri/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "宝宝儿童写真",
+      "image_description": "花纱丽墨镜女童",
+      "copy_title": "宝宝儿童+宝宝儿童写真+花纱丽墨镜女童+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "宝宝儿童写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DOnwU15EtgD_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DcVaOiuIFj4",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DcVaOiuIFj4/",
+      "creator": "itsprinceram",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-09",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-09",
+      "caption": "Swipe left for \"Gemini\" prompts) @itsprinceram\n\n📲Just take a screenshot, copy with the help of google lens and see the Gemini magic💎✨\n\n🚀Follow me for see more magic 🎩💫\n\nSteps:👇\n\n1.Open Gemini and Login\n\n2.Upload a clear picture\n\n3.Use the prompts mentioned in the post\n\nWarning This image is made for entertainment purposes only, please No one takes it seriously\n\n📌NOTE:- If You Like This Post Don't Forget Like, Comment, Share & Mention In Your Story\n.\n.\n#RoyalEnfield #BikersOfInstagram #IndianRider #BikeLife #RidePure",
+      "description": "@itsprinceram 的创意素材",
+      "recommendation_reason": "森林+复古巡航摩托，57K赞本批最高之一",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/itsprinceram/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "单人写真",
+      "image_description": "棕衫森林摩托",
+      "copy_title": "单人男性+单人写真+棕衫森林摩托+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "单人写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-09T10:42:10+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DcVaOiuIFj4_0.webp",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
