@@ -31,6 +31,16 @@ class PublicPostURLs(unittest.TestCase):
             with self.subTest(url=url):
                 self.assertFalse(valid_post_url('other', url))
 
+    def test_inspected_picky_work_categories_only(self):
+        for category in ('family', 'couples', 'birthday', 'girls', 'posters', 'wedding-anniversary'):
+            url = f'https://pickyprompts.in/prompt/general/{category}/indian-portrait'
+            self.assertTrue(valid_post_url('other', url))
+            for bad in (url + '?q=x', url + '#x', url.replace('https:', 'http:'),
+                        url.replace('/indian-portrait', ''),
+                        url.replace('/' + category + '/', '/uninspected/'),
+                        url.replace('pickyprompts.in/', 'pickyprompts.in.evil.test/')):
+                self.assertFalse(valid_post_url('other', bad), bad)
+
     def test_existing_platform_hosts_remain_supported(self):
         for platform, url in (
             ('other', 'https://hailuoai.video/fr/generate/ai-video/366726978348642310'),
