@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T08:11:46+00:00",
+  "generated_at": "2026-12-11T01:54:07+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,1812 @@
     ]
   },
   "export_stats": {
-    "formal": 2061,
+    "formal": 2091,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 1720,
+    "confirmed_duplicates_skipped": 1750,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:081e923781b52ac02b95776e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/ultra-realistic-cinematic-portrait-88836836",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "MK Edit Trending MK Edit AI Photo Prompts & Presets\n Home\n Categories\n Our Company \nAbout Us\nPrivacy Policy\nTerms & Conditions\nDisclaimer\n Contact Us\n Search for: \nPress Enter to search or Esc to close.\nTrending Searches\n#Couple #Boys #Girls #Wedding #Cinematic\nGemini App  \nShare     \n Photography\nUltra Realistic Cinematic Portrait\n 9,537 Views\n✦ Gemini / ChatGPT Tested   Copy Prompt\n\nCandid medium portrait of a bearded South Asian father with wavy dark hair in a black button-up shirt holding his smiling toddler daughter in a cream floral puff-sleeve dress and white Mary Jane shoes. Both have eyes closed in a warm embrace on a concrete rooftop ledge at sunset. Soft golden hour glow with orange and purple sky, distant misty hills, blurred green foliage, and overhanging leaves. Shallow depth of field, warm natural tones, 85mm f/1.8 lens aesthetic.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：夕阳父女暖心相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "夕阳父女暖心相拥",
+      "copy_title": "亲子家庭+亲子家庭写真+夕阳父女暖心相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_081e923781b52ac02b95776e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ac07475786d2b49df7c437c5",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/father-and-daughter-south-india-veshti-dhoti-shirt-golder-border",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "MK Edit Trending MK Edit AI Photo Prompts & Presets\n Home\n Categories\n Our Company \nAbout Us\nPrivacy Policy\nTerms & Conditions\nDisclaimer\n Contact Us\n Search for: \nPress Enter to search or Esc to close.\nTrending Searches\n#Couple #Boys #Girls #Wedding #Cinematic\nGemini App  \nShare     \n Photography\nFather And Daughter South India Veshti Dhoti Shirt Golder Border\n 5,063 Views\n✦ Gemini / ChatGPT Tested   Copy Prompt\n\nCreate a traditional South Indian father-child studio portrait using my uploaded photo. The father stands beside the child, both wearing matching white outfits (white shirt and veshti/dhoti with\ngold border) and stylish sunglasses. The child stands on a small pedestal. Dark studio background, soft lighting, sharp details, and a bold, confident pose.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：白金传统服饰父女",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "白金传统服饰父女",
+      "copy_title": "亲子家庭+亲子家庭写真+白金传统服饰父女+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ac07475786d2b49df7c437c5_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:3c7feca44c8bf5500bd7d6be",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/father-daughter",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "MK Edit Trending MK Edit AI Photo Prompts & Presets\n Home\n Categories\n Our Company \nAbout Us\nPrivacy Policy\nTerms & Conditions\nDisclaimer\n Contact Us\n Search for: \nPress Enter to search or Esc to close.\nTrending Searches\n#Couple #Boys #Girls #Wedding #Cinematic\nGemini App  \nShare     \n Photography\nFather Daughter\n 9,251 Views\n✦ Gemini / ChatGPT Tested   Copy Prompt\n\n{ \"image_metadata\": { \"filename\": \"81786.jpg\",\n\"category\": \"portrait photography\", \"style\": \"high-key studio portrait\" }, \"subjects\": [ { \"identifier\": \"father\",\n\"appearance\": { \"hair\": \"short, dark fade\", \"facial_hair\":\n\"trimmed beard and mustache\", \"clothing\": \"plain white short-sleeve t-shirt\", \"expression\": \"peaceful, smiling gently, eyes closed\" }, \"action\": \"holding the daughter around her waist with both hands\" }, { \"identifier\": \"daughter\",\n\"appearance\": { \"hair\": \"dark, curly, styled with small colorful elastic bands at the roots\", \"clothing\": \"plain white short-sleeve t-shirt, dark denim jeans\n\"expression\": \"affectionate, eyes closed\" }, \"action\": kissing the father on the forehead, hands framing his head\" }], \"composition\": { \"framing\": \"medium close-up, \"camera_angle\": \"side profile\", \"lighting\": \"soft, bright, even diffuse lighting\", \"background\": \"solid white or light gray seamless backdrop },\n\"color_palette\": { \"dominant_colors\": [\"white\", \"skin tones\", \"black/dark brown (hair)\"], \"accent_colors\":\n[\"pink\",\n\"white\", \"blue (hair ties)\"] },\n\"mood_and_theme\": [ \"family bond\", \"affection\",\n\"father-daughter relationship\", \"tenderness\",\n\"love\" 1}",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：白衣父女温柔额吻",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "白衣父女温柔额吻",
+      "copy_title": "亲子家庭+亲子家庭写真+白衣父女温柔额吻+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_3c7feca44c8bf5500bd7d6be_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ac3c972f0d3b2872c18da9a3",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/father-and-daughter-happy-candid-moment",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "MK Edit Trending MK Edit AI Photo Prompts & Presets\n Home\n Categories\n Our Company \nAbout Us\nPrivacy Policy\nTerms & Conditions\nDisclaimer\n Contact Us\n Search for: \nPress Enter to search or Esc to close.\nTrending Searches\n#Couple #Boys #Girls #Wedding #Cinematic\nGemini App  \nShare     \n Photography\nFather & Daughter — Happy Candid Moment🦋🦋🦋😍😍\n 7,121 Views\n✦ Gemini / ChatGPT Tested   Copy Prompt\n\nCreate an ultra-realistic warm 9:16 vertical family portrait of the same man from the uploaded reference images with a young daughter sitting on his shoulders.\nPreserve the man’s exact facial identity, hairstyle, beard, facial proportions, skin texture, and natural appearance.\nThe little girl should appear naturally joyful, laughing with a genuine open-mouth smile.\nShe wears a blue denim overall dress with a colorful floral skirt underneath and cute purple clogs.\nThe man wears a light blue patterned casual shirt with sleeves rolled naturally.\nHe holds both of the child’s legs securely with his hands.\nA realistic black wristwatch is visible on his wrist.\nThe setting is an elegant warm indoor hotel or restaurant lobby.\nSoft golden ambient lighting creates beautiful circular bokeh in the background.\nCapture the moment as a genuine family photograph rather than a posed studio portrait.\nNatural expressions, realistic skin texture, authentic hair strands and clothing folds.\nWarm emotional atmosphere, joyful father-daughter bond.\nProfessional 85mm portrait photography with shallow depth of field.\nNo face alteration, no unnatural child proportions, no extra fingers, no plastic skin, no watermark.\nUltra-photorealistic, heartwarming, 9:16 vertical.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：商场父女骑肩欢笑",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "商场父女骑肩欢笑",
+      "copy_title": "亲子家庭+亲子家庭写真+商场父女骑肩欢笑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ac3c972f0d3b2872c18da9a3_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c93a4c781c8f93593d95ef14",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/heartwarming-professional-christmas",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "MK Edit Trending MK Edit AI Photo Prompts & Presets\n Home\n Categories\n Our Company \nAbout Us\nPrivacy Policy\nTerms & Conditions\nDisclaimer\n Contact Us\n Search for: \nPress Enter to search or Esc to close.\nTrending Searches\n#Couple #Boys #Girls #Wedding #Cinematic\nGemini App  \nShare     \n Photography\nHeartwarming Professional Christmas\n 8,497 Views\n✦ Gemini / ChatGPT Tested   Copy Prompt\n\nTransform my uploaded original family photograph into an ultra-realistic, heartwarming professional Christmas family photoshoot inspired by a premium Christmas greeting card.\n\nTITLE: \"OUR LITTLE CHRISTMAS WORLD – MERRY CHRISTMAS 2026.\"\n\n1. IDENTITY PRESERVATION – ABSOLUTE PRIORITY\n\nUse the uploaded original photographs as the ONLY identity references for each family member.\n\n- Preserve everyone's exact original facial identity.\n- Maintain original eyes, nose, lips, facial structure, skin tone and natural expressions.\n- Do not replace, reconstruct or beautify anyone's face.\n- Keep every family member recognizable.\n- Maintain realistic age, height and natural body proportions.\n\n2. FAMILY COMPOSITION\n\nCreate a beautiful, affectionate family portrait featuring parents and their children together.\n\n- Father positioned in the foreground, lying comfortably on a soft white fluffy carpet.\n- Mother sitting closely behind the father, smiling naturally.\n- Children gently hugging their parents from behind.\n- Everyone wearing matching Christmas Santa hats.\n- Capture genuine happiness, warmth, love and family bonding.\n- Natural smiles and comfortable family interaction.\n\n3. CHRISTMAS OUTFITS\n\nFather:\nRed and dark-green premium Christmas plaid shirt.\n\nMother:\nElegant cream knitted winter sweater.\n\nChildren:\nMatching cream knitted Christmas sweaters with subtle festive patterns.\n\nAll family members:\nBeautiful red Santa hats with white fluffy borders.\n\nThe outfits should look coordinated, premium and realistic.\n\n4. CHRISTMAS BACKGROUND\n\nCreate a luxurious and cozy Christmas living room featuring:\n\n- A giant Christmas tree decorated with red and golden ornaments.\n- Beautiful warm golden fairy lights.\n- A traditional fireplace decorated with Christmas garlands.\n- Beautiful Christmas wreath hanging on the wall.\n- Wrapped Christmas presents with red ribbons.\n- Warm wooden and cream interior décor.\n- Soft white fluffy carpet.\n- Beautiful Christmas candles and festive decorations.\n\n5. PHOTOGRAPHY AND LIGHTING\n\n- Professional family lifestyle photography.\n- Ultra-realistic 8K photographic appearance.\n- Warm golden Christmas lighting.\n- Natural facial expressions.\n- Soft cinematic background blur.\n- Sharp facial details.\n- Realistic skin texture.\n- Professional DSLR photography.\n- Beautiful warm colour grading.\n\n6. CHRISTMAS GREETING\n\nAdd elegant festive typography at the bottom:\n\nMERRY CHRISTMAS 2026\n\n\"May Your Family Be Blessed With Love, Happiness, Peace & Togetherness.\"\n\nUse beautiful metallic-gold lettering with subtle Christmas decorations.\n\n7. FINAL OUTPUT\n\n- Vertical 4:5 portrait.\n- Complete family composition.\n- Everyone's face clearly visible.\n- Natural human anatomy.\n- Beautifully coordinated Christmas outfits.\n- Warm, emotional and memorable family atmosphere.\n- Premium professional Christmas greeting-card quality.\n\nThe final image should look like an authentic professional family Christmas photoshoot, not an AI-generated cartoon.\n\nIMPORTANT: Never invent or change family members' facial identities. If separate reference photographs are provided, use them to preserve each person's identity accurately.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：圣诞四口亲密叠抱",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "圣诞四口亲密叠抱",
+      "copy_title": "亲子家庭+亲子家庭写真+圣诞四口亲密叠抱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c93a4c781c8f93593d95ef14_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0075c8d1235be5ae50172b45",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/baby-prompt-with-parents-hand",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "MK Edit Trending MK Edit AI Photo Prompts & Presets\n Home\n Categories\n Our Company \nAbout Us\nPrivacy Policy\nTerms & Conditions\nDisclaimer\n Contact Us\n Search for: \nPress Enter to search or Esc to close.\nTrending Searches\n#Couple #Boys #Girls #Wedding #Cinematic\nGemini App  \nShare     \n Photography\nBaby Prompt With Parents Hand\n 8,689 Views\n✦ Gemini / ChatGPT Tested   Copy Prompt\n\nArtistic close-up photograph of a baby's face looking upward with a soft smile, parents' hands gently holding the baby's tiny fingers from above against a bright white background. Woman's hand with a diamond ring and man's hand carefully touching the baby's hand. Soft glowing light, emotional and tender atmosphere. Text in the center reading \"OUR LITTLE World\" with a small red heart and cursive style, minimalist and elegant composition, high detail, photorealistic, 4:5 aspect ratio.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：宝宝牵住父母双手",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "宝宝牵住父母双手",
+      "copy_title": "亲子家庭+亲子家庭写真+宝宝牵住父母双手+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0075c8d1235be5ae50172b45_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:672e5c735a3632dbf25394a0",
+      "platform": "other",
+      "post_url": "https://promptzify.com/dada-pota-photo-prompt",
+      "creator": "promptzify.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nHOME\nPROMPTS\nTRENDING PROMPTS\nDada Pota Photo Prompt Copy and Paste: 4 Memories to Create\n\nDada pota photo prompt copy and paste: kite flying, cycle ride, newspaper copycat and royal portrait looks for Gemini and ChatGPT.\n\nWritten by: Jason\n\nPublished on: November 30, 2026\n\nA good dada pota photo prompt should feel like a memory, not a studio pose. These four are built that way: a kite, a cycle, a morning newspaper and one formal portrait for the wall. Copy one, upload your photos and paste it into Gemini or ChatGPT.\n\nUpload order: dada’s photo first, pota’s photo second. If you only have an old, faded photo of dada, scan it flat in daylight so the face stays sharp.\n\nTable of Contents\n\nKite Lesson on the Rooftop\n\nPROMPT\nUse my 2 reference photos: photo 1 is the grandfather, photo 2 is the grandson. Keep both faces, ages and skin tones exactly the same. On an old city rooftop in the evening, the grandfather in a white kurta and the grandson in a red t-shirt fly a colourful kite together, both looking up and laughing. Golden sky, soft backlight, candid full-length photograph, vertical 9:16.\nCOPY PROMPT\n\nCycle Ride Through the Mustard Fields\n\nPROMPT\nUse my 2 reference photos: photo 1 is the grandfather, photo 2 is the grandson. Keep both faces, ages and skin tones exactly the same. The grandfather in a white kurta pyjama rides an old black bicycle on a village path, the grandson sitting on the rear seat. Yellow mustard fields on both sides, soft morning light, both smiling at the camera, vertical 9:16.\nCOPY PROMPT\n\nThe Little Newspaper Copycat\n\nPROMPT\nUse my 2 reference photos: photo 1 is the grandfather, photo 2 is the grandson. Keep both faces, ages and skin tones exactly the same. In a sunny home courtyard, the grandfather in glasses reads a newspaper on a wooden bench while the grandson beside him copies him seriously with toy glasses and his own sheet of paper. A glass of chai and a glass of milk nearby. Warm candid photograph, vertical 9:16.\nCOPY PROMPT\n\nMatching Turbans, Royal Portrait\n\nFor a grown-up grandson, and for framing.\n\nPROMPT\nUse my 2 reference photos: photo 1 is the grandfather, photo 2 is the adult grandson. Keep both faces, beards, ages and skin tones exactly the same. Formal studio portrait: the grandfather sits on a carved wooden chair, the grandson stands beside him with a hand on his shoulder. Matching ivory kurtas and maroon turbans, dark brown backdrop, soft dramatic side light, vertical 9:16.\nCOPY PROMPT\n\nMatch the Prompt to the Pota’s Age\nPota is\tBest pick\tAdd this line\nA small child\tNewspaper copycat\tKeep the child’s real size and age.\nA school kid\tKite or cycle ride\tNatural playful expression.\nA grown-up\tRoyal portrait\tCalm, proud expressions.\nDada Pota Photo Prompt: Quick Questions\nCan I use this for nana and nati?\n\nYes. The prompts say grandfather and grandson, so they work for nana too.\n\nDada’s face looks younger than real. What now?\n\nSend: “Keep his wrinkles, white hair and real age from photo 1. No skin smoothing.”\n\nMore family ideas: father and son photo prompt, 3 brothers photo prompt and 2 sisters photo prompt.\n\nJason\n\nJason is an experienced content writer with four years of expertise crafting engaging blogs on AI prompts. Having previously written impactful articles for Prompt Ky, he is currently bringing his specialized knowledge and skills to Promptzify.com.\n\nCategories\nPrompts\nLeave a Comment\n\nComment\n\nName\nEmail\nWebsite\n\nSave my name, email, and website in this browser for the next time I comment.\n\nRecent Posts\nMirror Selfie Couple AI Photo Prompt: 3 Elevator, Hotel and Car Looks\nPhoto Booth Couple AI Photo Prompt: 3 Strip and Instant Film Looks\n90s Couple AI Photo Prompt: 3 Vintage Film Looks (Scooter, Studio, Station)\nKerala Couple AI Photo Prompt: 3 Mundu and Kasavu Saree Looks\nPre-Wedding Couple AI Photo Prompt: 3 Royal Indian Outfit Looks (2026)\n\nPREVIOUS\n\n2 Sisters Photo Prompt Copy and Paste: 5 Moments Only Sisters Get\n\nNEXT\n\nSuit Photo Prompt for Boys: 3 Copy and Paste Looks (2026)\n\nYour ultimate destination for high-quality AI prompts, creative guidelines, and resources to supercharge your generative AI workflow.\n\nQuick Links\nAbout Us\nContact Us\nPrivacy Policy\nDisclaimer\nEditorial Policy\nTerms & Conditions\nSitemap\nCategories\nHome\nPrompts\nTrending Prompts\n\nCopyright 2026 — Promptzify.com. All rights reserved.",
+      "description": "@promptzify.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：祖孙芥花田单车同行",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptzify.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "祖孙芥花田单车同行",
+      "copy_title": "亲子家庭+亲子家庭写真+祖孙芥花田单车同行+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_672e5c735a3632dbf25394a0_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:7b978075aff717333376fdb3",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/mother-love",
+      "creator": "editmk.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "MK Edit Trending MK Edit AI Photo Prompts & Presets\n Home\n Categories\n Our Company \nAbout Us\nPrivacy Policy\nTerms & Conditions\nDisclaimer\n Contact Us\n Search for: \nPress Enter to search or Esc to close.\nTrending Searches\n#Couple #Boys #Girls #Wedding #Cinematic\nGemini App  \nShare     \n Photography\nMother Love\n 4,142 Views\n✦ Gemini / ChatGPT Tested   Copy Prompt\n\nIntimate close-up portrait of a mother tenderly kissing her infant on the forehead, warm cinematic lighting, soft golden hour glow, shallow depth of field with creamy bokeh background, 3/4 profile composition, high detail, photorealistic skin textures and fine hair strands. The mother wears a traditional saree with a red blouse and cream pallu, jasmine flower garland in her neatly tied hair, delicate jhumka earrings, nose pin, and a thin gold necklace. She cradles the baby gently with one hand supporting the head. The baby wears simple white clothing and tiny gold bracelets, wispy dark hair, peaceful closed eyes. Emphasize emotion, tenderness, warm earthy tones, soft shadows, subtle rim light, natural filmic color grading, 85mm portrait feel, f/1.8 soft focus, high resolution, shallow plane of focus on faces, elegant composition, timeless cultural detail.",
+      "description": "@editmk.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：茉莉花冠母婴额吻",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "茉莉花冠母婴额吻",
+      "copy_title": "亲子家庭+亲子家庭写真+茉莉花冠母婴额吻+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_7b978075aff717333376fdb3_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f3f206aa29b27bf71ec16f77",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/cozy-family-portrait-photo-prompt-copy-paste",
+      "creator": "promptbird.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "→\nMENU\nMENU\nSEARCH →\nHome\n→\nAbout us\n→\nPrivacy Policy\n→\nContact us\n→\nTerms and Conditions\n→\nAi Policy\n→\nDisclaimer\n→\nGallary\n→\nBlog\n→\nQuotes\n→\nInstagram Bio's\n→\nChatGPT Photo Commands\n→\nPrompt Libraries\n→\nLOGIN\nCREATE ACCOUNT\nFamily Prompts\nCozy Family Portra…\nCozy Family Portrait Photo Prompt Copy Paste\n\nCreate a highly photorealistic cozy family portrait for an Instagram\n\nShared by @PromptBird • September 8, 2026\n\nPROMPT\nOptimized for Gemini\nSave\nCreate a highly photorealistic cozy family portrait for an Instagram carousel slide, 4:5 vertical composition, 1080x1350 pixels.\n\nShow exactly three family members arranged in a playful vertically stacked composition against a bright, cozy neutral bedroom interior.\n\nAt the TOP of the composition, place a cheerful young girl with long dark hair styled into two high pigtails, each secured with a small light-blue hair tie. Give her naturally tousled dark hair with loose strands around her forehead and cheeks. She has large expressive dark eyes looking directly at the camera, youthful rounded facial features, a small natural nose and a bright open smile showing small teeth. She should have a joyful, playful expression. Dress her in an oversized pale powder-blue chunky knitted sweater with clearly visible soft cable-knit texture. Her arms should extend forward/downward and rest affectionately around the adult woman's head and shoulders.\n\nIn the CENTER, place an adult woman directly beneath the girl. She wears a naturally wrapped cream/off-white hijab framing her face and draping softly around her neck and shoulders. Her face should have realistic natural proportions, warm natural skin tone, expressive dark eyes, neatly shaped eyebrows, softly defined eyes and natural lips. She looks directly into the camera with a gentle affectionate smile. Dress her in a matching light powder-blue knitted sweater with realistic knitted texture and natural folds.\n\nAt the BOTTOM/FOREGROUND, place an adult man positioned closest to the camera. He has thick short dark wavy hair with natural volume, dark expressive eyes, dark eyebrows, and a neatly maintained beard and moustache. He looks directly into the camera with a broad genuine smile showing teeth. His face should have realistic natural proportions and detailed skin texture. Dress him in a soft light-blue knitted sweater. His forearms should extend horizontally across the lower foreground in a relaxed resting/folded position, creating a strong horizontal visual anchor.\n\nArrange the three people closely together so their faces form a clean vertical stack: young girl at the upper-center, woman at the middle-center, man at the lower-center. Preserve the playful family interaction, with the girl's sweater-covered arms naturally surrounding the woman's shoulders/head area and the man resting comfortably in front.\n\nSet the scene in a cozy indoor bedroom or home environment. Use a soft warm beige/cream wall behind them, pale bedding and softly visible pillows around the sides, creating an intimate comfortable domestic atmosphere. Keep the background simple and unobtrusive.\n\nUse soft natural-looking indoor light coming primarily from the front and slightly above. Illuminate all three faces evenly with gentle realistic shadows. Create soft highlights on their cheeks, eyes and hair. Avoid harsh flash. Maintain natural skin tones and realistic facial texture.\n\nUse professional lifestyle portrait photography, approximately a 50–70mm full-frame perspective, camera directly facing the family at approximately eye level, natural proportions, minimal lens distortion, moderate depth of field and subtle background separation.\n\nThe color palette should be soft and coordinated: powder blue knitwear, cream/off-white hijab, warm beige background, natural warm skin tones and soft white bedding. Emphasize realistic knitted fibers, cable-knit patterns, smooth hijab folds, natural hair strands and realistic skin texture.\n\nKeep the composition tightly framed and centered. Preserve the three-person vertical arrangement and make all three faces clearly visible and sharply focused. The man occupies the bottom foreground, the woman occupies the center, and the young girl occupies the upper portion.\n\nCreate a warm, wholesome, affectionate family photograph with a polished professional lifestyle-photography appearance. Realistic human anatomy, realistic hands and fingers, authentic expressions, natural smiles, detailed hair, realistic fabric and believable indoor lighting.\n\nDo not make the image look like CGI, illustration, cartoon or artificial digital art.\n\nDaughter age should be 6 years\n\nMom and dad age should be 23\n\nOUTPUT: Instagram carousel slide, 1080x1350 pixels, 4:5 vertical aspect ratio.\n\nNegative:\n\ndifferent number of people, extra person, missing person, duplicated person, incorrect age proportions, generic faces, distorted facial features, asymmetrical eyes, incorrect gaze, unnatural smile, distorted teeth, malformed hands, extra fingers, missing fingers, fused fingers, extra arms, missing arms, distorted embrace, incorrect stacked pose, woman standing separately, girl positioned beside subjects, man positioned behind subjects, incorrect hijab, distorted hijab, incorrect hairstyle, missing pigtails, missing blue hair ties, short hair, incorrect clothing colors, missing knitted texture, smooth plastic sweater, distorted fabric, warped anatomy, unnatural skin, plastic skin, excessive retouching, harsh flash, dramatic shadows, dark background, outdoor setting, cluttered room, excessive background detail, excessive blur, blurry faces, CGI, 3D render, cartoon, anime, illustration, oversaturated colors, extreme HDR, low detail, low resolution, horizontal composition, square composition.\nCopy\n5\n0\nShare\nMODEL OR TOOL\nGemini\nTAGS\n# Family Prompts\nPrompt details\n✨\nBest for\nGemini\n📝\nLength\nAbout 748 words\n#\nPrompt code\n#P5\n📷\nUses your own photo\nYes\nHow to use this prompt in Gemini\nTap Copy to copy the full Cozy Family Portrait Photo Prompt Copy Paste prompt.\nOpen Gemini and start a new chat.\nUpload the photo you want to transform.\nPaste the prompt and send it.\nNot quite right? Ask it to change one detail at a time.\nMore prompts like this\nLatest Prompts\nViral New Year 2027 Kid Girl Photo Editing Prompt - Copy & Paste\nNew Year 2027 Kid Boy Photo Editing Prompt - Copy & Paste\nNew Year 2027 Kid Boy Magazine Cover Photo Prompt\nTrending New Year 2027 Kid Boy Photo Prompt – Copy & Paste\nBrowse Libraries\nBoys Trending\nGirls Prompts\nFestival Prompts\nGirls Trending Prompts\nBoys Prompts\nView All Libraries →\nTemplates & Guides\n\nReady-to-use CapCut, VN, and editing templates with step-by-step guides.\n\nAi Photo Prompts\nAi Tools Guide\nCapCut Templates\nWishes & Greetings\nBrowse Blog →\nAI Tools Shortcuts\nChatGPT Photo Commands\nView All AI Tools →\nInstagram Bio Ideas\nAttitude Insta Bio for Girl\nInstagram Bio For Girls\nInstagram Bios For Boys\nShort Instagram Bios For Girls\nView All Bio Ideas →\nMore libraries like this\n\nSimilar AI photo prompt collections — tap one to see every prompt inside.\n\nKids Diwali Prompts\n16 Prompts\nFestival Prompts\n52 Prompts\nTrending Prompts 📈\n25 Prompts\nBlack & White Prompts\n11 Prompts\nBoys Trending\n67 Prompts\nGirls Prompts\n58 Prompts\nGirls Trending Prompts\n49 Prompts\nBoys Prompts\n45 Prompts\nDevotional Prompts\n38 Prompts\nGirls Diwali Prompts\n38 Prompts\nView All Libraries\nPROMPT BIRD\n\nPrompt Bird is a free copy-paste library: AI photo editing prompts for Gemini and ChatGPT, AI tool shortcut codes, quotes in multiple languages, Instagram bio ideas, and editing templates and tutorials on our blog.\n\nFOLLOW US ON SOCIAL MEDIA\nEXPLORE\nHOME\nLIBRARIES\nGALLERY\nBLOG\nQUOTES\nINSTAGRAM BIO'S\nAi SLASH COMMAND'S\nQUICK LINKS\nABOUT\nCONTACT\nAI POLICY\nPRIVACY\nTERMS\nPROMPTS UPDATED DAILY\nDEC 10 2026\nJOIN\nTHE NEST 🪹\nGET NEW PROMPTS\nIN YOUR INBOX\n\nNo spam. Only fresh AI photo prompts every week.\n\nWebsite \nSUBSCRIBE →\n© 2026 PROMPT BIRD\n/\nALL RIGHTS RESERVED",
+      "description": "@promptbird.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：三口之家叠叠乐",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "三口之家叠叠乐",
+      "copy_title": "亲子家庭+亲子家庭写真+三口之家叠叠乐+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f3f206aa29b27bf71ec16f77_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:2ecef04861efa3f51a4117b3",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/black-white-studio-family-portrait-prompt-copy-paste",
+      "creator": "promptbird.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "→\nMENU\nMENU\nSEARCH →\nHome\n→\nAbout us\n→\nPrivacy Policy\n→\nContact us\n→\nTerms and Conditions\n→\nAi Policy\n→\nDisclaimer\n→\nGallary\n→\nBlog\n→\nQuotes\n→\nInstagram Bio's\n→\nChatGPT Photo Commands\n→\nPrompt Libraries\n→\nLOGIN\nCREATE ACCOUNT\nFamily Prompts\nBlack & White Stud…\nBlack & White Studio Family Portrait Prompt Copy Paste\n\nCreate a highly photorealistic black-and-white studio family portrait for an Instagram or whatsapp status\n\nShared by @PromptBird • September 8, 2026\n\nPROMPT\nOptimized for Gemini\nSave\nCreate a highly photorealistic black-and-white studio family portrait for an Instagram carousel slide, 4:5 vertical composition, 1080x1350 pixels.\n\nShow exactly three adults arranged in a close, affectionate triangular group portrait against a plain dark charcoal-black studio background.\n\nIn the foreground, place an adult man seated on the LEFT. He has short, thick, dark textured hair, dark eyebrows, expressive eyes, and a neatly maintained full beard and moustache. He looks directly into the camera with a genuine broad smile showing his teeth. He wears a simple dark black collared button-up shirt with realistic fabric folds. His posture is relaxed and upright, with his torso oriented toward the camera.\n\nBeside him in the foreground on the RIGHT, place an adult woman seated close to him. She wears a black/dark hijab that frames her face naturally and matching loose dark clothing. Her face should remain clearly visible within the hijab. She looks directly at the camera with a gentle, warm smile and a calm expression. Preserve realistic facial proportions, natural skin texture, realistic eyes, eyebrows, nose, lips and jawline.\n\nBehind both seated subjects, position a third adult woman standing slightly higher in the CENTER. She wears a bright white/off-white hijab that naturally frames her face and drapes over her shoulders, with a dark long-sleeve outfit underneath. She looks directly at the camera with a gentle, affectionate smile. Her arms naturally wrap around both seated people: one arm resting around the man's shoulder/upper chest and the other arm resting around the woman in the black hijab. Her hands and fingers must be anatomically natural and clearly formed.\n\nCreate a close, affectionate family-style pose where all three people are physically connected and comfortable. Their heads should form a compact triangular arrangement, with the standing woman's face above and between the two seated faces. All three subjects should have natural smiles and direct eye contact with the camera.\n\nUse classic professional black-and-white portrait photography. Convert the entire image to monochrome grayscale with no color whatsoever. Create rich deep blacks, soft charcoal midtones, natural gray skin tones and bright but detailed whites in the upper woman's hijab.\n\nUse soft studio lighting coming primarily from the front and slightly above. Illuminate all three faces evenly while retaining subtle natural shadows around the cheeks, nose, jaw and clothing. The white hijab should be bright and luminous but retain realistic fabric folds and texture. Keep the black clothing dark while preserving subtle material detail. Separate the subjects from the dark background using gentle tonal contrast rather than harsh lighting.\n\nUse a professional portrait perspective approximately equivalent to a 50–70mm full-frame lens. Camera positioned around the seated subjects' eye/chest level. Use natural perspective with minimal distortion, realistic facial proportions and moderate depth of field so all three faces remain sharply recognizable.\n\nFrame the group tightly in a vertical 4:5 composition. Keep the three faces concentrated in the upper-middle portion, the man occupying the lower-left, the black-hijab woman occupying the lower-right, and the white-hijab woman positioned behind them in the upper-center. Preserve the affectionate arm placement as a major compositional element.\n\nCreate realistic human anatomy, natural hands and fingers, detailed facial features, realistic beard texture, individual hair strands, authentic hijab fabric, subtle clothing folds and natural skin texture.\n\nThe final image should resemble a timeless professional black-and-white family studio photograph: intimate, elegant, warm, authentic and emotionally connected. Avoid a glamour-model appearance or overly retouched skin. Keep the expressions natural and believable.\n\nUse subtle film-like tonal depth, smooth grayscale transitions, controlled highlights, rich blacks and realistic photographic grain. No color tint, no CGI appearance, no illustration.\n\n- Mother and father age should be 30\n\n- Daughter age should be 21\n\nOUTPUT: Instagram carousel slide, 1080x1350 pixels, 4:5 vertical aspect ratio.\n\nNagative :\n\ndifferent number of people, 2 people, 4 people, extra person, duplicated person, generic faces, altered facial proportions, distorted face, asymmetrical eyes, incorrect gaze, looking away, unnatural smile, distorted teeth, malformed hands, extra fingers, missing fingers, fused fingers, extra arms, missing arms, duplicated limbs, unnatural embrace, incorrect pose, distorted hijab, incorrect hijab placement, floating clothing, warped anatomy, plastic skin, excessive beauty retouching, oversharpening, low facial detail, blurry faces, out-of-focus subjects, harsh flash, colored lighting, color image, sepia tint, blue tint, oversaturated image, bright background, distracting objects, cluttered studio, CGI, 3D render, cartoon, anime, illustration, unrealistic skin, excessive HDR, extreme contrast, low resolution, horizontal composition, square composition.\nCopy\n3\n0\nShare\nMODEL OR TOOL\nGemini\nTAGS\n# Family Prompts\n# Black & White Prompts\nPrompt details\n✨\nBest for\nGemini\n📝\nLength\nAbout 720 words\n#\nPrompt code\n#P6\n📷\nUses your own photo\nYes\nHow to use this prompt in Gemini\nTap Copy to copy the full Black & White Studio Family Portrait Prompt Copy Paste prompt.\nOpen Gemini and start a new chat.\nUpload the photo you want to transform.\nPaste the prompt and send it.\nNot quite right? Ask it to change one detail at a time.\nMore prompts like this\nLatest Prompts\nViral New Year 2027 Kid Girl Photo Editing Prompt - Copy & Paste\nNew Year 2027 Kid Boy Photo Editing Prompt - Copy & Paste\nNew Year 2027 Kid Boy Magazine Cover Photo Prompt\nTrending New Year 2027 Kid Boy Photo Prompt – Copy & Paste\nBrowse Libraries\nBoys Trending\nGirls Prompts\nFestival Prompts\nGirls Trending Prompts\nBoys Prompts\nView All Libraries →\nTemplates & Guides\n\nReady-to-use CapCut, VN, and editing templates with step-by-step guides.\n\nAi Photo Prompts\nAi Tools Guide\nCapCut Templates\nWishes & Greetings\nBrowse Blog →\nAI Tools Shortcuts\nChatGPT Photo Commands\nView All AI Tools →\nInstagram Bio Ideas\nAttitude Insta Bio for Girl\nInstagram Bio For Girls\nInstagram Bios For Boys\nShort Instagram Bios For Girls\nView All Bio Ideas →\nMore libraries like this\n\nSimilar AI photo prompt collections — tap one to see every prompt inside.\n\nBoys Prompts\n45 Prompts\nKids Diwali Prompts\n16 Prompts\nBoys DP Prompts\n34 Prompts\nBoys Trending\n67 Prompts\nFestival Prompts\n52 Prompts\nCouple Prompts\n18 Prompts\nTrending Prompts 📈\n25 Prompts\nGirls Prompts\n58 Prompts\nGirls Trending Prompts\n49 Prompts\nDevotional Prompts\n38 Prompts\nView All Libraries\nPROMPT BIRD\n\nPrompt Bird is a free copy-paste library: AI photo editing prompts for Gemini and ChatGPT, AI tool shortcut codes, quotes in multiple languages, Instagram bio ideas, and editing templates and tutorials on our blog.\n\nFOLLOW US ON SOCIAL MEDIA\nEXPLORE\nHOME\nLIBRARIES\nGALLERY\nBLOG\nQUOTES\nINSTAGRAM BIO'S\nAi SLASH COMMAND'S\nQUICK LINKS\nABOUT\nCONTACT\nAI POLICY\nPRIVACY\nTERMS\nPROMPTS UPDATED DAILY\nDEC 10 2026\nJOIN\nTHE NEST 🪹\nGET NEW PROMPTS\nIN YOUR INBOX\n\nNo spam. Only fresh AI photo prompts every week.\n\nWebsite \nSUBSCRIBE →\n© 2026 PROMPT BIRD\n/\nALL RIGHTS RESERVED",
+      "description": "@promptbird.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：黑白亲情三人合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黑白亲情三人合影",
+      "copy_title": "亲子家庭+亲子家庭写真+黑白亲情三人合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_2ecef04861efa3f51a4117b3_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9f6473a10b99b0bf4ad84dc8",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/indian-mother-and-son-photo-prompt-copy-paste",
+      "creator": "promptbird.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "→\nMENU\nMENU\nSEARCH →\nHome\n→\nAbout us\n→\nPrivacy Policy\n→\nContact us\n→\nTerms and Conditions\n→\nAi Policy\n→\nDisclaimer\n→\nGallary\n→\nBlog\n→\nQuotes\n→\nInstagram Bio's\n→\nChatGPT Photo Commands\n→\nPrompt Libraries\n→\nLOGIN\nCREATE ACCOUNT\nFamily Prompts\nIndian Mother and …\nIndian Mother and Son Photo Prompt - Copy & Paste\n\nCreate a heartwarming mother and son portrait in a hand-painted digital art style. Featuring a traditional yellow-orange saree, purple details, a loving pose and beautiful watercolor textures.\n\nShared by @PromptBird • December 4, 2026\n\nPROMPT\nOptimized for ChatGPT\nSave\n﻿\nTransform the uploaded photo of a mother and her son into a beautiful, emotional, hand-painted digital illustration. Preserve both original faces, facial features, skin tones, and identities accurately.\nThe mother is wearing a traditional yellow and orange printed saree with a purple blouse and purple saree border, with a small bindi and simple traditional jewelry.\nShe has a gentle, natural expression. Her son is standing beside her, wearing a simple off-white oversized T -shirt, with thick, curly black hair and a bright, genuine smile. He has his arm lovingly placed around his mother's shoulder.\nCreate a heartwarming mother-and-son bonding portrait filled with love, happiness, and emotional Warmn\nArt style: semi-realistic hand-painted digital illustration, textured brush strokes, detailed facial features, natural skin texture, warm earthy colors, artistic watercolor and acrylic painting effects.\nBackground: minimal cream-colored\ntextured paper with purple and orange\nCopy\n3\n0\nShare\nMODEL OR TOOL\nChatGPT\nTAGS\n# Family Prompts\n# Trending Prompts 📈\nPrompt details\n✨\nBest for\nChatGPT\n📝\nLength\nAbout 140 words\n#\nPrompt code\n#p544\n📷\nUses your own photo\nYes\nHow to use this prompt in ChatGPT\nTap Copy to copy the full Indian Mother and Son Photo Prompt - Copy & Paste prompt.\nOpen ChatGPT and start a new chat.\nUpload the photo you want to transform.\nPaste the prompt and send it.\nNot quite right? Ask it to change one detail at a time.\nTip\n\n💡 Tips for Better Results\n\nUpload a clear photo where both the mother and son have visible faces to help preserve their original identities.\nChoose a reference image with good lighting and minimal facial obstructions.\nClearly specify that both original faces, skin tones, facial features and expressions should remain recognizable.\nKeep the mother's yellow and orange saree, purple blouse and purple border clearly separated so the outfit details are not mixed.\nMention the small bindi and simple traditional jewelry for an authentic traditional appearance.\nPreserve the son's curly black hairstyle and bright smile rather than changing his natural appearance.\nDescribe the son's arm resting comfortably around his mother's shoulder to create a natural bonding pose.\nUse a balanced combination of watercolor softness and acrylic brush textures without making the faces look overly painted.\nKeep the cream-coloured background minimal so the mother and son remain the main focus.\nReview the hands, arms and facial details carefully to catch common AI illustration errors.\n\nCustomization Ideas\n\n- Saree colours: Try mustard yellow, orange, purple, maroon or green combinations.\n\n- Mother's jewelry: Experiment with small gold earrings, a simple necklace, bangles or traditional studs.\n\n- Mother's hairstyle: Choose a traditional bun, loose hair or neatly tied-back hair.\n\n- Son's outfit: Replace the off-white oversized T-shirt with a pastel shirt or a simple casual kurta.\n\n- Pose: Try a side hug, a forehead kiss, holding hands or standing close together.\n\n- Expression: Choose a gentle smile, a cheerful laugh or a peaceful emotional expression.\n\n- Art style: Explore soft watercolor, textured acrylic painting, digital gouache or semi-realistic illustration.\n\n- Background: Try cream paper, warm beige, subtle purple accents or soft orange brush patterns.\n\n- Artistic details: Add delicate floral elements, subtle paint splashes or gentle decorative borders.\n\n- Composition: Experiment with a close-up family portrait or a waist-up vertical illustration.\n\nMore prompts like this\nLatest Prompts\nViral New Year 2027 Kid Girl Photo Editing Prompt - Copy & Paste\nNew Year 2027 Kid Boy Photo Editing Prompt - Copy & Paste\nNew Year 2027 Kid Boy Magazine Cover Photo Prompt\nTrending New Year 2027 Kid Boy Photo Prompt – Copy & Paste\nBrowse Libraries\nBoys Trending\nGirls Prompts\nFestival Prompts\nGirls Trending Prompts\nBoys Prompts\nView All Libraries →\nTemplates & Guides\n\nReady-to-use CapCut, VN, and editing templates with step-by-step guides.\n\nAi Photo Prompts\nAi Tools Guide\nCapCut Templates\nWishes & Greetings\nBrowse Blog →\nAI Tools Shortcuts\nChatGPT Photo Commands\nView All AI Tools →\nInstagram Bio Ideas\nAttitude Insta Bio for Girl\nInstagram Bio For Girls\nInstagram Bios For Boys\nShort Instagram Bios For Girls\nView All Bio Ideas →\nMore libraries like this\n\nSimilar AI photo prompt collections — tap one to see every prompt inside.\n\nBoys Trending\n67 Prompts\nAnime Prompts\n12 Prompts\nKids Diwali Prompts\n16 Prompts\nFestival Prompts\n52 Prompts\nBlack & White Prompts\n11 Prompts\nKids Prompts\n24 Prompts\nWedding Prompts\n21 Prompts\nChild Boys\n15 Prompts\nIllustration\n13 Prompts\nGirls Trending Prompts\n49 Prompts\nView All Libraries\nPROMPT BIRD\n\nPrompt Bird is a free copy-paste library: AI photo editing prompts for Gemini and ChatGPT, AI tool shortcut codes, quotes in multiple languages, Instagram bio ideas, and editing templates and tutorials on our blog.\n\nFOLLOW US ON SOCIAL MEDIA\nEXPLORE\nHOME\nLIBRARIES\nGALLERY\nBLOG\nQUOTES\nINSTAGRAM BIO'S\nAi SLASH COMMAND'S\nQUICK LINKS\nABOUT\nCONTACT\nAI POLICY\nPRIVACY\nTERMS\nPROMPTS UPDATED DAILY\nDEC 10 2026\nJOIN\nTHE NEST 🪹\nGET NEW PROMPTS\nIN YOUR INBOX\n\nNo spam. Only fresh AI photo prompts every week.\n\nWebsite \nSUBSCRIBE →\n© 2026 PROMPT BIRD\n/\nALL RIGHTS RESERVED",
+      "description": "@promptbird.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：水彩母子温暖相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "水彩母子温暖相拥",
+      "copy_title": "亲子家庭+亲子家庭写真+水彩母子温暖相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9f6473a10b99b0bf4ad84dc8_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0e1f6406f6d43e1417740352",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/christmas-family-photo-prompt-with-santa-hats-sweaters",
+      "creator": "promptbird.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "→\nMENU\nMENU\nSEARCH →\nHome\n→\nAbout us\n→\nPrivacy Policy\n→\nContact us\n→\nTerms and Conditions\n→\nAi Policy\n→\nDisclaimer\n→\nGallary\n→\nBlog\n→\nQuotes\n→\nInstagram Bio's\n→\nChatGPT Photo Commands\n→\nPrompt Libraries\n→\nLOGIN\nCREATE ACCOUNT\nChristmas Prompts\nChristmas Family P…\nChristmas Family Photo Prompt with Santa Hats & Sweaters\n\nCreate a cozy Christmas family portrait of four with matching Santa hats, knitted sweaters, a glowing Christmas tree and a beautifully decorated living room.\n\nShared by @PromptBird • December 4, 2026\n\nPROMPT\nOptimized for ChatGPT\nSave\nUltra-Realistic Christmas Family Portrait – Cozy Luxury Christmas Celebration\n\nCreate an ultra-realistic, premium Christmas-themed family portrait using the separately uploaded photographs of each family member as individual facial identity references. Recreate the composition, family arrangement, outfits, warm expressions, festive decorations, and luxurious Christmas living-room atmosphere of the reference image.\n\nThe final image should look like a professionally captured family Christmas photograph, filled with warmth, happiness, love, and festive memories.\n\nMain Composition & Family Arrangement\n\nA beautiful family of four consisting of a father, mother, young daughter, and young son, sitting closely together on a luxurious cream-coloured sofa in a beautifully decorated modern living room.\n\nArrange the family naturally in a close, intimate group selfie-style portrait.\n\n- Father positioned on the right side, sitting comfortably with a warm, genuine smile.\n- Mother positioned slightly left of the father, leaning affectionately towards him.\n- Young daughter sitting in the front-left area, close to her mother, smiling happily at the camera.\n- Young son sitting in the front-right area, close to his father, with a cheerful natural smile.\n\nAll four family members should face the camera and look directly into the lens with joyful, relaxed expressions.\n\nTheir shoulders should gently touch, creating a natural sense of closeness and family bonding.\n\nThe composition should feel spontaneous and emotionally warm rather than stiff or artificially posed.\n\nFather – Appearance & Clothing\n\nThe father wears a premium cream-coloured knitted winter sweater with a soft, textured wool finish.\n\nHe has a classic bright-red Santa Claus hat with thick fluffy white fur trim and a white pom-pom.\n\nMaintain his natural hairstyle, facial structure, skin tone, beard, moustache, and individual facial characteristics from his uploaded reference photograph.\n\nGive him a relaxed posture and a beautiful genuine smile.\n\nMother – Appearance & Clothing\n\nThe mother wears an elegant deep-red Christmas sweater with a premium knitted texture and a comfortable winter fit.\n\nShe also wears a traditional red Santa hat with fluffy white fur trim and a white pom-pom.\n\nHer hair falls naturally around her shoulders in soft, beautiful waves.\n\nPreserve her original hairstyle, facial features, eye shape, nose, lips, skin tone, and natural appearance from her uploaded reference photograph.\n\nHer expression should be affectionate, cheerful, and naturally radiant.\n\nDaughter – Appearance & Clothing\n\nThe young daughter wears a beautiful deep-red knitted Christmas sweater with a cosy winter texture.\n\nShe wears a matching red Santa hat with fluffy white fur trim.\n\nHer hair should fall naturally around her shoulders, with realistic individual hair strands.\n\nPreserve her exact facial identity, age-appropriate facial proportions, natural skin tone, hairstyle, eyes, nose, and smile from her individual reference photograph.\n\nShe should have a sweet, joyful smile while sitting comfortably beside her mother.\n\nSon – Appearance & Clothing\n\nThe young son wears a premium ivory-white knitted winter sweater with realistic wool texture and detailed stitching.\n\nHe wears a classic red Santa Claus hat with thick fluffy white trim and a soft white pom-pom.\n\nPreserve his exact facial identity, hairstyle, natural skin tone, facial structure, eyes, nose, and smile using his individual reference photograph.\n\nHe should appear happy, relaxed, and naturally connected to his father.\n\nChristmas Living Room & Background\n\nCreate a luxurious modern Christmas living room with a warm, sophisticated festive atmosphere.\n\nThe background features:\n\n- A magnificent, tall Christmas tree positioned prominently on the right side behind the family.\n- The Christmas tree decorated with glowing warm-white fairy lights, elegant golden baubles, shiny red ornaments, champagne-gold decorations, and beautiful festive ribbons.\n- Several beautifully wrapped Christmas presents in red, gold, and cream packaging placed beneath the tree.\n- A decorative Christmas wreath with a large red bow hanging on the wall in the background.\n- Elegant cream-coloured sofas with soft cushions and cosy winter throws.\n- Large modern windows with subtle reflections of the Christmas lights.\n- Warm architectural interior lighting and sophisticated contemporary furniture.\n- Beautiful garlands with tiny golden fairy lights decorating the upper background.\n\nThe room should feel spacious, premium, welcoming, and beautifully decorated without looking overcrowded.\n\nForeground Christmas Decorations\n\nInclude a luxurious wooden coffee table in the foreground, partially visible at the bottom of the composition.\n\nDecorate it with:\n\n- Elegant golden candle holders containing softly glowing candles.\n- Beautiful shiny red and metallic-gold Christmas baubles.\n- Natural evergreen pine branches.\n- Small festive decorative ornaments.\n- A few beautifully wrapped Christmas gift boxes with red ribbons.\n\nThe candles should produce a gentle golden glow that adds depth and warmth to the foreground.\n\nLighting & Photography\n\nProfessional luxury Christmas family photography with realistic skin texture and beautiful cinematic lighting.\n\nUse warm golden ambient lighting throughout the room.\n\nThe Christmas tree lights should create a soft, beautiful bokeh effect in the background.\n\nFaces should be evenly illuminated with soft frontal lighting, preserving natural skin tones and facial details.\n\nCreate realistic shadows, subtle highlights, natural reflections, and beautiful depth separation between the family and the background.\n\nCapture the photograph using a premium full-frame camera with a 50mm portrait lens aesthetic.\n\nSharp focus on all four family members, with a softly blurred but recognisable festive background.\n\nWarm cinematic colour grading featuring rich Christmas reds, elegant golden highlights, cream neutrals, and natural skin tones.\n\nCRITICAL FACIAL IDENTITY PRESERVATION\n\nUse each uploaded family photograph as an independent and exact facial identity reference.\n\nPreserve the individual identity of all four family members separately.\n\nDo not mix, swap, combine, or recreate facial features between family members.\n\nMaintain their original:\n\n- Facial structures and proportions.\n- Eyes, eyebrows, and eye shapes.\n- Nose and lips.\n- Jawlines and cheeks.\n- Natural skin tones.\n- Hairstyles and distinctive facial characteristics.\n- Age-appropriate natural appearances.\n\nDo not artificially beautify, reshape, smooth, or modify their faces.\n\nThe generated family portrait must look like the actual four individuals from their respective reference photographs, not AI-generated substitutes.\n\nFinal Output & Quality\n\nUltra-realistic professional Christmas family photography, vertical 4:5 portrait composition, high resolution, premium editorial photography, natural expressions, authentic family interaction, detailed knitted clothing, realistic Santa hats, luxurious Christmas decorations, beautiful golden ambient lighting, and cinematic depth of field.\n\nMaintain the same family arrangement, overall framing, festive atmosphere, and visual composition as the uploaded reference image.\n\nNo text, no captions, no watermark, no logo, no extra people, no duplicated faces, no distorted hands, and no artificial-looking facial features.\nCopy\n0\n0\nShare\nMODEL OR TOOL\nChatGPT\nTAGS\n# Christmas Prompts\nPrompt details\n✨\nBest for\nChatGPT\n📝\nLength\nAbout 1029 words\n#\nPrompt code\n#p562\n📷\nUses your own photo\nYes\nHow to use this prompt in ChatGPT\nTap Copy to copy the full Christmas Family Photo Prompt with Santa Hats & Sweaters prompt.\nOpen ChatGPT and start a new chat.\nUpload the photo you want to transform.\nPaste the prompt and send it.\nNot quite right? Ask it to change one detail at a time.\nTip\n\n💡 Tips for Better Results\n\nUpload individual reference photos: Provide a separate, clear photograph of each family member. Front-facing images with visible facial features are generally more useful than group photos or heavily filtered selfies.\nChoose photographs with similar lighting: If the four reference photos have very different brightness, colour tones or image quality, the generated faces may look inconsistent. Use reasonably clear photographs with natural lighting.\nCheck everyone's facial identity: Pay particular attention to the children's faces. Image generators can sometimes make children look older, change their facial proportions or produce similar-looking faces for family members.\nReview the family arrangement: Make sure the mother and daughter remain together on the left and the father and son remain together on the right. Check that nobody is hidden behind another family member.\nCheck clothing colour consistency: The mother's and daughter's sweaters should remain deep red, while the father and son's sweaters should retain their cream and ivory-white colours. This contrast helps maintain the intended family styling.\nKeep the Christmas tree in proportion: A large decorated tree adds atmosphere, but it should not compete with the family. If it becomes too dominant, try reducing its visual prominence while retaining its festive decorations.\nWatch for overlapping faces: Closely seated family members can sometimes have merged shoulders, overlapping hair or unnatural head positions. Check the boundaries between each person's face and body.\nInspect the background decorations: Look for duplicated ornaments, unusually shaped baubles, floating presents or distorted candle holders. Small background errors can affect the realism of a detailed Christmas living room.\nCheck the final 4:5 crop: Ensure all four faces remain comfortably visible and the Christmas tree still has enough space in the composition. Avoid cropping the top of Santa hats or cutting off important parts of the family.\nGenerate additional variations if needed: If the family arrangement looks correct but one person's identity is inaccurate, try another generation while keeping the successful composition and festive styling unchanged.\n\nCustomization Ideas:\n\nYou can personalize the family portrait without losing its warm Christmas living-room atmosphere.\n\n- Sweater Colours: Try burgundy and ivory, forest green and cream, or matching red sweaters for a coordinated family appearance.\n\n- Family Arrangement: Experiment with the parents sitting behind the children, all four sitting side by side, or the children sitting together in front of their parents.\n\n- Christmas Tree Decorations: Choose a traditional red-and-gold theme, elegant champagne and white decorations, or a combination of red, green and gold.\n\n- Living Room Style: Replace the contemporary interior with a cosy traditional living room featuring wooden furniture, warm cushions and a fireplace.\n\n- Christmas Lighting: Try soft golden fairy lights for a warm family atmosphere or brighter white lighting for a cleaner professional photography appearance.\n\n- Festive Accessories: Add matching Christmas scarves, subtle winter accessories or coordinated knitted outfits while retaining the Santa hats.\n\n- Foreground Decorations: Experiment with different candle holders, pine arrangements, gift boxes and Christmas ornaments to create a more personalised festive setting.\n\n- Photography Mood: Choose a relaxed family selfie appearance, a polished Christmas catalogue style or a softer cinematic family portrait.\n\nMore prompts like this\nLatest Prompts\nViral New Year 2027 Kid Girl Photo Editing Prompt - Copy & Paste\nNew Year 2027 Kid Boy Photo Editing Prompt - Copy & Paste\nNew Year 2027 Kid Boy Magazine Cover Photo Prompt\nTrending New Year 2027 Kid Boy Photo Prompt – Copy & Paste\nBrowse Libraries\nBoys Trending\nGirls Prompts\nFestival Prompts\nGirls Trending Prompts\nBoys Prompts\nView All Libraries →\nTemplates & Guides\n\nReady-to-use CapCut, VN, and editing templates with step-by-step guides.\n\nAi Photo Prompts\nAi Tools Guide\nCapCut Templates\nWishes & Greetings\nBrowse Blog →\nAI Tools Shortcuts\nChatGPT Photo Commands\nView All AI Tools →\nInstagram Bio Ideas\nAttitude Insta Bio for Girl\nInstagram Bio For Girls\nInstagram Bios For Boys\nShort Instagram Bios For Girls\nView All Bio Ideas →\nMore libraries like this\n\nSimilar AI photo prompt collections — tap one to see every prompt inside.\n\nBoys Trending\n67 Prompts\nGirls Prompts\n58 Prompts\nFestival Prompts\n52 Prompts\nGirls Trending Prompts\n49 Prompts\nBoys Prompts\n45 Prompts\nDevotional Prompts\n38 Prompts\nGirls Diwali Prompts\n38 Prompts\nBoys DP Prompts\n34 Prompts\nBoys Diwali Prompts\n32 Prompts\nChristian Wedding Prompts\n31 Prompts\nView All Libraries\nPROMPT BIRD\n\nPrompt Bird is a free copy-paste library: AI photo editing prompts for Gemini and ChatGPT, AI tool shortcut codes, quotes in multiple languages, Instagram bio ideas, and editing templates and tutorials on our blog.\n\nFOLLOW US ON SOCIAL MEDIA\nEXPLORE\nHOME\nLIBRARIES\nGALLERY\nBLOG\nQUOTES\nINSTAGRAM BIO'S\nAi SLASH COMMAND'S\nQUICK LINKS\nABOUT\nCONTACT\nAI POLICY\nPRIVACY\nTERMS\nPROMPTS UPDATED DAILY\nDEC 10 2026\nJOIN\nTHE NEST 🪹\nGET NEW PROMPTS\nIN YOUR INBOX\n\nNo spam. Only fresh AI photo prompts every week.\n\nWebsite \nSUBSCRIBE →\n© 2026 PROMPT BIRD\n/\nALL RIGHTS RESERVED",
+      "description": "@promptbird.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：圣诞帽四口暖光",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "节庆",
+      "image_description": "圣诞帽四口暖光",
+      "copy_title": "亲子家庭+节庆+圣诞帽四口暖光+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0e1f6406f6d43e1417740352_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:23bdde583b6b6e5247969b44",
+      "platform": "other",
+      "post_url": "https://imagepromptlab.com/mother-and-daughter-prompt-for-gemini",
+      "creator": "imagepromptlab.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Home\nPrompt Generator\nLatest Prompts\nTrending Prompts\nCategories ▾\nTools ▾\nResults\nBlogs\nOpen Generator →\nSkip to content\n\nHome » Occasions » Mother and Daughter Prompt for Gemini AI: 6 Portrait Prompts for Desi Girls\n\nMother and Daughter Prompt for Gemini AI: 6 Portrait Prompts for Desi Girls\nBy Priya Sharma / December 2, 2026\n\nA mother and daughter prompt for Gemini turns one photo of you both into a portrait that looks like it was shot by a professional. Upload one photo with both of you in it, copy a prompt from this page, and Gemini keeps both faces exactly the same while it changes the setting, the outfits, and the light. All 6 prompts below work for Mother’s Day and for any day you want a proper photo together. Each one is free to copy, needs no signup, and was tested in Gemini before publishing.\n\nHow to Use These Mother and Daughter Prompts\nOpen Gemini and sign in with your Google account.\nUpload ONE photo that has both you and your mother in it. A clear front photo in daylight works best.\nCopy one prompt from this page and paste it with your photo.\nWait for Gemini to make the portrait, then check both faces first. If a face looks off, run the same prompt again.\nDownload the portrait you like. You can also try the Gemini AI Prompt Generator to build your own version.\nStudio Portraits\nMother Daughter Studio Portrait\nGemini AI Prompt\nMother Daughter Studio Portrait\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a warm studio portrait of a mother and daughter standing close together, the mother’s arm gently around her daughter’s shoulder, both looking at the camera with soft smiles. The mother wears a deep maroon silk saree with a modest blouse, fully covered, and the daughter wears a cream embroidered kurta with straight trousers. The backdrop is a plain warm grey studio wall with soft even light and no props. The photo looks like a professional family studio portrait, sharp and clean with real skin texture and true to life colours. The camera is a Canon EOS R5 with an 85mm f/1.4 lens, at eye level, with shallow depth of field and natural skin texture. Make the result ultra realistic, sharp and clean, with balanced colours and no beauty filter. Both outfits stay modest and fully covered, two adult women only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nMother Daughter Black and White Fine Art Studio\nGemini AI Prompt\nMother Daughter Black and White Fine Art Studio\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a black and white fine art studio portrait of a mother and daughter, the daughter seated on a wooden stool and the mother standing behind her with a hand resting on her shoulder, both looking at the camera with calm soft smiles. The mother wears a dark charcoal salwar kameez with a plain dupatta, fully covered, and the daughter wears a light grey kurta with straight trousers. The backdrop is a plain mid grey studio wall, and the light is soft and directional from one side, with gentle shadows that shape both faces. The whole photo is fully black and white with rich greys and deep blacks, no colour at all. The camera is a Sony A7 III with a 50mm f/1.8 lens, at eye level, with crisp detail and natural skin texture. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, two adult women only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nOutdoor Portraits\nMother Daughter Golden Hour Garden Walk\nGemini AI Prompt\nMother Daughter Golden Hour Garden Walk\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a golden hour portrait of a mother and daughter walking side by side on a garden path, holding hands, both looking at the camera with soft smiles. The mother wears a teal cotton saree with a modest blouse, fully covered, and the daughter wears a peach floral kurta with white trousers. Behind them are green trees, soft flowers, and warm evening sunlight coming through the leaves. The light is golden and soft on both faces, with natural shadows on the path. The photo looks like a candid family photo taken in a real garden, sharp and clear with real skin texture and warm natural colours. The camera is a Nikon Z6 II with a 35mm f/1.8 lens, at eye level, with natural depth of field and true to life colours. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, two adult women only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nMother Daughter Flower Market Candid\nGemini AI Prompt\nMother Daughter Flower Market Candid\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a candid portrait of a mother and daughter at a flower market, standing close together in front of a stall full of marigolds and roses, both looking at the camera with soft smiles. The mother wears a mustard yellow salwar kameez with a plain dupatta, fully covered, and the daughter wears a light green kurta with white trousers and a small flower tucked behind one ear. The market is softly blurred behind them, with warm morning light and natural colours. The photo looks like a real photo taken by a family member, sharp and clear with real skin texture and true to life colours. The camera is a Fujifilm X-T5 with a 56mm f/1.2 lens, at eye level, with shallow depth of field and natural skin texture. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, two adult women only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nAt Home and Traditional\nMother Daughter Cozy Home Portrait\nGemini AI Prompt\nMother Daughter Cozy Home Portrait\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a cozy home portrait of a mother and daughter sitting together on a sofa, the daughter leaning gently against her mother’s shoulder, both looking at the camera with soft smiles. The mother wears a soft blue cotton kurta with straight trousers, fully covered, and the daughter wears a cream knitted sweater with dark trousers. Behind them is a plain living room wall with a small plant and a warm lamp, with soft evening light from a window. The photo feels warm and homely, like a real family photo taken at home, sharp and clear with real skin texture and natural colours. The camera is a Canon R6 with a 24-70mm lens at 50mm, at eye level, with natural depth of field and true to life colours. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, two adult women only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nMother Daughter Traditional Saree Portrait\nGemini AI Prompt\nMother Daughter Traditional Saree Portrait\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a festive portrait of a mother and daughter standing side by side in a bright courtyard with soft daylight. The mother wears a deep red silk saree with a gold border and a modest blouse, fully covered, and the daughter wears a red and gold lehenga with a matching dupatta draped over one shoulder. Both smile softly, looking at the camera. Behind them is a plain cream wall with a potted plant and gentle shadows. The photo looks like a professional festive family portrait, sharp and clean with real skin texture and rich true to life colours. The camera is a Sony A7C with an 85mm f/1.8 lens, at eye level, with shallow depth of field and natural skin texture. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, two adult women only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\n\nTry the father and daughter prompts for a matching portrait with your father, or the father and son prompts for your brother.\n\nTips for the Best Mother and Daughter Portrait\n\nUse one photo with both of you in it. Gemini keeps both faces the same when it can see both faces in the same photo, so do not upload two separate photos. A clear front photo in daylight works best, and both faces should be fully visible with no sunglasses or hands covering a face. If the result changes a face, run the same prompt again before you change anything else. Keep the outfits simple and the background plain for the first try, then add a market or garden setting once you know the faces stay the same. You can fix a dull or dark photo first with a Gemini AI editing prompt and then use one of the prompts above.\n\nMake Your Own Mother and Daughter Prompt\n\nStart with the face line from any prompt on this page, then change three things only: the setting, the outfits, and the light. For example, keep the studio portrait and change the backdrop to a beach at sunset, or keep the garden walk and change the outfits to matching white kurtas. Change one thing at a time so you can see what works. The Gemini AI Prompt Generator builds the same structure for you if you want a faster start. If you w",
+      "description": "@imagepromptlab.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：黑白母女座椅相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://imagepromptlab.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黑白母女座椅相依",
+      "copy_title": "亲子家庭+亲子家庭写真+黑白母女座椅相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_23bdde583b6b6e5247969b44_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e08ed9775b0d692b301b509e",
+      "platform": "other",
+      "post_url": "https://imagepromptlab.com/mother-and-son-prompt-for-gemini",
+      "creator": "imagepromptlab.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Home\nPrompt Generator\nLatest Prompts\nTrending Prompts\nCategories ▾\nTools ▾\nResults\nBlogs\nOpen Generator →\nSkip to content\n\nHome » Occasions » Mother and Son Prompt for Gemini AI: 6 Portrait Prompts for Desi Boys\n\nMother and Son Prompt for Gemini AI: 6 Portrait Prompts for Desi Boys\nBy Priya Sharma / December 3, 2026\n\nA mother and son prompt for Gemini turns one photo of you both into a portrait that looks like it was shot by a professional. Upload one photo with both of you in it, copy a prompt from this page, and Gemini keeps both faces exactly the same while it changes the setting, the outfits, and the light. All 6 prompts below work for Mother’s Day and for any day you want a proper photo together. Each one is free to copy, needs no signup, and was tested in Gemini before publishing.\n\nHow to Use These Mother and Son Prompts\nOpen Gemini and sign in with your Google account.\nUpload ONE photo that has both you and your mother in it. A clear front photo in daylight works best.\nCopy one prompt from this page and paste it with your photo.\nWait for Gemini to make the portrait, then check both faces first. If a face looks off, run the same prompt again.\nDownload the portrait you like. You can also try the Gemini AI Prompt Generator to build your own version.\nStudio Portraits\nMother Son Studio Portrait\nGemini AI Prompt\nMother Son Studio Portrait\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a warm studio portrait of a mother and son standing close together, the mother’s arm gently around her son’s shoulder, both looking at the camera with soft smiles. The mother wears a deep maroon silk saree with a modest blouse, fully covered, and the son wears a cream kurta with straight trousers. The backdrop is a plain warm grey studio wall with soft even light and no props. The photo looks like a professional family studio portrait, sharp and clean with real skin texture and true to life colours. The camera is a Canon EOS R5 with an 85mm f/1.4 lens, at eye level, with shallow depth of field and natural skin texture. Make the result ultra realistic, sharp and clean, with balanced colours and no beauty filter. Both outfits stay modest and fully covered, one adult mother and one adult son only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nMother Son Black and White Fine Art Studio\nGemini AI Prompt\nMother Son Black and White Fine Art Studio\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a black and white fine art studio portrait of a mother and son, the son seated on a wooden stool and the mother standing behind him with a hand resting on his shoulder, both looking at the camera with calm smiles. The mother wears a dark charcoal salwar kameez with a plain dupatta, fully covered, and the son wears a dark charcoal kurta with straight trousers. The backdrop is a plain mid grey studio wall, and soft directional light from one side shapes both faces with gentle shadows. The whole photo is black and white with rich greys and deep blacks, no colour at all. The camera is a Sony A7 III with a 50mm f/1.8 lens, at eye level, with crisp detail and natural skin texture. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, one adult mother and one adult son only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nOutdoor Portraits\nMother Son Golden Hour Garden Walk\nGemini AI Prompt\nMother Son Golden Hour Garden Walk\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a golden hour portrait of a mother and son walking side by side on a garden path, the son’s arm around his mother’s shoulder, both smiling softly at the camera. The mother wears a teal cotton saree with a modest blouse, fully covered, and the son wears a light blue kurta with white trousers. Behind them are green trees and soft flowers, with warm evening sunlight through the leaves. Golden light falls softly on both faces, with natural shadows on the path. The photo looks like a candid family photo from a real garden, sharp and clear with real skin texture and warm natural colours. The camera is a Nikon Z6 II with a 35mm f/1.8 lens, at eye level, with natural depth of field and true to life colours. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, one adult mother and one adult son only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nMother Son Evening Park Candid\nGemini AI Prompt\nMother Son Evening Park Candid\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a candid portrait of a mother and son sitting together on a wooden park bench, the mother holding a small cup of tea and the son sitting close beside her, both looking at the camera with soft smiles. The mother wears a mustard yellow salwar kameez with a plain dupatta, fully covered, and the son wears a plain white shirt with dark trousers. Behind them are green trees and a quiet walking path, softly blurred, with warm evening light and natural colours. The photo looks like a real photo taken by a family member, sharp and clear with real skin texture and true to life colours. The camera is a Fujifilm X-T5 with a 56mm f/1.2 lens, at eye level, with shallow depth of field and natural skin texture. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, one adult mother and one adult son only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nAt Home and Traditional\nMother Son Cozy Home Portrait\nGemini AI Prompt\nMother Son Cozy Home Portrait\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a cozy home portrait of a mother and son sitting together on a sofa, the son leaning gently against his mother’s shoulder, both looking at the camera with soft smiles. The mother wears a soft blue cotton kurta with straight trousers, fully covered, and the son wears a cream knitted sweater with dark trousers. Behind them is a plain living room wall with a small plant and a warm lamp, with soft evening light from a window. The photo feels warm and homely, like a real family photo taken at home, sharp and clear with real skin texture and natural colours. The camera is a Canon R6 with a 24-70mm lens at 50mm, at eye level, with natural depth of field and true to life colours. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, one adult mother and one adult son only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\nMother Son Traditional Kurta Portrait\nGemini AI Prompt\nMother Son Traditional Kurta Portrait\n\nUse my uploaded photo as reference. Preserve exact faces, skin tones, features, and hairstyle of both subjects exactly as they appear in the photo. Do not change, imagine, or alter any facial features. Create a festive portrait of a mother and son standing side by side in a bright courtyard with soft daylight. The mother wears a deep red silk saree with a gold border and a modest blouse, fully covered, and the son wears a cream kurta with a gold embroidered waistcoat and white trousers. Both smile softly, looking at the camera. Behind them is a plain cream wall with a potted plant and gentle shadows. The photo looks like a professional festive family portrait, sharp and clean with real skin texture and rich true to life colours. The camera is a Sony A7C with an 85mm f/1.8 lens, at eye level, with shallow depth of field and natural skin texture. Make the result ultra realistic, sharp and clean, with no beauty filter. Both outfits stay modest and fully covered, one adult mother and one adult son only in the frame, no other people and no children.\nView Full Prompt\nCopy Prompt\n🔗 Share\n🤍\n0\n\nTry the mother and daughter prompts for a matching portrait with your sister, or the father and son prompts for your father.\n\nTips for the Best Mother and Son Portrait\n\nUse one photo with both of you in it. Gemini keeps both faces the same when it can see both faces in the same photo, so do not upload two separate photos. A clear front photo in daylight works best, and both faces should be fully visible with no sunglasses or hands covering a face. If the result changes a face, run the same prompt again before you change anything else. Keep the outfits simple and the background plain for the first try, then add a park or garden setting once you know the faces stay the same. You can fix a dull or dark photo first with a Gemini AI editing prompt and then use one of the prompts above.\n\nMake Your Own Mother and Son Prompt\n\nStart with the face line from any prompt on this page, then change three things only: the setting, the outfits, and the light. For example, keep the studio portrait and change the backdrop to a beach at sunset, or keep the garden walk and change the outfits to matching white kurtas. Change one thing at a time so you can see what works. The Gemini AI Prompt Generator builds the same structure for you if you want a faster start. If you want a retro look instead, try the 1980s studio portrait prompts for a studio style",
+      "description": "@imagepromptlab.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：黑白母子温柔相伴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://imagepromptlab.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黑白母子温柔相伴",
+      "copy_title": "亲子家庭+亲子家庭写真+黑白母子温柔相伴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e08ed9775b0d692b301b509e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:6e4270142efb02642079ccf6",
+      "platform": "other",
+      "post_url": "https://sushilprompt.com/appa-ponnu-gemini-prompts",
+      "creator": "sushilprompt.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Join WhatsApp Channel\nSkip to content\nSushil Prompts\nGemini Prompts\nChatGPT Prompts\nFamily Prompts\nGirl Prompts\nBoy Prompts\nSearch\nRecreating Memories: Try Trending Appa Ponnu Gemini Prompts to Bring Your Photos to Life\n\nAppa Ponnu Gemini Prompts For Gemini AI: Let’s be honest for a second. We all have that one photo we wish we had. Maybe it’s a picture with a father who passed away too soon, or perhaps it’s just a desire to capture a perfect traditional family moment that never happened in real life.\n\nLately, I’ve been seeing a beautiful trend taking over social media feeds especially within the Tamil community where people are using AI to create stunning Appa Ponnu (Father-Daughter) portraits. It’s emotional, it’s nostalgic, and thanks to tools like Google Gemini, it’s easier than you think.\n\nIf you’ve been searching for the best prompt for Gemini AI father and daughter photo editing, you’ve come to the right place. As someone who has spent hours tweaking AI models to get that perfect “human” look, I’m going to share the exact scripts you need. No robotic outputs, just pure emotion.\n\nLet’s dive in and try trending gemini appa ponnu prompts that actually work.\n\nBest Thiruchitrambalam Gemini Prompt for Gemini: Create Cinematic Tamil Movie AI Photos\nWhy Is Everyone Obsessed with the Appa Ponnu Gemini Prompt?\n\nIt’s not just about technology; it’s about closure and connection.\n\nI recently tried to merge an old, blurry photo of a friend’s late father with a recent photo of her. The result wasn’t just pixels it was tears of joy. The appa ponnu photo editing gemini prompt trend has exploded because it allows us to bridge the gap between the past and present. Whether you want a family photo prompt that looks like a studio session or a grainy, nostalgic memory, the right words can make the AI act like a professional photographer.\n\nBut here is the secret: Photo Editing AI is only as good as the instructions you give it. If you just say “create a photo of dad and daughter,” you’ll get a cartoon. You need to be specific about lighting, texture, and emotion.\n\nBest Appa Ponnu Photo Editing Prompts in Gemini (Tamil Style & Traditional)\n\nI have curated these father and daughter prompts based on specific styles from high-definition realism to emotional nostalgia. You can use these as a Gemini ai photo prompt copy paste resource.\n\nPrompt 1\n\n\n“create a beautiful, high-quality image of me and your dad, bringing your memories to life. Since you mentioned you lost your dad 27 years ago, I will create an image that respectfully and beautifully portrays the bond between a daughter and her father, using a “live” feel, HD clarity, and a DSLR camera effect. Pls exact pic image create. I will create an image of a daughter and her dad in a warm, loving embrace, as if captured in a perfect, timeless moment”\n\nCopy Prompt\nPrompt 2\n\n\n“I am giving two photos – one of me and one of my father. Please generate a realistic portrait where we are together in a studio-like setting. Make my father seated on a chair, wearing a traditional white shirt and white veshti (dhoti) with a golden border, and a small red tilak on his forehead. Place me sitting casually on the floor next to him, wearing a Kanjeevaram (Kanchipuram) Silk saree. Keep the background softly blurred with warm lighting for a natural and realistic look, similar to a professional family portrait.”\n\nCopy Prompt\nAppa Ponnu Prompt In Gemini Latest\nPrompt 3\n\n\n“A warm and smiling portrait of an Indian father and his teenage daughter. The father has a full beard and dark hair, wearing a patterned grey cardigan over a light-colored shirt. He has his arm around his daughter. The daughter has long, dark hair, is smiling brightly, and is wearing a red and white patterned dress or top. They are embracing each other, looking directly at the viewer with genuine happiness. The background is a plain, light-colored wall.”\n\nCopy Prompt\nPrompt 4\n\n\n“I lost my father and i don’t have any photo with him so i want to see a realistic photo of me with my mother as if taken today. Keep me and my father exactly the same as in photo, and place us side by side in a natural, warm pose-standing together, with me leaning into her in a gentle side hug. If the merge cannot be achieved, then generate a realistic image of us standing side by side in that pose, with accurate facial details and natural proportions. Background: minimal and softly keeping all focus on us. Ensure golden-hour sunlight is falling gently on our faces (not from behind), giving a warm, glowing highlight to our expressions. Style: realistic yet nostalgic, with a grainy retro film texture, dreamy atmosphere, soft glow, and slight fading to create the look of an old polaroid photograph. Final image size: 9:16 ratio, wide frame, balanced composition, emotional and timeless.”\n\nCopy Prompt\nPrompt 5\n\n\n“A professional studio portrait of father and daughter with a dark background. An older man with gray hair and beard is sitting on a carved wooden throne-like chair, wearing a traditional South Indian white shirt and dhoti with a golden border. He looks serious and composed, hands clasped together. Standing beside him is a younger woman with curly hair, wearing a Salem Silk, looking confidently at the camera. The mood is formal and dignified, with a focus on tradition, authority, and family bond.”\n\nCopy Prompt\nGemini Edit Appa Ponnu Prompt In Tamil Latest\nPrompt 6\n\n\n“A formal portrait of an Indian father and his teenage daughter. The father is on the right, with short dark hair and a mustache, wearing a teal button-up shirt and a white ‘mundu’ or dhoti. His right hand is resting gently on his daughter’s shoulder. The daughter is on the left, with long dark hair, wearing a purple ‘salwar kameez’ with intricate white embroidery on the neckline, and a white floral-patterned ‘dupatta’ draped over her left shoulder. Both are looking directly at the camera with a neutral expression. There’s a soft, dramatic shadow on the wall behind them from an unseen light source, giving a warm, slightly vintage feel to the image. do not change the faces”\n\nCopy Prompt\nPrompt 7\n\n\n“Create image of a father and doughter, stand for a formal studio portrait. The father, with a distinguished gray beard and white hair, is seated on a carved wooden throne-like chair. He wears a traditional white veshti and shirt. The daughter stands behind him, arms crossed, dressed in an olive-green deep-neck kurtie with delicate mirror-work accents. The background is a solid, dark gray. The lighting is soft and even, highlighting their faces and the intricate details of the chair. The overall tone is one of dignity and respect”\n\nCopy Prompt\nPrompt 8\n\n\n“Take a photo taken with a camera. The photo should look like anch ordinary photograph, without an explicit subject or property. The photo should have a slight blur and a consistent light source, like a flash from a dark room, scattered throughout the photo. No grains. Don’t change the face and body. Change the background behind those two people with white curtains. With my father in the middle and make it look like a family picture.”\n\nCopy Prompt\nPrompt 9\n\n\n“Father wearing a simple kurta, blessing his 30-year-old daughter in a traditional saree before she leaves home, warm golden sunset light, gentle smiles, cinematic realism – prompt for gemini ai father and daughter photo.”\n\nCopy Prompt\nFather And Daughter Prompt For Gemini Copy Paste\nPrompt 10\n\n\n“Indian father and teen daughter with slightly chubby faces posing together in front of light-colored curtains, father in a classic white shirt, daughter in a pastel blue ethnic dress with embroidery, both embracing each other closely, soft natural lighting with an old photo look.”\n\nCopy Prompt\nPrompt 11\n\n\n“Take a photo taken with a Polaroid camera. The photo should look like anch ordinary photograph, without an explicit subject or property. The photo should have a slight blur and a consistent light source, like a flash from a dark room, scattered throughout the photo. Don’t change the face. Change the background behind those two people with white curtains. With my father and me make cute poses”\n\nCopy Prompt\nPrompt 12\n\n\n“Make them hugging like father and daughter. and a photo taken with quality camara 16K.the photo should like an ordinary photograph, without an explicit subject property. do not change the faces.”\n\nCopy Prompt\nAppa Ponnu Photo Editing Gemini\nPrompt 13\n\n\n“A formal portrait of an Indian father and his teenage daughter. The father is on the right, with short dark hair and a mustache, wearing a light blue kurta with traditional embroidery and a beige ‘mundu’ or dhoti. His right hand is resting gently on his daughter’s shoulder. The daughter is on the left, with long dark hair, wearing a green ‘salwar kameez’ with delicate gold embroidery on the neckline, and a light pink floral-patterned ‘dupatta’ draped over her left shoulder. She has a warm smile on her face. Both are looking directly at the camera with a neutral expression. There’s a soft, dramatic shadow on the wall behind them from an unseen light source, giving a warm, slightly vintage feel to the image.”\n\nCopy Prompt\nHow To Use Appa Ponnu Prompts in Gemini (Step-by-Step)\n\nYou don’t need special skills. Just follow this simple flow:\n\nOpen Gemini web or app\nUpload image of your father and yourself.\nSelect the image-generation mode.\nCopy one of the father prompts above or adapt it to your style.\nSent for Generation\nDownload High quality image.\n✨ Create Image\nFAQs\n1. Can I create a photo with my father if he passed away long ago?\n\nYes. If you have his photo, Gemini can merge both images. If not, the AI can create a respectful, realistic portrait matching your description.\n\n2. Will the father–daughter photo look natural?\n\nWith detailed gemini ai appa ponnu prompts, the output often looks close to a professionally taken picture.\n\n3. Do I need Photoshop skills?\n\nNo. Gemini app handles the heavy work. You only need clear instructions.\n\n4. Can I c",
+      "description": "@sushilprompt.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：父女暖光额头相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://sushilprompt.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父女暖光额头相依",
+      "copy_title": "亲子家庭+亲子家庭写真+父女暖光额头相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_6e4270142efb02642079ccf6_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:43ad0f7c657a359858c9b92d",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/mother-daughter-matching-chanderi-saree-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\nYour photo\nAI result\nGirls\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nFamily AI Photo Prompts\n/\nMother and Daughter Matching Saree\nMother and Daughter Matching Saree AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this Mother and Daughter Matching Saree AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nEdit the uploaded photos: one of the parent and one of the child. Use each person as their own identity reference and keep each face exactly as it is: face shape, eyes, nose, lips, skin tone, age and hair. Keep the two people clearly separate.\n\nIn a home veranda with cream walls and a deep wooden window seat, the older woman sits by the window while her adult daughter sits beside her and rests a hand over hers. Frame them together from the knees up as they turn towards each other with quiet smiles.\n\nStyling: matching sage Chanderi silk-cotton sarees with a thin gold border, a low bun and gold studs for the mother, and a loose braid and tiny gold hoops for her adult daughter.\n\nSoft daylight from the window brushes both faces and picks out the woven borders. Real photo look, natural skin texture, true-to-life colours, crisp detail. 4:5 frame. No watermark.\nCopy prompt\nSave\n\nIn these collections:\nFamily AI Photo Prompts\nSaree AI Photo Prompts\nAI Photo Prompts for Girls\nGemini AI Photo Prompts\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nA deep wooden window seat holds two women in matching sage Chanderi sarees. The mother sits closest to the window, and her adult daughter rests a hand over hers. They turn towards each other with quiet smiles, framed from the knees up. The mother wears a low bun and gold studs, while the daughter has a loose braid and tiny gold hoops.\n\nMake it yours\n\nWant to know more? Read about Chanderi sarees on Wikipedia.\n\nHow to make this mother and daughter matching saree photo\nPick a clear photo of you and your child\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nChoose matching dusty rose sarees for a warmer version.\n\nPaste with your photo\n\nOpen ChatGPT or Gemini, upload your photo, paste and send.\n\nFine-tune it\n\nAsk for both faces and both hands in clear view.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：绿纱丽母女相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "绿纱丽母女相依",
+      "copy_title": "亲子家庭+亲子家庭写真+绿纱丽母女相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_43ad0f7c657a359858c9b92d_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:05f19b999756bb39e16e5ec0",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/cream-backdrop-family-portrait-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\nPortrait\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nKids & Baby AI Photo Prompts\n/\nCream Backdrop Family Portrait\nCream Backdrop Family Portrait AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this Cream Backdrop Family Portrait AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nUse the two uploaded parent photos as separate identity references for the father and mother. Keep each parent's face shape, eyes, nose, lips, skin tone, age and hair. Invent the other family members described in the scene with no reference photos.\n\nOn a seamless cream studio backdrop with a low oak bench, seat the parents close together and have their son and daughter stand at either end of the bench, turned slightly inwards. Invent both children from scratch with no reference photos, and frame everyone straight on at eye level.\n\nStyling: matching beige and white outfits: the father's sand linen jacket over a white shirt, the mother's white blouse and beige trousers, the son's beige trousers and white shirt, and the daughter's white dress with a beige sash.\n\nLarge soft light from camera left, gentle shadows and a composed studio finish. Keep natural skin texture, soft fabric detail and lifelike colour. 4:5 frame. No watermark.\nCopy prompt\nSave\n\nIn these collections:\nKids & Baby AI Photo Prompts\nFamily AI Photo Prompts\nBackground Change AI Photo Prompts\nPortrait AI Photo Editing Prompts\nGemini AI Photo Prompts\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nA low oak bench sets the centre of this studio portrait. The parents sit together while their son and daughter stand at opposite ends and turn slightly towards them. From the father's sand linen jacket to the daughter's sash, each person wears a different combination of beige and white. Soft light from the left brings out the fabric against the cream backdrop.\n\nMake it yours\n\nWant to know more? Read about portrait photography on Wikipedia.\n\nHow to make this cream backdrop family portrait\nPick a clear photos of the parents\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nSwap sand beige for warm grey.\n\nPaste with your photo\n\nUse ChatGPT & Gemini for this prompt. In either app, upload the parent photos, paste and send.\n\nFine-tune it\n\nAsk for all four faces on the same focus plane.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：奶油背景四口合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "奶油背景四口合影",
+      "copy_title": "亲子家庭+亲子家庭写真+奶油背景四口合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_05f19b999756bb39e16e5ec0_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4db82a6428fd89c60aa3d72c",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/white-flower-toddler-family-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\nCouple\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nKids & Baby AI Photo Prompts\n/\nWhite Flower Garden Family\nWhite Flower Garden Family AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this White Flower Garden Family AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nUse the two uploaded parent photos as separate identity references for the father and mother. Keep each parent's face shape, eyes, nose, lips, skin tone, age and hair. Invent the other family members described in the scene with no reference photos.\n\nIn a garden path bordered by low white cosmos and tall white snapdragons, the father holds their toddler at chest height while the mother steadies the child's back and leans in with a smile. Invent the toddler with no reference photo, and frame the three from the waist up with a few white blooms softly blurred in front.\n\nStyling: a pale sage shirt for the father, a soft blue cotton dress for the mother and a cream romper for the toddler.\n\nSoft daylight through a light cloud, fresh greens and a quiet garden feel. Keep natural skin texture, soft fabric detail and lifelike colour. 4:5 frame. No watermark.\nCopy prompt\nSave\n\nIn these collections:\nKids & Baby AI Photo Prompts\nFamily AI Photo Prompts\nCouple AI Photo Prompts\nGemini AI Photo Prompts\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nWhite cosmos and snapdragons line the path around the family. The father lifts the toddler to chest height and the mother supports the child's back as she leans in. Her soft blue dress and his pale sage shirt pick up the cooler tones in the garden. Near the bottom edge, a few white flowers blur softly in the gentle outdoor light.\n\nMake it yours\n\nWant to know more? Read about cosmos flowers on Wikipedia.\n\nHow to make this white flower garden family photo\nPick a clear photos of the parents\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nSwap the cosmos for white daisies.\n\nPaste with your photo\n\nUse ChatGPT & Gemini for this prompt. In either app, upload the parent photos, paste and send.\n\nFine-tune it\n\nAsk for flowers to stay below the family’s faces.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：白花树下亲子合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "白花树下亲子合影",
+      "copy_title": "亲子家庭+亲子家庭写真+白花树下亲子合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4db82a6428fd89c60aa3d72c_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:db02357deef46c1c53979547",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/home-together-typography-family-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\n💑 Couple\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nKids & Baby AI Photo Prompts\n/\nHome Together Poster Family\nHome Together Poster Family AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this Home Together Poster Family AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nUse the two uploaded parent photos as separate identity references for the father and mother. Keep each parent's face shape, eyes, nose, lips, skin tone, age and hair. Invent the other family members described in the scene with no reference photos.\n\nOn a warm ivory poster with a fine paper grain and a small studio portrait area below the headline, set the exact headline “Home is where we are together” in large dark brown serif type above a small portrait of the parents sitting with their child between them. Invent the child with no reference photo and leave a clear band of space between the letters and the family's heads.\n\nStyling: a dark teal shirt for the father, a soft ivory dress for the mother and a muted mustard sweater for their child.\n\nGentle light on the portrait from upper left, matte paper and a clean print finish. Keep natural skin texture, soft fabric detail and lifelike colour. 4:5 frame. No watermark.\nCopy prompt\nSave\n\nIn these collections:\nKids & Baby AI Photo Prompts\nFamily AI Photo Prompts\nPoster & Magazine Cover AI Photo Prompts\nChatGPT Photo Editing Prompts\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nOn a lightly textured ivory poster, dark brown serif letters spell out ?Home is where we are together?. The words sit above a smaller portrait of the parents and their child. Teal, ivory and mustard clothing give the portrait a muted block of colour. A gap beneath the lettering lets you take in the words before looking down at their faces.\n\nMake it yours\n\nWant to know more? Read about typography on Wikipedia.\n\nHow to make this home together poster family photo\nPick a clear photos of the parents\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nReplace the headline with your own short family saying.\n\nPaste with your photo\n\nUse ChatGPT & Gemini for this prompt. In either app, upload the parent photos, paste and send.\n\nFine-tune it\n\nAsk for the exact wording in two balanced lines.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：家在一起温暖海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "家在一起温暖海报",
+      "copy_title": "亲子家庭+亲子家庭写真+家在一起温暖海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_db02357deef46c1c53979547_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:16bcf72e35ed6154627cd030",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/heart-frame-lock-screen-family-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\nFamily\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nKids & Baby AI Photo Prompts\n/\nHeart Frame Lock Screen Family\nHeart Frame Lock Screen Family AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this Heart Frame Lock Screen Family AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nUse the two uploaded parent photos as separate identity references for the father and mother. Keep each parent's face shape, eyes, nose, lips, skin tone, age and hair. Invent the other family members described in the scene with no reference photos.\n\nOn a tall deep plum wallpaper with a fine rose-gold heart frame below the midpoint, fit a close portrait of both parents cheek to cheek with their child between them entirely inside the heart, and put the exact time 11:11 in thin ivory digits in the open space above. Invent the child from scratch with no reference photo, keeping all three faces clear of the heart's edge.\n\nStyling: a dark plum knitted top for the father, a pale rose top for the mother and an ivory cardigan for their child.\n\nGentle front light on the faces, a soft metallic edge and a quiet plum background. Keep natural skin texture, soft fabric detail and lifelike colour. 9:16 frame. No watermark.\nCopy prompt\nSave\n\nIn these collections:\nKids & Baby AI Photo Prompts\nFamily AI Photo Prompts\nChatGPT Photo Editing Prompts\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nA deep plum wallpaper holds a rose-gold heart in the lower part of the screen. Inside it, two parents lean cheek to cheek with their child between them. Their plum, rose and ivory knits sit in soft front light. Above the frame, a simple 11:11 clock appears in thin ivory digits with open space around it on the tall phone screen.\n\nMake it yours\n\nWant to know more? Read about lock screens on Wikipedia.\n\nHow to make this heart frame lock screen family photo\nPick a clear photos of the parents\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nSwap deep plum for midnight blue.\n\nPaste with your photo\n\nUse ChatGPT & Gemini for this prompt. In either app, upload the parent photos, paste and send.\n\nFine-tune it\n\nAsk for more space around all three faces inside the heart.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：爱心相框三口锁屏",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "爱心相框三口锁屏",
+      "copy_title": "亲子家庭+亲子家庭写真+爱心相框三口锁屏+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_16bcf72e35ed6154627cd030_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f64d72c1fc665e5a65d0b179",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/hands-roof-mother-baby-family-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\nCouple\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nKids & Baby AI Photo Prompts\n/\nHands as a Roof Family\nHands as a Roof Family AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this Hands as a Roof Family AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nUse the two uploaded parent photos as separate identity references for the father and mother. Keep each parent's face shape, eyes, nose, lips, skin tone, age and hair. Invent the other family members described in the scene with no reference photos.\n\nAgainst a softly blurred caramel backdrop beside a warm shaded lamp, the seated mother cradles their invented baby while the father leans close from behind her shoulder and raises both hands so his fingertips meet in a roof shape above them. Use no baby reference photo, and crop close enough to show the father's face, the whole hand shape and the baby in the mother's arms.\n\nStyling: a soft brown rolled-sleeve shirt for the father, an ivory knit top for the mother and an oatmeal swaddle for the baby.\n\nWarm lamp light from the left, gentle falloff and a close, restful feel. Keep natural skin texture, soft fabric detail and lifelike colour. 4:5 frame. No watermark.\nCopy prompt\nSave\n\nIn these collections:\nKids & Baby AI Photo Prompts\nFamily AI Photo Prompts\nCouple AI Photo Prompts\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nWarm lamplight falls across a seated mother holding a baby in an oatmeal swaddle. The father leans into the close portrait from behind her shoulder and lifts both hands until his fingertips meet above them. You can see the whole roof shape, his face clearly beside hers and the baby below. The caramel backdrop fades softly behind the three of them.\n\nMake it yours\n\nWant to know more? Read about swaddling on Wikipedia.\n\nHow to make this hands as a roof family photo\nPick a clear photos of the parents\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nChange the swaddle to soft peach.\n\nPaste with your photo\n\nUse ChatGPT & Gemini for this prompt. In either app, upload the parent photos, paste and send.\n\nFine-tune it\n\nAsk for a clear gap between the fingertips and the mother’s hair.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：双手筑屋守护新生儿",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "双手筑屋守护新生儿",
+      "copy_title": "亲子家庭+亲子家庭写真+双手筑屋守护新生儿+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f64d72c1fc665e5a65d0b179_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e37cea9248cada4d24260a6e",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/barefoot-studio-laughter-family-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\nPortrait\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nKids & Baby AI Photo Prompts\n/\nBarefoot Studio Laughter Family\nBarefoot Studio Laughter Family AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this Barefoot Studio Laughter Family AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nUse the two uploaded parent photos as separate identity references for the father and mother. Keep each parent's face shape, eyes, nose, lips, skin tone, age and hair. Invent the other family members described in the scene with no reference photos.\n\nOn a sand-beige studio with a matte floor that curves smoothly into the wall, sit the parents on the floor with bent knees while their two invented children lean in from either side and everyone laughs at each other. Use no reference photos for the children and frame the group from low down at a slight angle, with bare feet visible along the lower edge.\n\nStyling: relaxed ecru tees and faded blue jeans for the parents, and soft terracotta and oatmeal basics for the two children, everyone barefoot.\n\nLow soft sidelight across the floor, gentle shadows and a candid feel. Keep natural skin texture, soft fabric detail and lifelike colour. 4:5 frame. No watermark.\nCopy prompt\nSave\n\nIn these collections:\nKids & Baby AI Photo Prompts\nFamily AI Photo Prompts\nStudio AI Photo Prompts\nPortrait AI Photo Editing Prompts\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nEveryone sits barefoot on a sand-beige studio floor that curves into the wall behind them. The parents bend their knees in faded jeans, and the children lean in from the sides in terracotta and oatmeal. The camera is low and a little off-centre, so you see the family laughing at each other with their feet along the bottom of the image.\n\nMake it yours\n\nWant to know more? Read about candid photography on Wikipedia.\n\nHow to make this barefoot studio laughter family photo\nPick a clear photos of the parents\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nTry pale denim for the whole family.\n\nPaste with your photo\n\nUse ChatGPT & Gemini for this prompt. In either app, upload the parent photos, paste and send.\n\nFine-tune it\n\nAsk for a little more floor in front of the feet.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：赤足四口之家笑颜",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "赤足四口之家笑颜",
+      "copy_title": "亲子家庭+亲子家庭写真+赤足四口之家笑颜+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e37cea9248cada4d24260a6e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:26f4bb6ad9d8e25a071d9c0e",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/christmas-midcentury-family-card-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\n🪔 Festive\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nChristmas AI Photo Prompts\n/\n1950s Christmas Family Card\n1950s Christmas Family Card AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this 1950s Christmas Family Card AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nEdit the uploaded family photos. Use each person as their own identity reference and keep every face exactly as it is: face shape, eyes, nose, lips, skin tone, age and hair. Keep the people clearly separate; do not blend their features.\n\nInside a mid-century printed Christmas card with a cream and red border around a family portrait by a decorated tree, the family of four pose close to the tree with the children in front; print 'Merry Christmas from the Sharmas' in one clean line below the portrait.\n\nStyling: a dark suit and calf-length red dress for the adults, and fully covered smart knit outfits for the two children.\n\nSoft tungsten colour, worn print grain and deep evergreen tones. Real photo look, natural skin texture, true-to-life colours, crisp detail. 4:5 frame. No watermark, flags or religious elements.\nCopy prompt\nSave\n\nIn these collections:\nChristmas AI Photo Prompts\nFamily AI Photo Prompts\nPoster & Magazine Cover AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nChatGPT Photo Editing Prompts\nMore looks like this:\nGreeting Card\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nInside a cream-and-red card border, the four of you stand by a decorated tree with the children in front. A dark suit, a calf-length red dress and smart knit outfits give the group the look of a family from an older print. A short Christmas greeting with your family name sits below the picture in a single line. Light from inside warms the colours.\n\nMake it yours\n\nWant to know more? Read about Christmas cards on Wikipedia.\n\nHow to make this 1950s christmas family card photo\nPick a clear photos of your family\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nEnter your family name in the greeting.\n\nPaste with your photo\n\nTo use this prompt with ChatGPT & Gemini, upload your photo in the app you choose, then paste the prompt and send.\n\nFine-tune it\n\nLeave room inside the border for the whole line.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：圣诞复古四口贺卡",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "节庆",
+      "image_description": "圣诞复古四口贺卡",
+      "copy_title": "亲子家庭+节庆+圣诞复古四口贺卡+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_26f4bb6ad9d8e25a071d9c0e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a82d61634222ec0b53e7bcef",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/terrace-father-teen-son-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\nPortrait\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nFamily AI Photo Prompts\n/\nSunset Terrace Father and Son Portrait\nSunset Terrace Father and Son Portrait AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this Sunset Terrace Father and Son Portrait AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nEdit the uploaded photos: one of the parent and one of the child. Use each person as their own identity reference and keep each face exactly as it is: face shape, eyes, nose, lips, skin tone, age and hair. Keep the two people clearly separate.\n\nOn a sunset terrace overlooking the closely packed roofs of an old city, frame the father and teenage son closely from the chest up, both smiling at the camera with the father's arm around his son's shoulders. If a caption is supplied, set ‘Always by my side’ in small type at the bottom, clear of their faces.\n\nStyling: a brown wool shawl over an ivory kurta for the father, and a slate-blue casual shirt for his teenage son.\n\nWarm side light across both faces, soft old-city roofs and clear wool texture. Photographic detail and natural skin texture. 4:5 frame. No watermark.\nCopy prompt\nSave\n\nIn these collections:\nFamily AI Photo Prompts\nKurta AI Photo Prompts\nPortrait AI Photo Editing Prompts\nGemini AI Photo Prompts\nMore looks like this:\nRooftop & Terrace\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nYour father wraps an arm around your shoulders as you both smile towards the camera on a terrace. He wears a brown wool shawl over a pale kurta, and you wear a simple slate-blue shirt. The chest-up framing leaves a soft view of the old city roofs behind you. Late sun reaches both faces, and there is room for a short caption at the bottom if you want one.\n\nMake it yours\n\nWant to know more? Read about families on Wikipedia.\n\nHow to make this sunset terrace father and son portrait\nPick a clear photo of you and your child\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nAdd a short caption at the bottom if you want one.\n\nPaste with your photo\n\nThis prompt is for ChatGPT & Gemini. Open either app, upload your photo, paste the prompt and send.\n\nFine-tune it\n\nAsk for both faces to stay equally sharp.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：夕阳露台父子相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "夕阳露台父子相拥",
+      "copy_title": "亲子家庭+亲子家庭写真+夕阳露台父子相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a82d61634222ec0b53e7bcef_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:507609c5e90b95c0cc23a9d3",
+      "platform": "other",
+      "post_url": "https://prompthai.in/looks/temple-morning-family-diya-photo",
+      "creator": "prompthai.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Skip to content\nCategories\nTrending\nVideo Prompts\nSearch looks\nYour photo\nAI result\nPortrait\n\nAI-generated example made with this prompt. The face is a made-up character.\n\nDownload image\nHome\n/\nKids & Baby AI Photo Prompts\n/\nMorning Temple Visit Family\nMorning Temple Visit Family AI Photo Prompt\n\nMade by the PromptHai team\n·\nFounded by Prashanth\n·\nHow we make prompts\n\nCopy this Morning Temple Visit Family AI photo prompt below and paste it into ChatGPT or Gemini with a photo of your family.\n\nYour prompt\nEdit the uploaded family photos. Use each person as their own identity reference and keep every face exactly as it is: face shape, eyes, nose, lips, skin tone, age and hair. Keep the people clearly separate; do not blend their features.\n\nAt low, wide steps outside a temple in the morning with a closed wooden sanctum door well behind the family, frame the family at the child’s eye level as the mother holds a brass puja thali and the father carries a marigold garland. The child stands between them holding a small unlit clay diya in both hands with the father supporting it from below, while soft morning light falls from the left.\n\nStyling: a sage cotton kurta for the father, a peach handloom saree with a high-neck blouse for the mother and a full-sleeved cream kurta with loose trousers for the child.\n\nGentle morning light, soft cotton colours and a close family grouping. Real photo look, natural skin texture, true-to-life colours, crisp detail. Show only public exterior architecture with any sanctum door closed. Keep carvings geometric or floral. No deity faces, god characters, idols, flags, festival decorations or bridal styling. 4:5 frame. No watermark.\nCopy prompt\nSave\n\nIn these collections:\nKids & Baby AI Photo Prompts\nFamily AI Photo Prompts\nTemple AI Photo Prompts\nSaree AI Photo Prompts\nKurta AI Photo Prompts\nPortrait AI Photo Editing Prompts\nMore looks like this:\nDiya\nPuja Thali & Aarti\nShare\nHelp for this look\n\nHow to make it, tips, answers and quick fixes. Tap a row to open it.\n\nWhat this prompt creates\n\nOn wide temple steps in the morning, your child stands between you holding a small clay diya. One parent steadies the lamp from underneath and carries a marigold garland, while the other holds a brass puja thali. Sage, peach and cream give your clothes a soft palette in the light from the left. The camera sits at your child?s eye level, with a closed wooden door far behind your family.\n\nMake it yours\n\nWant to know more? Read about marigold flowers on Wikipedia.\n\nHow to make this morning temple visit family photo\nPick a clear photos of your family\n\nFace towards the camera in good light. Any outfit is fine; the prompt changes it.\n\nCopy the prompt\n\nTry a pale blue saree for the mother.\n\nPaste with your photo\n\nOpen ChatGPT or Gemini, upload your photo, paste and send.\n\nFine-tune it\n\nAsk for the adults to lean in so their faces sit closer to the child’s.\n\nTips for this look\nQuick answers\nCommon problems and quick fixes\nMore family looks\n\nSimilar looks, picked by style and occasion.\n\nAll kids & family prompts\nLoad more looks\n\nFree AI photo editing prompts for ChatGPT & Gemini. Find a look. Make it yours.\n\nMENU\n\nHome\nAll looks\nCollections\nGoogle Flow Prompts\nTopics\nGuides\nAbout\nContact Us\n\nCOLLECTIONS\n\nChristmas AI Photo Prompts\nTrending AI Photo Prompts\nCouple AI Photo Prompts\nAI Photo Prompts for Girls\nAI Photo Prompts for Boys\nWedding AI Photo Prompts\nWinter AI Photo Prompts\nFestival AI Photo Prompts\nSaree AI Photo Prompts\nLehenga AI Photo Prompts\nKurta AI Photo Prompts\nSherwani AI Photo Prompts\nKids & Baby AI Photo Prompts\nSheru Bhai AI Photo Prompts\nLookbook AI Photo Prompts\nSelfie AI Photo Editing Prompts\nPortrait AI Photo Editing Prompts\nAesthetic AI Photo Editing Prompts\nCinematic AI Photo Prompts\nTravel AI Photo Editing Prompts\nAll collections\n\nFOLLOW PROMPTHAI\n\nInstagram\nPinterest\n© 2026 PromptHai. Not connected to OpenAI or Google.\nTerms · Privacy",
+      "description": "@prompthai.in 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：神庙花环三口合照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://prompthai.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "节庆",
+      "image_description": "神庙花环三口合照",
+      "copy_title": "亲子家庭+节庆+神庙花环三口合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_507609c5e90b95c0cc23a9d3_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:b547902aa9be59659fea9108",
+      "platform": "other",
+      "post_url": "https://mkprompt.com/prompt/mother-and-sleeping-baby-krishna-by-window",
+      "creator": "mkprompt.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Trending\nLatest\nRising\nPicks\nRandom\nBlog\nCategories\nᬒᬁ\nGanesh Chaturthi\n🪶🦚\nKrishna\n🕉️\nHindu\n🧒\nKids\n💝\nAnniversary\n💎\nEngagement\n🍃\nGhibli Style\n🎬\nCinematic\n💍\nWedding\n👨‍👩‍👧\nFamily Portraits\n🙏\nSpiritual & Religious\n📱\nInstagram Trends\n👩\nFemale Portraits\n👨\nMale Portraits\n🎂\nBirthday\n💑\nCouple\n🎉\nFestivals\n👧\nGirl\n👦\nBoys\n🌏\nCultural\n✨\nAI Influencer\n✕\n🏠 Home\n🔥 Trending\n✨ Latest\n📈 Rising\n⭐ Editor Picks\n🎲 Random\n📝 Blog\n🕐 Recently Viewed\nCATEGORIES\nᬒᬁ Ganesh Chaturthi\n🪶🦚 Krishna\n🕉️ Hindu\n🧒 Kids\n💝 Anniversary\n💎 Engagement\n🍃 Ghibli Style\n🎬 Cinematic\n💍 Wedding\n👨‍👩‍👧 Family Portraits\n🙏 Spiritual & Religious\n📱 Instagram Trends\n👩 Female Portraits\n👨 Male Portraits\n🎂 Birthday\n💑 Couple\n🎉 Festivals\n👧 Girl\n👦 Boys\n🌏 Cultural\n✨ AI Influencer\nMother and Sleeping Baby Krishna by Window\nID #181\nSearch this ID anytime to find this prompt\nPROMPT TEXT\nCreate a premium, ultra-photorealistic candid portrait of a young Indian mother standing beside a ho...\nShow More\nCopy Prompt\n🪶🦚 Krishna\n🕉️ Hindu\n🧒 Kids\n🎬 Cinematic\n👨‍👩‍👧 Family Portraits\n🙏 Spiritual & Religious\n📱 Instagram Trends\n👩 Female Portraits\n👦 Boys\n🌏 Cultural\n19 views\n0 copies\n0 shares\n📅 Sep 18, 2026\n🔄 Updated 3d ago\nShare\n0\nLikes\n⚑ Report this prompt\nRadha-Inspired Woman with Peacock Feather Portrait\nRadha-Krishna Woman with Bansuri Flute\nDescription\nCreate a tender Mother and Baby Krishna AI Image Prompt featuring a young Indian mother standing naturally beside a home window with delicate sheer curtains while gently cradling her sleeping newborn. The reference image preserves her authentic facial identity, natural features, age, and realistic appearance.\n\nShe wears an elegant white-and-gold handloom saree with authentic woven texture, subtle traditional detailing, natural fabric folds, and a graceful appearance. Her cheek rests gently beside the baby’s head as she securely holds and rocks him, with her eyes peacefully closed to capture a genuine moment of maternal affection.\n\nThe newborn wears a sweet Baby Krishna AI Outfit, featuring a tiny golden mukut decorated with a peacock feather, a delicate pearl bracelet, and a soft blue dhoti. Fine baby hair, realistic newborn skin texture, and natural infant proportions enhance the authentic photographic quality.\n\nSoft indirect daylight filtering through the sheer curtain creates even exposure, neutral white balance, realistic skin tones, controlled highlights, and natural colors. A softly blurred window background with a subtle potted plant adds environmental depth while maintaining an intimate home atmosphere.\n\nThis Newborn Krishna AI Image uses hyperrealistic smartphone photography aesthetics, candid documentary-style framing, natural depth of field, realistic exposure, crisp organic details, and an unedited RAW-camera appearance.\n\nPerfect for creating a Mother and Baby Krishna Photo, Newborn Baby Krishna Image, Indian Mother Baby Portrait, Baby Krishna Photoshoot, and Krishna-Inspired Newborn Photography, this prompt is ideal for Janmashtami creatives, devotional family artwork, and authentic Indian cultural photography.\nFrequently Asked Questions\nWhat does the \"Mother and Sleeping Baby Krishna by Window\" prompt create?\nWhich AI tools work with this prompt?\nHow do I use the \"Mother and Sleeping Baby Krishna by Window\" prompt?\nDo I need experience to use this prompt?\nIs the \"Mother and Sleeping Baby Krishna by Window\" prompt free for commercial use?\n✨\nYou May Also Like\n\nBased on Krishna · indian mother baby portrait · baby krishna ai image prompt · photorealistic baby krishna\n\nKRISHNA\n#179\nMother and Sleeping Baby Krishna Candid Portrait\n15\nCopy Prompt\nHINDU\n#167\nBaby Krishna in Hot Pink Dhoti Portrait\n30\nCopy Prompt\nHINDU\n#166\nMother Holding Baby Krishna Portrait\n20\nCopy Prompt\nKRISHNA\n#172\nBaby Krishna on Fluffy White Surface\n19\nCopy Prompt\nKRISHNA\n#171\nSleeping Baby Krishna Top-Down Devotional Portrait\n13\nCopy Prompt\nKRISHNA\n#170\nBaby Krishna with White Calf in Vrindavan Garden\n35\nCopy Prompt\nKRISHNA\n#168\nBaby Krishna on Rustic Wooden Chair\n13\nCopy Prompt\nKRISHNA\n#191\nMother and Toddler Krishna Floral Portrait\n33\nCopy Prompt\nKRISHNA\n#174\nLittle Krishna Baby Flat-Lay Portrait\n40\nCopy Prompt\nKRISHNA\n#193\nMother and Baby Krishna Temple Portrait\n36\nCopy Prompt\nKRISHNA\n#195\nMother Embracing Baby Krishna Portrait\n27\nCopy Prompt\nHINDU\n#159\nMother and Baby Krishna Butter Pot Portrait\n28\nCopy Prompt\nKRISHNA\n#178\nSleeping Bal Krishna on Golden Throne\n20\nCopy Prompt\nCINEMATIC\n#87\nDark Red Luxury Editorial Portrait Prompt\n1.1K\nCopy Prompt\nFEMALE PORTRAITS\n#43\nHot Pink Lehenga Double Exposure Portrait Prompt\n1.2K\nCopy Prompt\nCINEMATIC\n#113\nCute Romantic Couple Brown Aesthetic Portrait Poster\n612\nCopy Prompt\nCINEMATIC\n#117\nLuxury Artistic Editorial Fashion Portrait\n647\nCopy Prompt\nCINEMATIC\n#102\nGolden Embrace Soft Focus Couple Poster Prompt\n648\nCopy Prompt\nReport Prompt\nInappropriate content\nCopyright violation\nSpam\nInaccurate information\nOther\nSubmit Report\nCancel\n\nDiscover thousands of creative prompts with example images. Your inspiration hub.\n\nGet 10 new prompts every week\nSubscribe\nEXPLORE\n🔥 Trending\n✨ Latest Prompts\n📈 Rising\n⭐ Editor Picks\n🎲 Random Prompt\n📅 Prompt of the Day\n📚 Collections & Packs\n📝 Blog\nTOP CATEGORIES\nᬒᬁ Ganesh Chaturthi\n🪶🦚 Krishna\n🕉️ Hindu\n🧒 Kids\n💝 Anniversary\n💎 Engagement\n🍃 Ghibli Style\n🎬 Cinematic\nMY LIBRARY\n🕐 Recently Viewed\n🔍 Search Prompts\nAbout\nContact\nLicence\nPrivacy\nTerms\n\n© 2026 MK Prompt. Curated prompts for creative inspiration.\n\nNot affiliated with any AI tool or generator.",
+      "description": "@mkprompt.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：窗边怀抱熟睡宝宝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://mkprompt.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "窗边怀抱熟睡宝宝",
+      "copy_title": "亲子家庭+亲子家庭写真+窗边怀抱熟睡宝宝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_b547902aa9be59659fea9108_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c2288e89e149f4083b0d506a",
+      "platform": "other",
+      "post_url": "https://mkprompt.com/prompt/mother-and-baby-krishna-janmashtami-pooja-portrait",
+      "creator": "mkprompt.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Trending\nLatest\nRising\nPicks\nRandom\nBlog\nCategories\nᬒᬁ\nGanesh Chaturthi\n🪶🦚\nKrishna\n🕉️\nHindu\n🧒\nKids\n💝\nAnniversary\n💎\nEngagement\n🍃\nGhibli Style\n🎬\nCinematic\n💍\nWedding\n👨‍👩‍👧\nFamily Portraits\n🙏\nSpiritual & Religious\n📱\nInstagram Trends\n👩\nFemale Portraits\n👨\nMale Portraits\n🎂\nBirthday\n💑\nCouple\n🎉\nFestivals\n👧\nGirl\n👦\nBoys\n🌏\nCultural\n✨\nAI Influencer\n✕\n🏠 Home\n🔥 Trending\n✨ Latest\n📈 Rising\n⭐ Editor Picks\n🎲 Random\n📝 Blog\n🕐 Recently Viewed\nCATEGORIES\nᬒᬁ Ganesh Chaturthi\n🪶🦚 Krishna\n🕉️ Hindu\n🧒 Kids\n💝 Anniversary\n💎 Engagement\n🍃 Ghibli Style\n🎬 Cinematic\n💍 Wedding\n👨‍👩‍👧 Family Portraits\n🙏 Spiritual & Religious\n📱 Instagram Trends\n👩 Female Portraits\n👨 Male Portraits\n🎂 Birthday\n💑 Couple\n🎉 Festivals\n👧 Girl\n👦 Boys\n🌏 Cultural\n✨ AI Influencer\nMother and Baby Krishna Janmashtami Pooja Portrait\nID #186\nSearch this ID anytime to find this prompt\nPROMPT TEXT\nCreate a premium, ultra-realistic cinematic Janmashtami pooja portrait of an Indian mother and her b...\nShow More\nCopy Prompt\n🪶🦚 Krishna\n🕉️ Hindu\n🧒 Kids\n🎬 Cinematic\n👨‍👩‍👧 Family Portraits\n🙏 Spiritual & Religious\n📱 Instagram Trends\n👩 Female Portraits\n🎉 Festivals\n👦 Boys\n🌏 Cultural\n16 views\n1 copies\n0 shares\n📅 Sep 18, 2026\n🔄 Updated 3d ago\nShare\n0\nLikes\n⚑ Report this prompt\nIndian Woman with Peacock Feather Portrait\nYashoda-Inspired Mother Performing Aarti for Laddu Gopal\nDescription\nCreate a heartwarming Janmashtami AI Image Prompt featuring an Indian mother and her baby boy participating in a sacred home pooja for Laddu Gopal. The reference image preserves the mother’s exact facial identity, natural features, age, and proportions while allowing a genuine devotional expression.\n\nThe mother wears a luxurious yellow Banarasi silk saree with intricate golden zari work, traditional gold jewelry, elegant earrings, bangles, and fresh flowers in her hair. She sits gracefully on the floor and gently guides her baby’s hand as they offer flowers and laddus to Laddu Gopal, creating a beautiful moment of maternal affection and devotion.\n\nThe 1–2-year-old baby boy is dressed as Little Krishna, wearing a bright yellow silk dhoti with an ornate golden border, layered gold necklaces, armlets, bracelets, waistband, and anklets. His detailed peacock-feather mukut and traditional tilak complete the Krishna-inspired appearance as he curiously looks toward the Laddu Gopal murti.\n\nThe raised wooden altar features an intricately decorated Laddu Gopal idol surrounded by floral garlands, golden ornaments, traditional clothing, laddus, and glowing brass diyas. A recognizable Indian home temple with marigold torans, hanging lamps, devotional decorations, and rangoli creates an authentic Janmashtami setting.\n\nThis Mother and Baby Krishna AI Image combines natural window light with warm diya illumination, realistic silk textures, brass reflections, lifelike flowers, detailed jewelry, cinematic depth of field, and premium DSLR photography aesthetics.\n\nPerfect for creating a Janmashtami Pooja Photo, Mother Baby Krishna AI Image, Laddu Gopal Pooja Image, Little Krishna Baby Photo, and Krishna Janmashtami Family Portrait, with rich yet natural colors and exceptional 8K photorealistic quality.\nFrequently Asked Questions\nWhat does the \"Mother and Baby Krishna Janmashtami Pooja Portrait\" prompt create?\nWhich AI tools work with this prompt?\nHow do I use the \"Mother and Baby Krishna Janmashtami Pooja Portrait\" prompt?\nDo I need experience to use this prompt?\nIs the \"Mother and Baby Krishna Janmashtami Pooja Portrait\" prompt free for commercial use?\n✨\nYou May Also Like\n\nBased on Krishna · krishna festival ai image · indian mother saree portrait · mother and baby krishna ai prompt\n\nKRISHNA\n#193\nMother and Baby Krishna Temple Portrait\n36\nCopy Prompt\nHINDU\n#164\nLittle Radha Rani Baby Girl with Peacock\n34\nCopy Prompt\nKRISHNA\n#195\nMother Embracing Baby Krishna Portrait\n27\nCopy Prompt\nKRISHNA\n#192\nJoyful Mother Lifting Krishna-Inspired Baby Portrait\n22\nCopy Prompt\nKRISHNA\n#187\nYashoda-Inspired Mother Performing Aarti for Laddu Gopal\n21\nCopy Prompt\nKRISHNA\n#179\nMother and Sleeping Baby Krishna Candid Portrait\n15\nCopy Prompt\nCINEMATIC\n#87\nDark Red Luxury Editorial Portrait Prompt\n1.1K\nCopy Prompt\nFEMALE PORTRAITS\n#43\nHot Pink Lehenga Double Exposure Portrait Prompt\n1.2K\nCopy Prompt\nCINEMATIC\n#113\nCute Romantic Couple Brown Aesthetic Portrait Poster\n612\nCopy Prompt\nCINEMATIC\n#117\nLuxury Artistic Editorial Fashion Portrait\n647\nCopy Prompt\nCINEMATIC\n#102\nGolden Embrace Soft Focus Couple Poster Prompt\n648\nCopy Prompt\nCINEMATIC\n#95\nWooden Window Romantic Pre-Wedding Portrait Prompt\n449\nCopy Prompt\nCINEMATIC\n#109\nLuxury Editorial Multi-Panel Portrait Collage Poster\n461\nCopy Prompt\nCINEMATIC\n#115\nPassport Size and LinkedIn DP - Luxury CEO Executive Power Portrait ai Prompt\n384\nCopy Prompt\nCINEMATIC\n#106\nLuxury Green Diamond Birthday Collage Poster Prompt\n426\nCopy Prompt\nCINEMATIC\n#116\nLuxury Monochrome Editorial Double-Exposure Portrait\n439\nCopy Prompt\nFEMALE PORTRAITS\n#48\nYour Name Photo Mosaic Fan Edit Portrait Prompt\n338\nCopy Prompt\nCINEMATIC\n#107\nLow Angle Plaid Shirt Fashion Editorial Portrait Prompt\n278\nCopy Prompt\nReport Prompt\nInappropriate content\nCopyright violation\nSpam\nInaccurate information\nOther\nSubmit Report\nCancel\n\nDiscover thousands of creative prompts with example images. Your inspiration hub.\n\nGet 10 new prompts every week\nSubscribe\nEXPLORE\n🔥 Trending\n✨ Latest Prompts\n📈 Rising\n⭐ Editor Picks\n🎲 Random Prompt\n📅 Prompt of the Day\n📚 Collections & Packs\n📝 Blog\nTOP CATEGORIES\nᬒᬁ Ganesh Chaturthi\n🪶🦚 Krishna\n🕉️ Hindu\n🧒 Kids\n💝 Anniversary\n💎 Engagement\n🍃 Ghibli Style\n🎬 Cinematic\nMY LIBRARY\n🕐 Recently Viewed\n🔍 Search Prompts\nAbout\nContact\nLicence\nPrivacy\nTerms\n\n© 2026 MK Prompt. Curated prompts for creative inspiration.\n\nNot affiliated with any AI tool or generator.",
+      "description": "@mkprompt.com 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：母子神庙花灯祈福",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://mkprompt.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "节庆",
+      "image_description": "母子神庙花灯祈福",
+      "copy_title": "亲子家庭+节庆+母子神庙花灯祈福+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c2288e89e149f4083b0d506a_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dgmwd-MkuKD",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dgmwd-MkuKD/",
+      "creator": "promptpixa",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "Searching 🔎 Prompt 🆔 6729, 6639 🥰\n.\nMy little one, my whole world. ❤️🥹 Nothing feels more special than these little moments together. ✨\n.\nNew Trending Mother-Baby AI Prompts ❤️ | Create Adorable AI Images with Promptbuzzer! 💞\n.\n#creativity #aiprompts #trendingpost #trendingprompt #explorepage",
+      "description": "@promptpixa 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：鲜花爱心母婴亲吻",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptpixa/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "鲜花爱心母婴亲吻",
+      "copy_title": "亲子家庭+亲子家庭写真+鲜花爱心母婴亲吻+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dgmwd-MkuKD_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dgq-Zl3Em_M",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dgq-Zl3Em_M/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "✨ ONE FAMILY. ONE DREAM. A LIFETIME OF MEMORIES. ✈️❤️\n\nA grand arrival, priceless smiles, and four hearts sharing one beautiful journey. From parents to little ones, the real luxury is having your entire world by your side. 🖤✨\n\nBecause the best destination is always FAMILY. 👨‍👩‍👧‍👦\n\n📸 Create your own ultra-luxury family jet portrait and turn your dream family photoshoot into reality!\n\n❤️ Save this prompt | Share with your family | Tag someone you'd love to recreate this with!\n\nLuxury family portrait, private jet family photoshoot, AI family portrait, Gemini AI photo editing, family of four portrait, father mother son daughter photoshoot, luxury airport photoshoot, golden hour family photography, ultra realistic AI portrait, private jet aesthetic, cinematic family photography, family bonding portrait.\n\n#LuxuryFamilyPortrait #AIFamilyPortrait #GeminiAI #GeminiPrompts #AIPhotoEditing FamilyOfFour PrivateJetPhotoshoot LuxuryLifestyle FamilyPhotography AIPortrait CinematicPhotography GoldenHourPhotography AIPhotoPrompt FamilyGoals ViralAITrends",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：四口之家金色旅程",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "四口之家金色旅程",
+      "copy_title": "亲子家庭+亲子家庭写真+四口之家金色旅程+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dgq-Zl3Em_M_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DgvAhcliNnA",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@sanjana_samyukta/post/DgvAhcliNnA",
+      "creator": "sanjana_samyukta",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-11T01:51:07+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-11T01:51:07+00:00",
+      "caption": "🛌Sweet Sleepy Cuddles🛌\n(Mother & Daughter Prompt)\n🩷🤍🩷\nPrompt👉🏻 Hyperrealistic candid phone selfie photograph, tender night moment of a mother lying in bed cuddling her sleeping young child, shot on a smartphone front camera with a 26mm wide lens at f/2.2, ISO 1600, 1/30s, natural grain, soft focus, sharp focus on the mother's face.",
+      "description": "@sanjana_samyukta 的创意素材",
+      "recommendation_reason": "已核验原始AI成品；创意参考：母女睡前相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@sanjana_samyukta",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母女睡前相依",
+      "copy_title": "亲子家庭+亲子家庭写真+母女睡前相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-11T01:52:41+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DgvAhcliNnA_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:06584e87fb41a253e28d0338",
       "platform": "other",
