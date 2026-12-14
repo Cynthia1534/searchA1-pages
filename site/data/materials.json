@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T01:44:53+00:00",
+  "generated_at": "2026-12-14T07:47:37+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,9 +25,9 @@
     ]
   },
   "export_stats": {
-    "formal": 2241,
+    "formal": 2267,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 1900,
+    "confirmed_duplicates_skipped": 1926,
     "suspected_duplicates_included": 1
   },
   "materials": [
@@ -3805,6 +3805,1566 @@
           "position": 0,
           "kind": "image",
           "preview": "assets/threads_Dg5BJIBGFQA_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DZXTm2gjotz",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DZXTm2gjotz/",
+      "creator": "thecrushboymohan",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Dedicate for akka….🫂🫀❤️‍🩹\nFollow & “SWIFE  for PROMPT ”⤵️\n@thecrushboymohan ❤️\n\n#fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #explore #trend #chatgpt #goglegemini",
+      "description": "@thecrushboymohan 的创意素材",
+      "recommendation_reason": "母子传统服饰合影，亲子家庭成品图，5080赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/thecrushboymohan/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "粉纱丽膝边亲情",
+      "copy_title": "亲子家庭+亲子家庭写真+粉纱丽膝边亲情+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DZXTm2gjotz_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DVKd-VLgbfF",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DVKd-VLgbfF/",
+      "creator": "ajith_siva_57",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Post la 2nd picture parunga 👆 🖼️ 🥰💌\n\n#trending \n#couple \n#reelsinstagram \n#trend \n#vairal \n\nA highly realistic cinematic family portrait of a happy South Indian family standing in front of a traditional village house. A cheerful father wearing a navy blue casual t-shirt and a grey checkered lungi (dhoti) is smiling brightly while carrying his adorable toddler daughter on his shoulders. The little girl is wearing a cute blue dress with small jewelry and a tiny black bindi, laughing joyfully.\n\nBeside him stands the mother wearing a beautiful olive green floral saree with elegant traditional styling, long braided hair decorated with jasmine flowers, a small bindi, and a warm loving smile. \n\nThe background shows a rustic South Indian village house with a green wooden door, textured walls, and soft natural daylight. The atmosphere feels warm, joyful, and emotional, capturing a candid family moment. \n\nUltra-realistic photography, DSLR quality, natural skin texture, soft cinematic lighting, shallow depth of field, 4K HDR detail, vibrant but natural colors, heartwarming family moment.",
+      "description": "@ajith_siva_57 的创意素材",
+      "recommendation_reason": "父母抱幼儿合影，亲子家庭成品图，2589赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/ajith_siva_57/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "乡间三口肩上欢笑",
+      "copy_title": "亲子家庭+亲子家庭写真+乡间三口肩上欢笑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DVKd-VLgbfF_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DYDiY1sCHJm",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DYDiY1sCHJm/",
+      "creator": "thecrushboymohan",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "•\t“My first hero, forever legend. 🤍” FOLLOW & Just comment for “PROMPT” 📌 \n\n#chatgptprompts #trendingvideo #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #viralreels #father",
+      "description": "@thecrushboymohan 的创意素材",
+      "recommendation_reason": "父子坐站合影，亲子家庭成品图，6364赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/thecrushboymohan/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父子墨镜坐站合照",
+      "copy_title": "亲子家庭+亲子家庭写真+父子墨镜坐站合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DYDiY1sCHJm_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DblEzOJj0MD",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DblEzOJj0MD/",
+      "creator": "itz_me_gomuu_",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Follow and comment prompt send your DM 📌🫶🥰🤌",
+      "description": "@itz_me_gomuu_ 的创意素材",
+      "recommendation_reason": "母女同款纱丽合影，亲子家庭成品图，2455赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/itz_me_gomuu_/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "粉色花裙母女牵手",
+      "copy_title": "亲子家庭+亲子家庭写真+粉色花裙母女牵手+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DblEzOJj0MD_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DY49Y9zEnzp",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DY49Y9zEnzp/",
+      "creator": "_solo_machan_46_",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Prompt ⬇️ \n\n.\n\nPROMPT\n\nCreate a retro vintage grainy yet bright Pinterest-inspired image based on the reference picture. The girl is draped in a perfect plain chiffon printed black saree with golden barder and the man wearing golden pyjamas and the child wearing golden pyjamas, giving a 90s movie vibe with a aesthetic family picture effect. Her dark black or soft straight layered hair flows naturally in the windy environment, wearing big kammal adding a soft, feminine touch. And the man have minimalist beared and good haircut look. The man holding baby and baby age should be under 5 months old and the baby hair should be little straight and curl, 3 of them standing against a garden with deep shadows and dramatic contrast, creating a greenary, garden atmosphere. the man look more height than girl, The lighting is bright, infused with briaght-natural, evoking a sense of nostalgia look The background is minimalist and slightly textured, keeping the focus on 3. 3 of them expression is moody, calm,a yet happy and introspective, perfectly capturing the essence of a natural greenay cinematic moment. 4:5 ratio",
+      "description": "@_solo_machan_46_ 的创意素材",
+      "recommendation_reason": "夫妻抱婴庭院合影，亲子家庭成品图，1937赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/_solo_machan_46_/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "复古庭院父母抱婴",
+      "copy_title": "亲子家庭+亲子家庭写真+复古庭院父母抱婴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DY49Y9zEnzp_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DdDHfgTAR_2",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DdDHfgTAR_2/",
+      "creator": "ajith_siva_57",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "📌Prompt 2nd ❤️‍🩹picture..💕\n\n#trend \n\n#couple \n\n#family \n\n#kids \n\n#trendingreel",
+      "description": "@ajith_siva_57 的创意素材",
+      "recommendation_reason": "红金装一家四口，亲子家庭成品图，2651赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/ajith_siva_57/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "粉纱丽四口温情合照",
+      "copy_title": "亲子家庭+亲子家庭写真+粉纱丽四口温情合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DdDHfgTAR_2_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DbSvG_Kjzqe",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DbSvG_Kjzqe/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Sharing this emotional AI prompt for everyone who loves creating realistic, meaningful portraits. Save it for later!\n\n#AIArt #AIPrompt #GeminiAI #ChatGPT #MotherAndBaby NewbornPhotography KeralaKasavu SouthIndian TempleJewellery CinematicPortrait HyperRealistic Photorealistic PortraitPhotography AIImageGeneration DigitalArt PromptCreator Trending ExplorePage ViralPrompt IndianPortrait",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "银纱丽母吻睡婴，亲子家庭成品图，15704赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "银色纱丽母吻睡婴",
+      "copy_title": "亲子家庭+亲子家庭写真+银色纱丽母吻睡婴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DbSvG_Kjzqe_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DZz6-tsEw8n",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DZz6-tsEw8n/",
+      "creator": "lokesha_edit_143",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Appa my hero 💪❤️‍🩹🌍 PROMPT📂👉\ngobiphotoeditz\n#gemini\n#trending\n#viralsong\n#photography",
+      "description": "@lokesha_edit_143 的创意素材",
+      "recommendation_reason": "白衣父子坐椅合影，亲子家庭成品图，17929赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/lokesha_edit_143/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "白衣父子影棚合照",
+      "copy_title": "亲子家庭+亲子家庭写真+白衣父子影棚合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DZz6-tsEw8n_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DYJSJEpjw0L",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DYJSJEpjw0L/",
+      "creator": "m_p_creation_madhu_",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "❤️‍🩹🫀🌎🥰🦋✨............ \nಅಮ್ಮ\nPrompt",
+      "description": "@m_p_creation_madhu_ 的创意素材",
+      "recommendation_reason": "母子影棚合影，亲子家庭成品图，39100赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/m_p_creation_madhu_/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黄紫纱丽母子棚拍",
+      "copy_title": "亲子家庭+亲子家庭写真+黄紫纱丽母子棚拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DYJSJEpjw0L_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DYCbxmJGALd",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DYCbxmJGALd/",
+      "creator": "theregalframe",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Roop Mahal ❣️🧿👑 Prompt Pin 📌 hai\n\n.\n.\n#picture #profile #post #pics",
+      "description": "@theregalframe 的创意素材",
+      "recommendation_reason": "蓝勒亨加母女合影，亲子家庭成品图，26157赞",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/theregalframe/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "蓝金礼服母女合影",
+      "copy_title": "亲子家庭+亲子家庭写真+蓝金礼服母女合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DYCbxmJGALd_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:Df1XO0DkWmK",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@priyankavyas3691/post/Df1XO0DkWmK",
+      "creator": "priyankavyas3691",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Ultra-Photorealistic 8K Cinematic Indian Mother-Daughter Saree Draping Scene — Vertical 9:16, realistic Instagram Reel video still, authentic candid smartphone photography, cozy modern Indian home interior, bright soft neutral indoor lighting.",
+      "description": "@priyankavyas3691 的创意素材",
+      "recommendation_reason": "母为女儿整理纱丽，亲子家庭成品图，20600赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@priyankavyas3691",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母亲为女儿理纱丽",
+      "copy_title": "亲子家庭+亲子家庭写真+母亲为女儿理纱丽+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_Df1XO0DkWmK_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DcBoS7oBQhg",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DcBoS7oBQhg/",
+      "creator": "trendingaiprompts26",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Prompt \n\n\"A high-resolution, professional studio photograph capturing a beautiful Indian mother and her young daughter standing side-by-side against a dark, textured black wall. The mother (adult) stands tall on the right, wearing a traditional, lustrous aqua-blue silk saree with a heavy gold zari border, paired with an embroidered navy blue blouse. Her long dark hair is styled simply, and she wears elegant gold and pearl jewelry (necklace, earrings, bangles). Her arms are crossed, and she is smiling down fondly at her daughter. The daughter (young child) stands on the left, mimicking her mother's pose exactly with crossed arms and looking up adorably at her mother. She is wearing an identical miniature version of the aqua-blue silk saree, complete with the gold border and a matching navy blue blouse, accessorized with cute matching gold jewelry. The background is a solid, matte black. Above them, on the black wall, the words 'Miniature Me!' are elegantly written in a gold, cursive handwritten font, followed by a small gold heart symbol. The lighting is soft and even studio lighting, highlighting the rich textures of the silk\n\nsarees, the gold details, and their happy expressions. The camera angle is eye-level, full-body shot, focused sharply on the subjects. \"red and white sari pehnao",
+      "description": "@trendingaiprompts26 的创意素材",
+      "recommendation_reason": "母女同款白红纱丽，亲子家庭成品图",
+      "content_nature": "final_result",
+      "suitability": "review",
+      "initial_screening": "preview_passed",
+      "screening_scope": "preview_only",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/trendingaiprompts26/",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "白红纱丽母女同装",
+      "copy_title": "亲子家庭+亲子家庭写真+白红纱丽母女同装+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:05+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DcBoS7oBQhg_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DcYTCrME2-o",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@itz_raksha_official_/post/DcYTCrME2-o",
+      "creator": "itz_raksha_official_",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Girl's prompt 💗 💗 \n“Dreamy Radha Rani theme, Indian mother in blue saree with floral jewelry lovingly posing with baby girl dressed as little Radha in white lehenga, peacock feather crown & pearls, warm golden light, temple background, soft bokeh, ultra-realistic, emotional mother-daughter bond, cinematic portrait, 8K.”\n\nI can also make it face-preserving + exact outfit prompt for your original photo.",
+      "description": "@itz_raksha_official_ 的创意素材",
+      "recommendation_reason": "蓝纱丽母抱小拉达，亲子家庭成品图，42赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@itz_raksha_official_",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "节庆",
+      "image_description": "蓝纱丽母抱小罗陀",
+      "copy_title": "亲子家庭+节庆+蓝纱丽母抱小罗陀+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DcYTCrME2-o_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:Dg4TPQeiB29",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@manojnakti1401/post/Dg4TPQeiB29",
+      "creator": "manojnakti1401",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "With baby girl @nirvi2405 😘😘 Create an ultra-realistic, heartwarming father-daughter portrait in a cozy, elegant living room. A loving father wearing a beige traditional kurta-pajama sits comfortably on a sofa, gently looking down at his little daughter with a warm smile. The adorable girl, dressed in a pastel sage-green embroidered salwar kameez with a matching dupatta, sits close beside him, gazing up at her father with a beautiful innocent smile.",
+      "description": "@manojnakti1401 的创意素材",
+      "recommendation_reason": "父女沙发上相视而笑，亲子家庭成品图，5赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@manojnakti1401",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父女沙发相视而笑",
+      "copy_title": "亲子家庭+亲子家庭写真+父女沙发相视而笑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_Dg4TPQeiB29_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:Da2ftOZCZUj",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@arunrishikesh/post/Da2ftOZCZUj",
+      "creator": "arunrishikesh",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Mother and Daughter Onam Love Prompt 💚\nMy Cute @sanjana_samyukta ✨\nCinematic, photorealistic portrait of a smiling Indian mother and her young daughter outdoors. The mother is seated on a stone bench, wearing a traditional cream and gold Kasavu-style saree with a dark green short-sleeve blouse. She has a long Dark hair She is wearing a traditional nose ring, bindi, and a delicate gold necklace, affectionately holding her daughter.",
+      "description": "@arunrishikesh 的创意素材",
+      "recommendation_reason": "母女石凳旁相拥，亲子家庭成品图，1300赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@arunrishikesh",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "白金纱丽母女相拥",
+      "copy_title": "亲子家庭+亲子家庭写真+白金纱丽母女相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_Da2ftOZCZUj_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DYb0h8sjNIN",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@arghyack/post/DYb0h8sjNIN",
+      "creator": "arghyack",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Follow @arghyack \n\nFull Prompt on channel – join from Bio\n\nA cinematic, high-detail medium shot of an Indian mother and young daughter in matching opulent black and gold zari silk sarees. The mother smiles warmly at the camera, while the girl looks up in wonder. They wear heavy antique gold temple jewelry, chokers, and bindis. The mother’s updo is adorned with fresh jasmine. Dramatic, warm key lighting highlights their faces against a dark sepia background, creating a rich, timeless, regal mood.",
+      "description": "@arghyack 的创意素材",
+      "recommendation_reason": "母女黑金盛装合影，亲子家庭成品图，549赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@arghyack",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黑金盛装母女合影",
+      "copy_title": "亲子家庭+亲子家庭写真+黑金盛装母女合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DYb0h8sjNIN_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DXuAA0_jzJj",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@___seemashri07/post/DXuAA0_jzJj",
+      "creator": "___seemashri07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Prompt @vik_as_shar_ma \nCreate a ultra-HD hyper-realistic portrait in 8k high resolution quality of this girl as ma yashoda wearing yellow saree with matching jewellery bangles, necklace earrings and bindi. Her hairs styled in a hairbun.And this baby boy with shoulder touching curvy hairs as baby krishna with light blue skin, wearing peacock feather.The scene is Ma yashoda giving white butter from a soil pot to baby Krishna's mouth with smile.@threads",
+      "description": "@___seemashri07 的创意素材",
+      "recommendation_reason": "母亲喂婴儿吃黄油，亲子家庭成品图，1900赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@___seemashri07",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "节庆",
+      "image_description": "黄纱丽母喂黄油",
+      "copy_title": "亲子家庭+节庆+黄纱丽母喂黄油+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DXuAA0_jzJj_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:Dc017uHH-GK",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@arunrishikesh/post/Dc017uHH-GK",
+      "creator": "arunrishikesh",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Krishna Janmashtami Specail Prompt (13)\nMy Sweet Friend @shraavanyaa.001 ✨\nA medium-shot portrait of a South Indian mother holding her smiling baby dressed as infant Lord Krishna, dark studio background with dramatic golden rim lighting. The mother smiles warmly, wearing a cream and gold Kasavu saree, intricate gold temple jewelry (jhumkas, maang tikka, necklace, bangles), and dark wavy hair.",
+      "description": "@arunrishikesh 的创意素材",
+      "recommendation_reason": "母亲抱克里希纳装婴儿，亲子家庭成品图，8赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@arunrishikesh",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "节庆",
+      "image_description": "神庙装扮母抱婴儿",
+      "copy_title": "亲子家庭+节庆+神庙装扮母抱婴儿+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_Dc017uHH-GK_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DcTrjxkmAtT",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@bittu_ki_tech/post/DcTrjxkmAtT",
+      "creator": "bittu_ki_tech",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "A young Indian mother in a white-and-gold handloom saree, standing near a home window with sheer curtains, gently rocking her sleeping newborn dressed as baby Krishna — gold mukut, peacock feather, small pearl bracelet, blue dhoti — cradled against her shoulder, her cheek lightly resting near the baby's head, eyes closed in a peaceful expression.",
+      "description": "@bittu_ki_tech 的创意素材",
+      "recommendation_reason": "母亲怀抱熟睡婴儿，亲子家庭成品图，505赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@bittu_ki_tech",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "节庆",
+      "image_description": "白金纱丽母抱睡婴",
+      "copy_title": "亲子家庭+节庆+白金纱丽母抱睡婴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DcTrjxkmAtT_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:Df8kl7uJYUI",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@prabhas_harsha_264_/post/Df8kl7uJYUI",
+      "creator": "prabhas_harsha_264_",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "tUltra HD 8K photorealistic emotional portrait\nof a happy South Indian family of 3, mother kissing newborn baby girl on forehead with eyes closed while father hugging both from behind and smiling at baby, mother wearing\nshimmery silver grey tissue silk saree with puff half sleeve blouse hair in low bun with white jasmine gajra, father wearing light silver grey linen shirt with beard and curly hair, baby girl sleeping wearing matching silver shimmery\nfrock with bow headband,",
+      "description": "@prabhas_harsha_264_ 的创意素材",
+      "recommendation_reason": "父母亲吻拥抱婴儿，亲子家庭成品图，11赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@prabhas_harsha_264_",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "银纱丽父母吻婴",
+      "copy_title": "亲子家庭+亲子家庭写真+银纱丽父母吻婴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_Df8kl7uJYUI_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DYkuBgXk-6L",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@bittu_ki_tech/post/DYkuBgXk-6L",
+      "creator": "bittu_ki_tech",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "CINEMATIC INDIAN \nFather's Day portrait, vertical 4:6. Soft outdoor golden hour, garden setting. Father 36 years — curly messy black hair, stubble beard, no glasses, cream kurta — standing still, looking down at daughter with the softest expression. The look of a man who raised someone remarkable. Daughter 18-19 years — long dark hair, bindi, simple gold earrings, pastel ethnic outfit — standing facing him, both hands gently fixing or straightening his kurta collar. Looking up",
+      "description": "@bittu_ki_tech 的创意素材",
+      "recommendation_reason": "女儿为父亲整理衣领，亲子家庭成品图，186赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@bittu_ki_tech",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "女儿为父亲理衣领",
+      "copy_title": "亲子家庭+亲子家庭写真+女儿为父亲理衣领+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DYkuBgXk-6L_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DYkt4kpEy8M",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@bittu_ki_tech/post/DYkt4kpEy8M",
+      "creator": "bittu_ki_tech",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Realistic Indian Family \nportrait, vertical 4:6. Outdoor location, golden hour warm light. Father 36 yrs — curly black hair, stubble, no glasses, cream/white kurta — standing back-to-back with daughter. Arms crossed confidently. Calm proud smile. Daughter 18-19 yrs — long dark hair, bindi, gold earrings, pastel salwar suit — standing back-to-back with father, arms crossed similarly. Confident happy expression looking at camera. Both standing tall, backs touching — same",
+      "description": "@bittu_ki_tech 的创意素材",
+      "recommendation_reason": "父女背靠背抱臂，亲子家庭成品图，2000赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@bittu_ki_tech",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父女背靠背抱臂",
+      "copy_title": "亲子家庭+亲子家庭写真+父女背靠背抱臂+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DYkt4kpEy8M_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DXbRw6-GTLE",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@niwas.panwar/post/DXbRw6-GTLE",
+      "creator": "niwas.panwar",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Create a warm and elegant family ( Keep 100 percent same face as attached images ) portrait featuring three people posing together in a professional studio setting. A smiling woman stands on the left, wearing a beautiful pink traditional salwar kameez with intricate silver embroidery on the neckline and a sheer dupatta draped over one shoulder, accented with delicate gold patterns. Glowing skin.@niwas.panwar",
+      "description": "@niwas.panwar 的创意素材",
+      "recommendation_reason": "影棚一家三口合影，亲子家庭成品图，216赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@niwas.panwar",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "粉色礼服三口棚拍",
+      "copy_title": "亲子家庭+亲子家庭写真+粉色礼服三口棚拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DXbRw6-GTLE_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DgzbxCuI83y",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@promptwala_shivam/post/DgzbxCuI83y",
+      "creator": "promptwala_shivam",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "✨A BEAUTIFUL FAMILY, A LIFETIME OF LOVE ❤️ Created by: @official_shivam_jii | @aicanvas_x 📸 AI PHOTO PROMPT👇👇Prompt: Ultra-realistic 8K DSLR birthday family portrait, Canon EOS R6, 85mm f/1.8, smooth best quality. A happy Indian family posing behind a round birthday table with a purple feather-art design. The mother with long wavy black hair, a small bindi, gold chandbali earrings, layered gold necklaces, gold bangles and a coral-orange sequin outfit smiles softly.",
+      "description": "@promptwala_shivam 的创意素材",
+      "recommendation_reason": "一家三口生日合影，亲子家庭成品图，16赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@promptwala_shivam",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "紫色生日三口合影",
+      "copy_title": "亲子家庭+亲子家庭写真+紫色生日三口合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DgzbxCuI83y_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DgABhkVk9dR",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@gemini_editor_post_prompt/post/DgABhkVk9dR",
+      "creator": "gemini_editor_post_prompt",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "photo-realistic candid editorial portrait of a smile camera South Asian mother and her young daughter walking hand-in-hand on a dappled stone patio. Both wear matching olive green embroidered salwar kameez sets featuring white scalloped borders, V-neck trim, floral motifs, and sheer white organza dupattas. The mother holds a small white beaded pearl pouch bag and black juttis. Lush green background pink bougainvillea, tropical potted plants, and a wooden chair. Natural light, 50mm lens, 8k",
+      "description": "@gemini_editor_post_prompt 的创意素材",
+      "recommendation_reason": "母女同款绿装牵手，亲子家庭成品图，556赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@gemini_editor_post_prompt",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "同款绿装母女牵手",
+      "copy_title": "亲子家庭+亲子家庭写真+同款绿装母女牵手+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DgABhkVk9dR_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "threads:DYHxvt2k4nH",
+      "platform": "threads",
+      "post_url": "https://www.threads.com/@auraprompt.in/post/DYHxvt2k4nH",
+      "creator": "auraprompt.in",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-13",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-13",
+      "caption": "Mother day prompt 👇🏻👇🏻 The warm glow of a premium all-white Indian cafe interior is already wrapping the space in a clean soft light when the mother and daughter arrive together, this google gemini mother's day prompt built entirely around a real seated moment.",
+      "description": "@auraprompt.in 的创意素材",
+      "recommendation_reason": "母女咖啡馆切蛋糕，亲子家庭成品图，10400赞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.threads.com/@auraprompt.in",
+      "alternate_sources": [],
+      "discovery_origin": "muse_discovery",
+      "discovery_agent": "muse",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母女咖啡馆庆祝母亲节",
+      "copy_title": "亲子家庭+亲子家庭写真+母女咖啡馆庆祝母亲节+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-14T07:43:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/threads_DYHxvt2k4nH_0.webp",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
