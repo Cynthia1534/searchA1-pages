@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T08:32:53+00:00",
+  "generated_at": "2026-12-16T12:57:30+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,612 @@
     ]
   },
   "export_stats": {
-    "formal": 2415,
+    "formal": 2425,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2074,
+    "confirmed_duplicates_skipped": 2084,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "instagram:Dfwykexki02",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dfwykexki02/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "Some love stories are not just written in hearts… they are carved into eternity! ❤️🌳✨\n\nA beautiful love story, a timeless bond, and a memory carved forever. 🥹❤️ The most special moment deserves the most beautiful frame! 💍🌸\n\nSave this magical couple idea for your special someone! ❤️\n\n#CoupleGoals #LoveStory #ForeverTogether #WeddingLove #ThaliMoment SouthIndianWedding TamilCouple RomanticCouple CouplePortrait TreeCarvingArt AIPhotoCreation AICouplePortrait AIGeneratedImages CreativeAIArt WeddingInspiration LoveForever InstagramCouples ViralReels TrendingPhotos ExplorePage\n\nAI couple photo editing, romantic couple tree carving, thali tying ceremony, South Indian wedding couple, Tamil traditional wedding, husband wife love portrait, AI wedding photography, creative couple photo ideas, romantic anniversary photoshoot, viral AI photo prompts, beautiful couple portrait, forever love concept.",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：婚礼记忆刻入树心",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "婚礼记忆刻入树心",
+      "copy_title": "情侣+情侣写真+婚礼记忆刻入树心+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dfwykexki02_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dg-CKLsG5QY",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dg-CKLsG5QY/",
+      "creator": "prompt.deck",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "Capture your love story in a delightful vintage photobooth strip! Each frame warmly showcases your laughter and smiles, keeping those beautiful memories alive. ☀️💕\nWant to recreate this look? Download the Prompt Deck app and get the exact prompt.\n📲 App link in bio.\n\n#PromptDeck #Photobooth #Vintage #Coupleshoot #Memories",
+      "description": "@prompt.deck 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：复古情侣三连拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/prompt.deck/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "复古情侣三连拍",
+      "copy_title": "情侣+情侣写真+复古情侣三连拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dg-CKLsG5QY_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dg7XsjdCLLG",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dg7XsjdCLLG/",
+      "creator": "editingboy1296",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "A realistic candid night photograph capturing the exact pose, framing, and mood of the reference image. The man from the provided reference photo is standing outdoors at night, holding a young Indian woman lovingly in his arms in a bridal/carry pose, with one arm under her knees and the other supporting her upper back/shoulders as she wraps her arm around his neck. Both are looking closely into each other's eyes with soft, natural expressions and a gentle smile.",
+      "description": "@editingboy1296 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：夜色黑衣公主抱",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/editingboy1296/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "夜色黑衣公主抱",
+      "copy_title": "情侣+情侣写真+夜色黑衣公主抱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dg7XsjdCLLG_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dg-CkmkDfgA",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dg-CkmkDfgA/",
+      "creator": "hepsi_chubbyqueen",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "TRENDING SUTTUM VIZHI SUDARE SONG RECREATION from GHAJINI MOVIE 👩‍❤️‍👨🫂💋💞\n\nSWIPE till the END 🔚 for PROMPT 💕🫰 \n\nDO FOLLOW 👉 COMMENT 💭 LIKE 👍 and SHARE for MORE 😘😘\n\n#picoftheday #explore #instagram #instalike #trending",
+      "description": "@hepsi_chubbyqueen 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：旷野牵手电影重现",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/hepsi_chubbyqueen/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "旷野牵手电影重现",
+      "copy_title": "情侣+情侣写真+旷野牵手电影重现+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dg-CkmkDfgA_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dg7jDrvEsFl",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dg7jDrvEsFl/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "✨ 365/365 – Goodbye 2026, Hello New Beginnings! ❤️🥹 A year of memories, love, lessons and endless moments. Here's to turning the page and welcoming a beautiful new chapter together! 💫❤️\n\n#Goodbye2026 #Hello2027 #365365 #NewBeginning #YearEndVibes CoupleGoals RomanticCouple LoveStory CouplePortrait TrendingAIArt GeminiAI GeminiPrompts AIPhotoPrompt CouplePhotography TamilCouple AestheticPortrait LoveAndMemories NewYearVibes ViralPrompts TrendingReels\n\nGoodbye 2026 couple prompt, Hello 2027 AI photo prompt, 365/365 couple photography, Gemini AI couple prompt, romantic couple portrait, year end couple photoshoot, new beginning photoshoot, Tamil couple AI prompt, ultra realistic couple image, trending Gemini prompts, viral AI photography, aesthetic love portrait.",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：共听耳机迎新年",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "共听耳机迎新年",
+      "copy_title": "情侣+情侣写真+共听耳机迎新年+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dg7jDrvEsFl_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dg6cbJ1kjai",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dg6cbJ1kjai/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "❤️‍🔥 MAARI 2 – ANANDHI & MAARI RECREATION! 😍🔥\n\nThat iconic Maari and Anandhi chemistry! ❤️ Recreating the unforgettable Maari 2 couple moments with AI magic. 🎬✨\n\nOne movie, countless memories! 🥹❤️ Who remembers Maari & Anandhi?\n\n#Maari2 #MaariAndAnandhi #Dhanush #SaiPallavi #DhanushSaiPallavi Anandhi Kollywood TamilCinema Maari2Recreation CoupleRecreation GeminiAI GeminiPrompt AIPrompt TamilMovieRecreation KollywoodCouple\n\nMaari 2 Dhanush Anandhi recreation, Dhanush Sai Pallavi couple look, Maari 2 romantic scenes, Maari and Anandhi chemistry, Sai Pallavi Maari 2 look, Gemini AI couple prompt, Tamil movie couple recreation, Kollywood iconic pair, AI photo recreation, Maari 2 viral trend.",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：橙纱丽电影情侣重现",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "橙纱丽电影情侣重现",
+      "copy_title": "情侣+情侣写真+橙纱丽电影情侣重现+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dg6cbJ1kjai_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgxYrmhOPgq",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgxYrmhOPgq/",
+      "creator": "promptfyai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "love stories need no words, just two hearts, one beautiful moment, and endless affection. ✨🥹💕\n\nPrompt Code: P-76211109 \n\n#MoonlightRomance #CoupleGoals #PureLove #ForeverTogether #LoveBeyondWords #RomanticVibes #TeluguCouple #DreamyLove #soulmatelove #eternallove #moonlitmoments #indiancouple #cinematiclove #lovestory #togetherforever #magicalmoments #coupleportrait #truelove",
+      "description": "@promptfyai 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：月下湖畔轻托下巴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptfyai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "月下湖畔轻托下巴",
+      "copy_title": "情侣+情侣写真+月下湖畔轻托下巴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:01+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgxYrmhOPgq_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhAAtsrkxrZ",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhAAtsrkxrZ/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "✨ சில கனவுகள் நிஜத்தை விட அழகாக இருக்கும்… ❤️\n\nஇரண்டு இதயங்கள்… ஒரே காதல்… முடிவில்லாத ஒரு அழகான பயணம்! 💍🥰\n\nவண்ணமயமான கிரிஸ்டல் விளக்குகளுக்கு நடுவே, மின்னும் ஒளிகளின் மாய உலகில், ஒருவரை ஒருவர் அணைத்துக் கொண்டு நிற்கும் இந்த அழகான காதல் ஜோடி… ❤️✨\n\nஅழகான தருணங்கள் புகைப்படங்களாக மாறும்போது, அந்தப் புகைப்படங்கள் வாழ்நாள் முழுவதும் நினைவுகளாக மாறுகின்றன! 💕\n\nகாதலுக்கு ஒரு அழகான உருவம் கொடுத்தால் அது இப்படித்தான் இருக்கும்! 🥹❤️\n\n**உங்கள் கனவு திருமணப் புகைப்படம் எப்படி இருக்க வேண்டும்?** 😍\n\nஇந்த அழகான AI Wedding Portrait பிடித்திருந்தால் ❤️ ஒரு Like கொடுங்கள், உங்கள் காதல் ஜோடிக்கும் Share செய்யுங்கள்! 🥰\n\n💫 கனவுகளுக்கு எல்லையில்லை… கற்பனைக்கு முடிவில்லை! 💫\n\nAI wedding photography, AI wedding portrait, Gemini AI prompts, Nano Banana prompts, ChatGPT image prompts, AI couple portrait, romantic couple photography, luxury wedding photoshoot, dreamy wedding photography, crystal bubble wedding decor, glass bubble installation, fairy light wedding, purple aesthetic photography, lavender wedding theme, royal blue groom suit, white bridal gown, luxury bride and groom, cinematic wedding portrait, ultra realistic AI photo, photorealistic couple, wedding inspiration 2026, dream wedding concept, romantic wedding poses, elegant bridal portrait, Indian couple AI photo, South Indian couple portrait, AI art creation, viral AI images, trending AI prompts, Gemini photo editing, AI photography ideas, wedding editorial photography, luxury bridal photoshoot, magical wedding backdrop, dreamy couple goals, romantic wedding aesthetic, professional wedding photography, DSLR portrait style, cinematic couple portrait, Instagram trending AI, AI generated wedding images, beautiful wedding inspiration, fantasy wedding photography, crystal chandelier decor, glowing fairy lights, shallow depth of field, bokeh photography, premium wedding aesthetic, bride groom inspiration, love story photography, wedding photography ideas, AI image generation, trending Gemini prompts, creative AI photography, wedding dreams, couple love story, aesthetic wedding portraits.\n\n#GeminiAI #NanoBanana #AIWeddingPhotography #AIPrompts #AIPhotoEditing",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：水晶灯下婚纱相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "水晶灯下婚纱相拥",
+      "copy_title": "情侣+情侣写真+水晶灯下婚纱相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:01+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhAAtsrkxrZ_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dg9HsbXCADp",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dg9HsbXCADp/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "மஞ்சள் நிறத்தில் மலர்ந்த இரண்டு இதயங்கள்… 💛\nபட்டாம்பூச்சிகளின் சிறகுகளில் மிதக்கும் ஓர் அழகான காதல்… 🦋\nவார்த்தைகளால் விவரிக்க முடியாத ஓர் உணர்வு… கண்களால் சொல்லப்படும் ஆயிரம் கதைகள்! ❤️\n\n**காதல் என்பது அருகில் இருப்பதல்ல… ஒருவரின் உலகமாகவே மாறிவிடுவது!** 🥰💫\n\n💛 இந்த அழகான ஜோடிக்கு ஒரு ❤️ கொடுத்துவிட்டுச் செல்லுங்கள்!\n\nஉங்கள் வாழ்க்கையிலும் இப்படியொரு அழகான தருணம் இருக்கிறதா? 😍\n\n#TamilLove #CoupleGoals #TamilCouple #LoveForever #ButterflyLove \n\nRomanticVibes CouplePortrait AICoupleArt TamilInstagram LoveAndMagic GoldenButterflies DreamyPortrait TrendingReels ExplorePage GBAIArt",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：黄衣金蝶环绕",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黄衣金蝶环绕",
+      "copy_title": "情侣+情侣写真+黄衣金蝶环绕+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:01+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dg9HsbXCADp_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dg6h3TEEyPi",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dg6h3TEEyPi/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-16T12:54:10+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-16T12:54:10+00:00",
+      "caption": "அவன் காட்டும் திசையெல்லாம் அவளுக்கு ஒரு உலகம்… \nஅவள் அணைக்கும் நொடியெல்லாம் அவனுக்கு ஒரு சொர்க்கம்… ❤️\n\nசின்னச் சின்ன குறும்புகள், \nகள்ளமில்லாத சிரிப்புகள், \nகாற்றோடு கலக்கும் பயணங்கள், \nஇதயத்தோடு இணைந்த இரு உயிர்கள்… 💕\n\nவாழ்க்கைப் பயணம் எவ்வளவு தூரம் சென்றாலும், \nகைகோர்த்து செல்லும் காதல் மட்டும் மாறாமல் இருக்கட்டும்! 🏍️💞\n\n**காதல் என்பது ஒரு பயணம்… \nபிடித்த இதயம் கூட வந்தால் ஒவ்வொரு பாதையும் அழகுதான்!** 🌹\n\nஉங்கள் வாழ்க்கையிலும் இப்படியொரு அழகான காதல் பயணம் இருக்கிறதா? ❤️\n\n💬 உண்மையான காதலை நம்புபவர்கள் ஒரு ❤️ போடுங்கள்!\n\n#காதல் #தமிழ்காதல் #காதல்ஜோடி #காதல்பயணம் #அழகானகாதல்\n\n TamilLove TamilCouple CoupleGoals RomanticVibes LoveForever CouplePortrait AIArt AICouplePortrait TamilInstagram LoveStory",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "来自用户提供IG主页，实际审阅的原生成图：红摩托爱心插画",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红摩托爱心插画",
+      "copy_title": "情侣+情侣写真+红摩托爱心插画+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-16T12:56:01+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dg6h3TEEyPi_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:789b44933d5fae2884481268",
       "platform": "other",
