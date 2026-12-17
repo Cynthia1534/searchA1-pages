@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T12:57:30+00:00",
+  "generated_at": "2026-12-17T07:26:20+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,2352 @@
     ]
   },
   "export_stats": {
-    "formal": 2425,
+    "formal": 2455,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2084,
+    "confirmed_duplicates_skipped": 2114,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "tiktok:7651636707393162514",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7651636707393162514",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment Boxe 🗃️  \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🪻🌸🥰 💕👩‍❤️‍👨 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：紫藤花雨相拥；实测4684赞/77评论/85900浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "紫藤花雨相拥",
+      "copy_title": "情侣+情侣写真+紫藤花雨相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:04+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:48.908713+00:00",
+        "likes": 4684,
+        "likes_display": null,
+        "comments": 77,
+        "views": 85900,
+        "shares": 477,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:48.908713+00:00",
+          "likes": 4684,
+          "likes_display": null,
+          "comments": 77,
+          "views": 85900,
+          "shares": 477,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7651636707393162514_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7660576777286241554",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7660576777286241554",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🛕💒💍🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：金色寺庙婚礼叠影；实测4765赞/96评论/116600浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金色寺庙婚礼叠影",
+      "copy_title": "情侣+情侣写真+金色寺庙婚礼叠影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:45.189069+00:00",
+        "likes": 4765,
+        "likes_display": null,
+        "comments": 96,
+        "views": 116600,
+        "shares": 588,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:45.189069+00:00",
+          "likes": 4765,
+          "likes_display": null,
+          "comments": 96,
+          "views": 116600,
+          "shares": 588,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7660576777286241554_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7644501235348884744",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7644501235348884744",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"𝙆𝙖𝙖𝙩𝙩𝙪 𝙎𝙞𝙧𝙪𝙠𝙠𝙞\" \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 💚🍃🌿🌳 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：密林石阶牵手；实测10300赞/102评论/195000浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "密林石阶牵手",
+      "copy_title": "情侣+情侣写真+密林石阶牵手+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:50.229746+00:00",
+        "likes": 10300,
+        "likes_display": null,
+        "comments": 102,
+        "views": 195000,
+        "shares": 905,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:50.229746+00:00",
+          "likes": 10300,
+          "likes_display": null,
+          "comments": 102,
+          "views": 195000,
+          "shares": 905,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7644501235348884744_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7651652086970535186",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7651652086970535186",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment Boxe 🗃️  \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕🤍 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：婚纱铺石滩相依；实测7555赞/146评论/214200浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "婚纱铺石滩相依",
+      "copy_title": "情侣+情侣写真+婚纱铺石滩相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:48.908713+00:00",
+        "likes": 7555,
+        "likes_display": null,
+        "comments": 146,
+        "views": 214200,
+        "shares": 528,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:48.908713+00:00",
+          "likes": 7555,
+          "likes_display": null,
+          "comments": 146,
+          "views": 214200,
+          "shares": 528,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7651652086970535186_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7645590411490266375",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7645590411490266375",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra realistic cinematic romantic couple portrait inside giant coffee cups, handsome muscular South Indian man wearing black tank top and sunglasses, beautiful South Indian woman in elegant red saree, both looking into each other’s eyes lovingly, dramatic coffee splash and milk splash effects around them, glowing heart-shaped steam in background, cozy cafe ambience, warm orange lighting, dreamy bokeh lights, emotional love vibe, ultra detailed, 8K, Instagram reel aesthetic ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" ☕ 🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：咖啡杯里迷你情侣；实测363赞/11评论/10700浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "咖啡杯里迷你情侣",
+      "copy_title": "情侣+情侣写真+咖啡杯里迷你情侣+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:49.605806+00:00",
+        "likes": 363,
+        "likes_display": null,
+        "comments": 11,
+        "views": 10700,
+        "shares": 28,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:49.605806+00:00",
+          "likes": 363,
+          "likes_display": null,
+          "comments": 11,
+          "views": 10700,
+          "shares": 28,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7645590411490266375_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7660791886029917458",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7660791886029917458",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic 8K cinematic South Indian romantic village portrait, premium DSLR photography, photorealistic, masterpiece quality, HDR, ultra-detailed skin texture, natural facial features, ultra-sharp focus, 85mm portrait lens, f/1.8, warm golden-hour sunlight, cinematic color grading, subtle film grain, shallow depth of field, creamy bokeh. A young South Indian man with thick curly black hair, a neatly trimmed beard, and expressive eyes stands slightly behind a young South Indian woman. He wears a fitted charcoal-grey full-sleeve T-shirt with the sleeves rolled up, light blue jeans, and a black wristwatch. Leaning forward with a playful smile, he gently holds a colorful vintage wind-up toy cat near the woman's shoulder, trying to make her smile. The young South Indian woman stands in the foreground with her arms folded across her chest, looking away with a slightly annoyed yet adorable expression. She has long naturally wavy black hair, a small black bindi, and wears a simple black salwar kameez paired with a rust-orange printed dupatta draped over her shoulders. A delicate bracelet adds a subtle touch of elegance. The background features a rustic South Indian village with an old clay-tiled house, weathered mud walls, wooden fence posts, and warm earthy tones. Soft golden sunlight illuminates the couple while the background remains beautifully blurred, creating a cinematic rural atmosphere. Natural skin tones, realistic facial details, authentic clothing textures, emotional storytelling, playful romantic moment, premium editorial photography, balanced exposure, soft highlights, realistic shadows, ultra-photorealistic, no distortion, no extra limbs, no blur, no artifacts. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：招财猫逗笑女友；实测787赞/10评论/11100浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "招财猫逗笑女友",
+      "copy_title": "情侣+情侣写真+招财猫逗笑女友+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:45.189069+00:00",
+        "likes": 787,
+        "likes_display": null,
+        "comments": 10,
+        "views": 11100,
+        "shares": 60,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:45.189069+00:00",
+          "likes": 787,
+          "likes_display": null,
+          "comments": 10,
+          "views": 11100,
+          "shares": 60,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7660791886029917458_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7668344547352546578",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7668344547352546578",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Create a premium cinematic romantic collage using my uploaded photo. Place my full-body portrait on the left side wearing a stylish deep red shirt, looking down naturally while holding a bouquet of fresh white Flowers. Divide the composition into elegant diagonal panels. The top panel should feature a close-up of a woman's ear with traditional oxidized silver jhumka earrings and a red flower covering part of her face. The middle panel should show a highly detailed close-up of a beautiful expressive eye with a black bindi and soft glowing heart bokeh. The bottom panel should display a graceful feminine hand with floating rose petals. Use warm golden lighting, dreamy atmosphere, soft smoke, cinematic depth of field, ultra-realistic skin details, rich contrast, luxury color grading, romantic mood, premium Photoshop manipulation style, HDR, DSLR quality, 8K ultra-high resolution, clean composition, professional poster design, no watermark, no extra text ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 👀🥰 💕💐 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：耳饰眼眸花束拼贴；实测629赞/5评论/13200浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "耳饰眼眸花束拼贴",
+      "copy_title": "情侣+情侣写真+耳饰眼眸花束拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:42.196439+00:00",
+        "likes": 629,
+        "likes_display": null,
+        "comments": 5,
+        "views": 13200,
+        "shares": 84,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:42.196439+00:00",
+          "likes": 629,
+          "likes_display": null,
+          "comments": 5,
+          "views": 13200,
+          "shares": 84,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7668344547352546578_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7645231397761862930",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7645231397761862930",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-premium cinematic long-distance love concept poster, vertical portrait composition, aspect ratio 4:6, perfectly symmetrical split-screen layout divided by a glowing vertical light seam through the center. LEFT SIDE: Use the uploaded woman’s face exactly as reference identity. She is seated indoors in a cozy romantic room at night, wearing an elegant white traditional Indian outfit with intricate embroidery, large designer jhumka earrings, soft natural makeup, expressive eyes, and a gentle emotional expression. Warm pinkish-golden ambient lighting fills the room. Soft fairy lights hang vertically on the wall behind her, creating luxurious golden bokeh. Delicate flowers, decorative elements, and dreamy warm tones surround her. She is looking toward the right side of the frame with a feeling of longing and affection. RIGHT SIDE: Use the uploaded man’s face exactly as reference identity. He is standing in a modern nighttime city environment with luxurious blue-toned cinematic lighting. The background contains skyscrapers, colorful city bokeh lights, glowing windows, distant urban lights, and atmospheric depth. He wears a stylish black shirt, luxury wristwatch, subtle gold chain, and has a confident yet emotional expression. He is looking toward the left side of the frame, directly toward the woman, creating visual connection across the split composition. CENTER DIVIDER: A glowing vertical separation line with subtle light particles, spark effects, and soft illumination, visually connecting both worlds while emphasizing the long-distance love theme. LIGHTING: Professional cinematic lighting, ultra-realistic skin texture, HDR quality, soft glow effects, volumetric lighting, realistic shadows, premium color grading, warm tones on the left and cool tones on the right, creating strong emotional contrast. TEXT (EXACTLY AS WRITTEN): Top Left Tamil Text: \"விடியாத இரவு வேண்டும் அதில் கலையாத கனவு வேண்டும்...\" Top Right Tamil Text: \"அந்த கனவிலாவது நீ எனக்கு வேண்டும்.\" Bottom Main English Text: \"Always Connected\" Bottom Subtitle: \"Miles apart, but always in heart.\" TEXT STYLE: Elegant premium typography, glowing calligraphic script for English title, refined stylish Tamil font, soft neon glow effect, romantic decorative flourishes, heart icons, ornamental separators, perfect spacing and alignment. COLOR PALETTE: Warm pink, peach, rose-gold, and golden fairy-light tones on the left. Deep blue, navy, cyan, and moonlit city tones on the right. Subtle glowing highlights throughout. QUALITY: Ultra-realistic, hyper-detailed, cinematic masterpiece, luxury poster design, premium romance artwork, perfect facial preservation from uploaded references, sharp focus, 8K resolution, magazine-quality finishing, flawless typography rendering, highly emotional storytelling composition. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：异地恋撕纸双城；实测469赞/10评论/13800浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "异地恋撕纸双城",
+      "copy_title": "情侣+情侣写真+异地恋撕纸双城+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:49.605806+00:00",
+        "likes": 469,
+        "likes_display": null,
+        "comments": 10,
+        "views": 13800,
+        "shares": 41,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:49.605806+00:00",
+          "likes": 469,
+          "likes_display": null,
+          "comments": 10,
+          "views": 13800,
+          "shares": 41,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7645231397761862930_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7645603776778259720",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7645603776778259720",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic cinematic fantasy romance scene at night on a deserted urban street. A handsome young man with stylish voluminous black hair, wearing a deep red denim jacket over a black t-shirt, ripped black skinny jeans, black sneakers, silver pendant necklace, and wristwatch, sits casually on a curbside pavement. He gazes upward with an emotional, hopeful expression. Beside him appears an ethereal ghostly woman formed from translucent white smoke and mist. She wears a delicate off-shoulder flowing white dress made of luminous vapor, her long dark hair floating gracefully in the air. She gently offers a glowing magical red rose emitting pink-red light particles and sparkling energy. The man looks at her with admiration and longing. Atmospheric moonlit night with a large bright full moon in a dramatic cloudy sky. Wet reflective street surface, cinematic urban bokeh lights, distant street lamps glowing warmly, soft fog drifting through the scene, floating red rose petals scattered across the ground and swirling in the air. Wisps of smoke wrap around the ghostly woman creating a supernatural appearance. Highly detailed facial features, realistic skin texture, dramatic rim lighting, volumetric moonlight, blue and crimson color grading, dreamy fantasy mood, emotional love story aesthetic, shallow depth of field, ultra-sharp focus on subjects, glowing particles, magical realism, cinematic composition, photorealistic rendering, HDR, masterpiece quality, 8K ultra-detailed, Unreal Engine quality, award-winning fantasy photography, Instagram viral artwork, romantic supernatural atmosphere, perfect lighting, depth, and realism. Negative Prompt: blurry, low resolution, extra fingers, extra limbs, duplicate person, deformed face, bad anatomy, cropped body, watermark, text, logo, oversaturated colors, cartoon, anime, CGI, low quality, noise, artifacts, distorted hands, unrealistic eyes, poorly rendered smoke, out of frame, pixelated, flat lighting, overexposed, underexposed, bad proportions, multiple roses, duplicate petals, ghost glitches, malformed body, motion blur. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🌹🥰 💕🥀 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：月夜灵体赠玫瑰；实测706赞/14评论/15500浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "月夜灵体赠玫瑰",
+      "copy_title": "情侣+情侣写真+月夜灵体赠玫瑰+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:49.605806+00:00",
+        "likes": 706,
+        "likes_display": null,
+        "comments": 14,
+        "views": 15500,
+        "shares": 74,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:49.605806+00:00",
+          "likes": 706,
+          "likes_display": null,
+          "comments": 14,
+          "views": 15500,
+          "shares": 74,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7645603776778259720_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7681054020550610194",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7681054020550610194",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 \"A high-contrast vector art illustration of a couple use reference image . A woman with long wavy hair, wearing traditional jhumka earrings and a small bindi, is smiling and hugging a man from behind. The man is looking up at her with a joyful expression. The art style uses a grayscale palette for the skin and hair, with intense, glowing sky blue neon rim lighting outlining their silhouettes. The man wears a vibrant sky blue shirt. The background is solid black. At the bottom, elegant Tamil calligraphy text ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰💕🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：蓝色光描边拥抱；实测1277赞/18评论/16400浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝色光描边拥抱",
+      "copy_title": "情侣+情侣写真+蓝色光描边拥抱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:37.428419+00:00",
+        "likes": 1277,
+        "likes_display": null,
+        "comments": 18,
+        "views": 16400,
+        "shares": 146,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:37.428419+00:00",
+          "likes": 1277,
+          "likes_display": null,
+          "comments": 18,
+          "views": 16400,
+          "shares": 146,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7681054020550610194_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7651724940730764552",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7651724940730764552",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic 8K cinematic romantic portrait of a young South Asian couple standing face-to-face on a bustling harbor dock at twilight transitioning into night. The man is positioned on the left side of the frame, leaning slightly forward with an intense romantic gaze locked onto the woman. He has thick wavy black hair with natural volume, warm brown skin, a sharp jawline, subtle stubble, expressive eyes, and realistic facial texture. He is wearing a realistic ship-worker sailor outfit consisting of a weathered burnt-orange maritime work shirt with rolled sleeves, rugged dockworker styling, authentic harbor crew clothing, slightly reflective fabric catching the ambient lights. The woman stands on the right side of the frame, facing him with a deep emotional gaze. She has naturally curly black hair loosely tied back, glowing brown skin, delicate facial features, and wears a rich deep-crimson red dress with soft flowing fabric. The setting is a picturesque harbor at blue-hour twilight merging into a magical night scene. Large fishing vessels, docked cargo ships, wooden piers, ropes, harbor cranes, distant sailing ships, and maritime structures fill the background. A towering red-and-white striped lighthouse stands prominently on the right side, illuminated with a warm glowing beacon. Calm harbor waters reflect countless golden, blue, purple, and orange lights from ships and the lighthouse. Seagulls glide across the evening sky while distant ship lanterns sparkle along the horizon. The sky is breathtaking, filled with dramatic clouds painted in vibrant shades of deep sapphire blue, indigo, violet, magenta, pink, orange, and gold from the final moments of sunset. Countless tiny glowing stars begin to appear in the upper sky. Magical floating particles, luminous firefly-like lights, sparkling bokeh orbs, glowing embers, and dreamy light flares drift throughout the foreground and background. Faces illuminated with cinematic soft lighting, warm sunset rim light combined with cool blue night light. Highly reflective skin highlights, glossy cheekbones, realistic skin sheen, subtle moisture glow, luminous facial reflections from harbor lights, natural catchlights in the eyes, delicate shadow transitions, ultra-detailed pores, realistic facial contours, soft specular highlights, and cinematic skin rendering. Exceptional color grading with rich teal-and-orange cinematic tones, deep blues, vibrant purples, glowing ambers, crimson reds, and warm golden highlights. Strong contrast between warm lighthouse illumination and cool harbor night atmosphere. Volumetric lighting, atmospheric perspective, light rays, soft haze, realistic reflections, dramatic shadows, depth and dimensionality. Professional portrait photography, shallow depth of field, razor-sharp focus on both faces, ultra-detailed eyes, HDR rendering, masterpiece composition, photorealistic textures, realistic clothing folds, detailed hair strands, cinematic storytelling, romantic tension, emotional connection, fantasy-realism atmosphere, award-winning photography, breathtaking visual quality, hyper-detailed, ultra-realistic, 8K, HDR, global illumination, ray-traced lighting, unreal engine quality, masterpiece. Negative Prompt: low quality, blurry, pixelated, flat lighting, dull colors, washed out colors, oversaturated skin, cartoon, anime, CGI, 3D render, artificial faces, deformed eyes, bad anatomy, extra fingers, extra limbs, duplicate people, distorted features, asymmetrical face, watermark, signature, logo, text, cropped face, out of frame, poor lighting, harsh shadows, noisy image, artifacts, overexposed highlights, underexposed image, unrealistic skin, plastic skin, expressionless face, motion blur, low detail, bad composition. 9:16 ratio less HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：水城灯火萤光相望；实测1178赞/14评论/17500浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "水城灯火萤光相望",
+      "copy_title": "情侣+情侣写真+水城灯火萤光相望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:48.908713+00:00",
+        "likes": 1178,
+        "likes_display": null,
+        "comments": 14,
+        "views": 17500,
+        "shares": 80,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:48.908713+00:00",
+          "likes": 1178,
+          "likes_display": null,
+          "comments": 14,
+          "views": 17500,
+          "shares": 80,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7651724940730764552_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7657525957179280647",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7657525957179280647",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic 8K cinematic romantic night market portrait, premium DSLR photography, 85mm portrait lens, shallow depth of field, creamy bokeh, HDR, ultra-detailed skin texture, soft warm festival lights, golden cinematic color grading, subtle film grain, dreamy Instagram aesthetic, masterpiece quality. A young South Indian couple enjoys a cozy evening together at a vibrant Indian street market filled with colorful accessories, handmade jewelry, fairy lights, and bustling shoppers. The young man has medium-length wavy black hair, a neatly trimmed beard, expressive eyes, and a gentle smile. He wears a rust-orange casual full-sleeve shirt with rolled-up sleeves and stands beside the woman, admiring her with warmth while helping her choose jewelry. The young woman has long silky black hair styled in a loose braid, glowing natural skin, a tiny black bindi, expressive eyes, and a sweet smile. She wears a sleeveless lemon-yellow blouse paired with a soft pastel blue saree, delicate silver jhumka earrings, green bangles, and a small crossbody sling bag. She gently touches a silver jhumka while smiling lovingly at the man, creating a natural romantic connection. Top Frame: A close-up cinematic portrait captures the woman trying on a beautiful silver jhumka earring while smiling shyly at the man standing just outside the frame. Warm decorative lights reflect softly on her face, highlighting realistic skin texture and sparkling jewelry. Bottom Frame: A wider cinematic view shows the couple standing together at a bustling street-side jewelry stall, browsing colorful earrings, necklaces, bangles, and handcrafted accessories. The man points toward another pair of earrings while the woman smiles happily. The background is filled with glowing fairy lights, blurred shoppers, hanging decorations, authentic Indian market stalls, and rich warm bokeh, creating a lively festive atmosphere. Hyper-realistic details, authentic South Indian appearance, natural facial expressions, emotional storytelling, soft ambient evening lighting, premium photography quality, Tamil romantic movie aesthetic, realistic market environment, ultra-detailed textures, cinematic composition, and nostalgic romantic mood. 4:5 ratio less ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：夜市耳环电影双拼；实测1260赞/7评论/17600浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "夜市耳环电影双拼",
+      "copy_title": "情侣+情侣写真+夜市耳环电影双拼+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:45.893662+00:00",
+        "likes": 1260,
+        "likes_display": null,
+        "comments": 7,
+        "views": 17600,
+        "shares": 97,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:45.893662+00:00",
+          "likes": 1260,
+          "likes_display": null,
+          "comments": 7,
+          "views": 17600,
+          "shares": 97,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7657525957179280647_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7686764381140503815",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7686764381140503815",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 \"2D manhwa comic illustration of a South Indian couple looking romantically at each other against a plain lavender background. The woman wears a magenta and purple traditional half-saree with gold zari borders, mallipoo in hair, and gold jewelry. The man has a neat mustache and wears a royal purple shirt with white trousers, hand in pocket. Clean line art, smooth cell shading, vibrant vertical wallpaper. 4:6 ratio less ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：紫衣南印漫画情侣；实测1388赞/14评论/22700浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "紫衣南印漫画情侣",
+      "copy_title": "情侣+情侣写真+紫衣南印漫画情侣+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:33.679153+00:00",
+        "likes": 1388,
+        "likes_display": null,
+        "comments": 14,
+        "views": 22700,
+        "shares": 160,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:33.679153+00:00",
+          "likes": 1388,
+          "likes_display": null,
+          "comments": 14,
+          "views": 22700,
+          "shares": 160,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7686764381140503815_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7651892183976758546",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7651892183976758546",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Using the uploaded image as visual inspiration for composition, perspective, pose, and mood, create a dreamy romantic poster featuring a handsome young man and a beautiful young woman standing above the camera in a dramatic low-angle worm's-eye view. Both characters lean forward toward the viewer with warm, genuine smiles, creating a playful and intimate connection. The woman extends her hand toward the camera with elegant fingers reaching out, while her long flowing wavy hair cascades naturally around her shoulders. The man confidently points directly toward the viewer with a charming smile and relaxed posture. Both wear stylish coordinated dark navy-blue outfits with a modern, sophisticated aesthetic. The man wears a fitted button-up shirt with rolled sleeves and a sporty black wristwatch, while the woman wears an elegant dark dress with subtle details. The background features a vast bright blue sky filled with soft fluffy clouds, creating a fresh, uplifting, and romantic atmosphere. The extreme wide-angle lens perspective exaggerates the foreground hands, adding depth and cinematic impact. Soft natural daylight illuminates their faces with beautiful skin tones, subtle highlights, and realistic shadows. Center the typography below the couple with the title \"WITH LOVE\" in elegant handwritten white lettering, incorporating a small red heart into the design. Add delicate romantic graphic elements, subtle arrows, and whimsical doodles around the title. The overall mood should feel heartwarming, youthful, cheerful, and emotionally engaging. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕🕺💃 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：广角伸手邀请；实测1107赞/16评论/24000浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "广角伸手邀请",
+      "copy_title": "情侣+情侣写真+广角伸手邀请+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:48.908713+00:00",
+        "likes": 1107,
+        "likes_display": null,
+        "comments": 16,
+        "views": 24000,
+        "shares": 118,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:48.908713+00:00",
+          "likes": 1107,
+          "likes_display": null,
+          "comments": 16,
+          "views": 24000,
+          "shares": 118,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7651892183976758546_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7685314508021173511",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7685314508021173511",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Semi-realistic high detail digital couple illustration, vertical 2.3 portrait Young woman on left in oversized pastel-pink sweatshirt, messy dark high bun, loose hair strands, small bindi, earrings, round blue-tinted sunglasses, playful packered lips. cheek resting on hand Young man on right in oversized light-gray sweatshirt with pink collar detail, thick textured dark hair trimmed beard round blue-tinted sunglasses, subtle relaxed smile, cheek resting on hand ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕😘 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：墨镜情侣手绘涂鸦；实测985赞/11评论/27800浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "墨镜情侣手绘涂鸦",
+      "copy_title": "情侣+情侣写真+墨镜情侣手绘涂鸦+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:34.460667+00:00",
+        "likes": 985,
+        "likes_display": null,
+        "comments": 11,
+        "views": 27800,
+        "shares": 139,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:34.460667+00:00",
+          "likes": 985,
+          "likes_display": null,
+          "comments": 11,
+          "views": 27800,
+          "shares": 139,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7685314508021173511_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7661266653619014919",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7661266653619014919",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 This Image Face Not Change Ultra-realistic 8K cinematic romantic portrait, premium DSLR photography, photorealistic, masterpiece quality, HDR, ultra-detailed skin texture, natural facial features, 85mm portrait lens, f/1.8, shallow depth of field, creamy bokeh, soft golden-hour natural lighting, cinematic warm orange and teal color grading, subtle film grain, ultra-sharp focus. A handsome young South Indian man with short black hair, a neatly trimmed moustache and beard, wearing a black and dark-grey checkered full-sleeve shirt, stands slightly behind a beautiful young South Indian woman with long wavy black hair. The woman wears a sleeveless dusty-rose/brown dress with ruffled shoulder straps and a gold bracelet. She smiles brightly while raising her right hand toward a vivid orange-and-black monarch butterfly gently hovering near her fingers. The man looks at her with a warm, affectionate smile. Outdoor park setting with soft green trees and white walls in the background, beautiful natural bokeh, romantic mood, realistic expressions, cinematic composition, highly detailed, lifelike, professional portrait photography, 8K, masterpiece. If your goal is to recreate this exact composition while keeping the uploaded person's face unchanged, add this at the beginning: \"Use the uploaded reference image. Preserve the man's face, hairstyle, beard, skin tone, expression, and identity exactly as in the reference image. Do not alter or regenerate his face. Keep the pose, framing, and camera angle as close as possible to the reference image.\" ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🦋🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：指尖蝴蝶情侣；实测1861赞/16评论/27900浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "指尖蝴蝶情侣",
+      "copy_title": "情侣+情侣写真+指尖蝴蝶情侣+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:44.520553+00:00",
+        "likes": 1861,
+        "likes_display": null,
+        "comments": 16,
+        "views": 27900,
+        "shares": 174,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:44.520553+00:00",
+          "likes": 1861,
+          "likes_display": null,
+          "comments": 16,
+          "views": 27900,
+          "shares": 174,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7661266653619014919_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7645134406843206919",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7645134406843206919",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic, award-winning cinematic photograph of a young Indian couple riding a classic Yamaha RX100 motorcycle along a pristine turquoise beach shoreline at dawn, captured as an intimate candid moment from a romantic duet sequence. [using reference images for exact face identity preservation of both individuals. Maintain 100% facial accuracy, same facial structure, skin tone, eye shape, hairstyle likeness, and natural expressions from the reference photos. Do not alter identity, avoid distortion, avoid generic face generation.] The uploaded man is riding confidently, wearing a maroon linen button-up shirt with soft wrinkles and beige trousars, smiling effortlessly with a calm, content expression. The uploaded woman sits sideways on the back seat, leaning into him with emotional warmth, gently holding him from behind. She wears a beige coloured long kurti with abstract designs of red. Minimal jewelry: small earrings, tiny bindi, thin chain. Environment & Composition: A wide, untouched turquoise beach with soft wet sand reflecting light subtly. Gentle ocean waves roll in the background with atmospheric sea haze. No crowd - pure, cinematic isolation like a romantic film song location. A flock of birds (seagulls/pigeons mix) flies dynamically across the upper frame, some very close to the lens creating strong foreground motion blur and depth layering, others mid-distance with semi-sharp wings. Lighting: Golden hour sunrise light, soft and diffused, slightly hazy coastal atmosphere. Warm highlights on skin, subtle rim light outlining hair and shoulders. Natural shadows, delicate volumetric light through sea mist. Camera & Framing: Shot at low eye-level, centered framing, slightly forward tracking perspective as if captured from a moving vehicle. Lens: 105mm cinematic telephoto compression Aperture: f/2.0 for creamy background separation Shutter: fast enough to freeze subjects but retain intentional motion blur in birds and wheels Depth & Realism Layers: Foreground: motion-blurred birds crossing frame Midground: sharply focused couple and bike (primary subject) Background: dreamy ocean + horizon with soft bokeh falloff Color Grading: Premium cinematic film look inspired by Kodak Portra 400 + subtle teal-orange balance Warm skin tones Slightly desaturated environment Soft contrast, lifted shadows Gentle highlight bloom Micro Details: Hyper-realistic skin texture, fabric movement, wind interaction in hair and shawl, subtle sand particles, tire marks, bird feather detailing, natural imperfections Mood & Emotion: Pure, intimate, carefree love feels like a paused frame from a blockbuster romantic film song, not staged, completely natural and emotionally immersive Output: Aspect ratio 3:4 (vertical) 8K resolution, ultra-detailed, photorealistic No artificial sharpness, no HDR overprocessing, no CGI feel NEGATIVE PROMPT (IMPORTANT) cartoon, painting, CGI, fake lighting, plastic skin, over HDR, oversaturated colors, stiff poses, extra limbs, distorted bike, wrong bike model, helmet, modern sports bike, crowd, city elements, buildings, noise, blur on subjects, unrealistic shadows, duplicate birds, flat composition.  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕🏍️🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：鸽群中摩托相伴；实测1526赞/13评论/30800浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "鸽群中摩托相伴",
+      "copy_title": "情侣+情侣写真+鸽群中摩托相伴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:50.229746+00:00",
+        "likes": 1526,
+        "likes_display": null,
+        "comments": 13,
+        "views": 30800,
+        "shares": 176,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:50.229746+00:00",
+          "likes": 1526,
+          "likes_display": null,
+          "comments": 13,
+          "views": 30800,
+          "shares": 176,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7645134406843206919_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7645561342161653000",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7645561342161653000",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Create a soft, romantic watercolor-style portrait aesthetic illustration of a romantic couple outside a traditional South Indian temple. A handsome Tamil man with a neat beard and hairstyle, wearing a casual olive green shirt, gently places a string of fresh white jasmine flowers (gajra) into the hair of a beautiful Tamil woman. The woman has long, braided black hair, a small bindi on her forehead, and a radiant smile, dressed in an elegant off-white and green salwar kameez. They are standing next to a vibrant roadside flower stall filled with baskets of bright red roses, yellow marigolds, and pink lotuses. In the immediate background, a bustling street features children playing, leading up to a massive, colorful, and intricately sculpted South Indian temple Gopuram (tower) under a bright blue sky with soft clouds. The art style is a clean, hyper-detailed digital painting with warm, cinematic lighting and rich, saturated colors, capturing a heartwarming, authentic cultural moment. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：水彩寺庙点朱砂；实测1905赞/22评论/34800浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "水彩寺庙点朱砂",
+      "copy_title": "情侣+情侣写真+水彩寺庙点朱砂+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:49.605806+00:00",
+        "likes": 1905,
+        "likes_display": null,
+        "comments": 22,
+        "views": 34800,
+        "shares": 294,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:49.605806+00:00",
+          "likes": 1905,
+          "likes_display": null,
+          "comments": 22,
+          "views": 34800,
+          "shares": 294,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7645561342161653000_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7644618316924865799",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7644618316924865799",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra award-winning cinematic vertical romance portrait, iconic viral duet-love composition, emotionally intense Bollywood cinematic frame, designed like a legendary movie poster, 4:6 vertical ratio, shot with dramatic ultra-low perspective and luxury storytelling aesthetics. The uploaded couple standing on a rugged wet rock formation emerging from a dreamy emerald alpine lake, surrounded by towering mist-covered pine mountains and soft cloudy sky. CAMERA ANGLE (CRITICAL): Extreme ultra-low angle shot captured from the surface of the water, lens almost touching the lake surface. Foreground includes blurred rippling water texture occupying bottom frame, creating depth and realism. Camera placed at a distance from the rock, using telephoto compression (135mm anamorphic), making the couple appear elevated and heroic. The angle is so low that the couple is looking slightly dowtward toward the camera, and their faces are framed cleanly again sgainst the sky, not blocked by mountains. COMPOSITION: strong foreground: cinematic water ripples (out-of-focus, glossy reflections) midground: textured wet rock with natural detail subject slightly off-center for dynamic balance background: sky dominant with subtle misty mountain edges diagonal tilt framing for motion energy deep cinematic layering (water → rock → couple → sky) negative space around faces for emotional emphasis POSE (REDESIGNED FOR LOW ANGLE HERO SHOT): This is NOT a standing pose it's engineered for ultra-low hero framing. The woman stands at the edge of the rock, slightly elevated She leans backward into the man forming a strong S-curve silhouette Her head tilts back slightly BUT angled downward toward camera, ensuring face visibility Expression: soft smile + dreamy eyes, emotionally immersed The man stands behind, slightly higher on rock He leans forward over her shoulder, bringing his face into frame from above One hand wraps firmly around her waist pulling her inward Other hand holds hers slightly forward and downward (visible in frame) Expression: intense, calm, protective gaze directed downward toward her / camera This creates a \"they are above the world, we are below them\" cinematic dominance effect CHARACTER DETAILS: Man: The uploaded male, wearing soft lite-green linen shirt (top 3 buttons open), white V-neck inner, white mom-fit jeans. Fabric reacts subtly to wind. Woman: The uploaded female, slim, hair flowing naturally. Wearing a non-transparent, rich lite-green + teal luxury saree with intricate detailing. Fabric has weight, realism, and elegance (no sheer look). Minimal jewelry: thin necklace, earrings, bangle, tiny bindi. LIGHTING & COLOR: ultra-soft diffused cloudy lighting cinematic bloom on highlights teal + emerald Di grading creamy skin tones atmospheric mist layers soft haze blending sky and mountains subtle rim light outlining silhouettes luxury film contrast with smooth highlight roll-off CINEMATOGRAPHY SPECS: ARRI Alexa 65 135mm anamorphic lens f/1.8 aperture Kodak Vision3 film emulation black pro mist filter shallow depth compression natural film grain. 8K hyper-detailed realism cinematic dynamic range NEGATIVE PROMPT (STRICT): generic pose, upright stiff posture, fashion shoot vibe, eye-level shot, mid-angle, wide-angle distortion, centered composition, faces not visible, mountains blocking faces, flat lighting, HDR look, artificial lighting, transparent saree, plastic skin, low detail fabric, oversaturated tones, amateur photography, influencer pose, symmetry, dull emotion, text, watermark \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕🌊 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：雾谷溪石相拥；实测2283赞/25评论/53600浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雾谷溪石相拥",
+      "copy_title": "情侣+情侣写真+雾谷溪石相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:50.229746+00:00",
+        "likes": 2283,
+        "likes_display": null,
+        "comments": 25,
+        "views": 53600,
+        "shares": 259,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:50.229746+00:00",
+          "likes": 2283,
+          "likes_display": null,
+          "comments": 25,
+          "views": 53600,
+          "shares": 259,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7644618316924865799_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7647961527214984455",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7647961527214984455",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 A photorealistic South Indian rural romance scene set in a lush tropical village during a bright overcast morning. A beautiful young woman stands knee-deep in a narrow crystal-clear irrigation canal, joyfully catching fish with a traditional round bamboo fishing net. She is wearing a simple light-blue cotton saree with a matching blouse, the lower portion of the saree naturally soaked by the water. Her long black hair is neatly tied back and decorated with fresh white jasmine flowers. She has expressive eyes, a radiant smile, traditional bangles, and a natural village look. Water splashes realistically around the fish as they leap from the net. On the grassy canal bank beside her stands a handsome young South Indian man, smiling warmly while watching her. He wears a light-blue rolled-sleeve shirt and a traditional dark-blue lungi folded above the knees. He is barefoot on the lush green grass, creating a candid romantic village atmosphere. The background features a picturesque South Indian countryside with coconut trees, dense green foliage, ancient village houses with clay-tiled roofs, and a winding canal disappearing into the distance. The composition is vertically framed (4:6), showing both characters full-length. Natural reflections appear on the water surface. Rich emerald-green vegetation surrounds the canal. Soft diffused daylight, vibrant colors, realistic skin textures, cinematic depth of field, environmental storytelling, authentic rural lifestyle, ultra-detailed clothing folds, realistic water physics, HDR photography, 85mm lens look, shallow depth of field, natural expressions, award-winning rural photography, ultra-realistic, highly detailed, 8K resolution, masterpiece quality, National Geographic style, cinematic color grading, immersive tropical village setting. Negative Prompt: blurry, low resolution, cartoon, painting, CGI, 3D render, artificial skin, excessive beauty retouching, oversaturated colors, extra fingers, extra limbs, duplicate people, distorted face, unrealistic water, floating objects, bad anatomy, watermark, logo, text, caption, frame, border, cropped body parts, deformed hands, unnatural pose, plastic skin, unrealistic lighting, motion artifacts, noise, compression artifacts. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🌴🌿🥰 💕🐠 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：乡村水渠捞鱼；实测5822赞/40评论/65200浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "乡村水渠捞鱼",
+      "copy_title": "情侣+情侣写真+乡村水渠捞鱼+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:49.605806+00:00",
+        "likes": 5822,
+        "likes_display": null,
+        "comments": 40,
+        "views": 65200,
+        "shares": 237,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:49.605806+00:00",
+          "likes": 5822,
+          "likes_display": null,
+          "comments": 40,
+          "views": 65200,
+          "shares": 237,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7647961527214984455_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7658537123418606866",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7658537123418606866",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic cinematic romantic couple portrait, inspired by the uploaded reference pose (without copying the exact people or background). A young South Indian couple wearing an oversized olive-Pinke  sweatshirt together, both inside the same sweater in a cozy, intimate pose. The handsome man has thick curly black hair, a neatly trimmed beard, expressive dark eyes, and realistic South Indian facial features. He gently wraps one arm around the girl while softly cradling the back of her head with his other hand, kissing the top of her head with a protective smile. The girl shyly hides inside the oversized sweatshirt, only part of her face and one eye visible, conveying comfort, love, and trust. Natural candid expressions, warm emotional connection, soft body language, cozy winter aesthetic. Background features a vintage wooden doorway with subtle architectural details, softly blurred using shallow depth of field. Warm golden-hour lighting, creamy bokeh, premium DSLR photography, 85mm lens, HDR, ultra-detailed skin texture, realistic fabric folds, cinematic color grading, 8K resolution, masterpiece quality, Instagram premium portrait style, highly realistic, natural skin tones, photorealistic.  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🫂🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：毛衣里藏着她；实测5026赞/39评论/82000浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "毛衣里藏着她",
+      "copy_title": "情侣+情侣写真+毛衣里藏着她+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:45.893662+00:00",
+        "likes": 5026,
+        "likes_display": null,
+        "comments": 39,
+        "views": 82000,
+        "shares": 719,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:45.893662+00:00",
+          "likes": 5026,
+          "likes_display": null,
+          "comments": 39,
+          "views": 82000,
+          "shares": 719,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7658537123418606866_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7645644299891166471",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7645644299891166471",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic romantic beach couple photoshoot during soft pastel blue hour. A young couple stands barefoot in shallow ocean water near the shoreline, facing each other intimately with their foreheads gently touching and warm loving smiles. The woman wears a light pink off-shoulder floral dress with pink rose patterns, long flowing dark hair, delicate earrings, and sunglasses resting on her head. She wraps both arms around the man's neck affectionately. The man wears a bright turquoise-blue rolled-sleeve shirt, white shorts, and a wristwatch, standing relaxed with one hand in his pocket while gazing into her eyes. Gentle sea waves splash around their legs, calm ocean stretching into the distance, dreamy pastel sky with soft clouds, minimal horizon, serene coastal atmosphere. Natural ambient light, airy and romantic mood, soft ocean mist, subtle breeze moving the hair, authentic candid couple connection, engagement-style photography. Full-body composition, vertical portrait orientation, centered subjects, large negative space above the couple, shallow depth of field, creamy bokeh, soft focus background, pastel color grading, high-key tones, dreamy cinematic look, professional beach photography, ultra-detailed, realistic skin textures, natural expressions, HDR, 8K resolution, Nikon Z9, 85mm lens, f/1.8, photorealistic, magazine-quality romantic portrait, soft ocean reflections, gentle wave motion, elegant composition. Negative prompt: low resolution, blurry faces, extra fingers, extra limbs, duplicate people, distorted anatomy, overexposed highlights, harsh shadows, cartoon, painting, CGI, unrealistic skin, watermark, logo, text, cropped heads, bad proportions, oversaturated colors, noisy image, motion blur, artificial poses, unnatural expressions. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🌊🩵🥰 💕🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：海边单膝吻手；实测3420赞/27评论/115100浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "海边单膝吻手",
+      "copy_title": "情侣+情侣写真+海边单膝吻手+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:49.605806+00:00",
+        "likes": 3420,
+        "likes_display": null,
+        "comments": 27,
+        "views": 115100,
+        "shares": 409,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:49.605806+00:00",
+          "likes": 3420,
+          "likes_display": null,
+          "comments": 27,
+          "views": 115100,
+          "shares": 409,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7645644299891166471_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7684207285756873991",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7684207285756873991",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Photo 1 male + Photo 2 female, exact faces, 100% FACE LOCK, no face change. 4K/265K ultra-HD, photorealistic. Romantic couple at moving vintage teal-blue bus door, man holding woman, eye contact and smiles. White teal-floral saree + matching floral shirt, sunglasses, matching floral greenery, warm sunlight, cinematic side view, bokeh, HDR, DSLR. 4:6 ratio less. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕🚌🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：花衫纱丽火车探身；实测3675赞/33评论/136500浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花衫纱丽火车探身",
+      "copy_title": "情侣+情侣写真+花衫纱丽火车探身+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:35.217877+00:00",
+        "likes": 3675,
+        "likes_display": null,
+        "comments": 33,
+        "views": 136500,
+        "shares": 641,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:35.217877+00:00",
+          "likes": 3675,
+          "likes_display": null,
+          "comments": 33,
+          "views": 136500,
+          "shares": 641,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7684207285756873991_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7683420784743746823",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7683420784743746823",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 📹🎞️📽️📻🎥 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #80sStyle #80sVibes #CoupleGoals #RetroPhotography",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：八零年代老车相依；实测3212赞/106评论/160500浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "八零年代老车相依",
+      "copy_title": "情侣+情侣写真+八零年代老车相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T07:03:35.217877+00:00",
+        "likes": 3212,
+        "likes_display": null,
+        "comments": 106,
+        "views": 160500,
+        "shares": 994,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T07:03:35.217877+00:00",
+          "likes": 3212,
+          "likes_display": null,
+          "comments": 106,
+          "views": 160500,
+          "shares": 994,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7683420784743746823_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7689853154032192775",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7689853154032192775",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🩵🌊🫂🥰 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：牵手踏浪奔跑；实测2069赞/45评论/55700浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "牵手踏浪奔跑",
+      "copy_title": "情侣+情侣写真+牵手踏浪奔跑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T06:55:25.877748+00:00",
+        "likes": 2069,
+        "likes_display": null,
+        "comments": 45,
+        "views": 55700,
+        "shares": 165,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T06:55:25.877748+00:00",
+          "likes": 2069,
+          "likes_display": null,
+          "comments": 45,
+          "views": 55700,
+          "shares": 165,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7689853154032192775_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7689899193380506898",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7689899193380506898",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" ❤️‍🩹😔🥹💔 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：月夜霓虹爱神弓箭；实测1091赞/25评论/15400浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "月夜霓虹爱神弓箭",
+      "copy_title": "情侣+情侣写真+月夜霓虹爱神弓箭+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T06:55:25.877748+00:00",
+        "likes": 1091,
+        "likes_display": null,
+        "comments": 25,
+        "views": 15400,
+        "shares": 334,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T06:55:25.877748+00:00",
+          "likes": 1091,
+          "likes_display": null,
+          "comments": 25,
+          "views": 15400,
+          "shares": 334,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7689899193380506898_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7690487742584720647",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7690487742584720647",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🖤🤍🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：黑白纱幔婚礼相拥；实测2331赞/37评论/59900浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白纱幔婚礼相拥",
+      "copy_title": "情侣+情侣写真+黑白纱幔婚礼相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T06:55:25.197158+00:00",
+        "likes": 2331,
+        "likes_display": null,
+        "comments": 37,
+        "views": 59900,
+        "shares": 180,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T06:55:25.197158+00:00",
+          "likes": 2331,
+          "likes_display": null,
+          "comments": 37,
+          "views": 59900,
+          "shares": 180,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7690487742584720647_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7691942880998427905",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7691942880998427905",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Cinematic vertical portrait, 4:6, couple sitting in a boat on a lake full of pink lotus flowers, shot in a sideways-rotated frame. A young Indian woman in a hot pink sleeveless dress with a ruffled skirt sits on the left side of the boat, smiling softly with her long black hair falling to one side, one hand raised near her chin and a thin bracelet on her wrist. Facing her, a young man with short messy black hair and a light stubble beard, wearing a cream vertical-striped short-sleeve shirt and blue jeans, holds up a bunch of pink lotus flowers with long stems toward her, gazing at her with a smile. The boat has a white painted rim and a dark interior, with a few pink lotus flowers resting on its edge at the top. Behind them, a calm lake covered in lily pads and lotus flowers, a distant green tree line, and a bright blue sky with large white clouds. Warm golden sunlight, vibrant saturated colors, hot pink against teal-blue sky, shallow depth of field, soft film color grading. Shot on 50mm, f/2.0, eye-level side angle. Negative prompt: watermark, logo, text, extra people, distorted hands, extra fingers, deformed flowers. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🪷🥰 💕🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：莲花船上泼水；实测807赞/16评论/12700浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "莲花船上泼水",
+      "copy_title": "情侣+情侣写真+莲花船上泼水+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T06:55:24.439997+00:00",
+        "likes": 807,
+        "likes_display": null,
+        "comments": 16,
+        "views": 12700,
+        "shares": 67,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T06:55:24.439997+00:00",
+          "likes": 807,
+          "likes_display": null,
+          "comments": 16,
+          "views": 12700,
+          "shares": 67,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7691942880998427905_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7693164499875974406",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7693164499875974406",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 👀🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：撕纸心印眼眸；实测1858赞/30评论/53500浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "撕纸心印眼眸",
+      "copy_title": "情侣+情侣写真+撕纸心印眼眸+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T06:55:24.439997+00:00",
+        "likes": 1858,
+        "likes_display": null,
+        "comments": 30,
+        "views": 53500,
+        "shares": 227,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T06:55:24.439997+00:00",
+          "likes": 1858,
+          "likes_display": null,
+          "comments": 30,
+          "views": 53500,
+          "shares": 227,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7693164499875974406_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7694566320460827911",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7694566320460827911",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-17T07:23:24+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-17T07:23:24+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "创意：针织恋爱年表；实测11200赞/349评论/262200浏览。",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "针织恋爱年表",
+      "copy_title": "情侣+情侣写真+针织恋爱年表+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-17T07:25:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-17T06:55:23.546656+00:00",
+        "likes": 11200,
+        "likes_display": null,
+        "comments": 349,
+        "views": 262200,
+        "shares": 1319,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-17T06:55:23.546656+00:00",
+          "likes": 11200,
+          "likes_display": null,
+          "comments": 349,
+          "views": 262200,
+          "shares": 1319,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7694566320460827911_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "instagram:Dfwykexki02",
       "platform": "instagram",
