@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T07:26:49+00:00",
+  "generated_at": "2026-12-18T07:57:59+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -27,34 +27,32 @@
   "export_stats": {
     "formal": 2485,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2122,
+    "confirmed_duplicates_skipped": 2144,
     "suspected_duplicates_included": 1
   },
   "materials": [
     {
-      "id": "other:53131a89e13ca016b6e0b52c",
+      "id": "other:a47bb806372525997b6a6488",
       "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/O10aNI8S7ih5ZzKCIGtC",
-      "creator": "Arkelon",
+      "post_url": "https://promptbird.in/prompt/romantic-couple-photo-prompt-for-chatgpt-copy-paste",
+      "creator": "Promptbird",
       "published_at": null,
       "published_date": null,
       "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
       "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "prompts are hidden for this creation",
-      "description": "@Arkelon 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；火焰羽翼情侣",
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Romantic Couple Photo Prompt For ChatGPT - Copy & Paste",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；花边三格恋爱手账",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "unverified",
+      "initial_screening": "preview_passed",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
+      "verification_notes": [],
       "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/Arkelon",
+      "source_profile_url": "https://promptbird.in/prompt/romantic-couple-photo-prompt-for-chatgpt-copy-paste",
       "alternate_sources": [],
       "discovery_origin": "codex_discovery",
       "discovery_agent": "codex",
@@ -64,8 +62,8 @@
       "source_confidence": "unknown",
       "audience_tag": "情侣",
       "theme_tag": "情侣写真",
-      "image_description": "火焰羽翼情侣",
-      "copy_title": "情侣+情侣写真+火焰羽翼情侣+图片+原",
+      "image_description": "花边三格恋爱手账",
+      "copy_title": "情侣+情侣写真+花边三格恋爱手账+图片+原",
       "tags": {
         "audience_tags": [
           "情侣"
@@ -75,36 +73,834 @@
         ]
       },
       "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a47bb806372525997b6a6488_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:864d6a5c3b2c7bc973071ac1",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/romantic-couple-selfie-ai-photo-prompt-in-caf",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Romantic Couple Selfie AI Photo Prompt in Café",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；咖啡馆自然贴脸自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/romantic-couple-selfie-ai-photo-prompt-in-caf",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "咖啡馆自然贴脸自拍",
+      "copy_title": "情侣+情侣写真+咖啡馆自然贴脸自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_864d6a5c3b2c7bc973071ac1_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f770f8b3e484fdaf07caca5c",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/romantic-couple-two-window-ai-photo-editing-prompt",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Romantic Couple Two Window AI Photo Editing Prompt",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；双扇木窗含情对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/romantic-couple-two-window-ai-photo-editing-prompt",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "双扇木窗含情对望",
+      "copy_title": "情侣+情侣写真+双扇木窗含情对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f770f8b3e484fdaf07caca5c_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ab049bd33959e14cee797878",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/dreamy-sunset-wedding-couple-prompt-copy-paste",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Dreamy Sunset Wedding Couple Prompt Copy & Paste",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；金色逆光头纱拥抱",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/dreamy-sunset-wedding-couple-prompt-copy-paste",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金色逆光头纱拥抱",
+      "copy_title": "情侣+情侣写真+金色逆光头纱拥抱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ab049bd33959e14cee797878_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:941bcd4884ef0511ea3ae97c",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/elegant-garden-wedding-couple-portrait-prompt",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Elegant Garden Wedding Couple Portrait Prompt",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；绿园白纱贴面微笑",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/elegant-garden-wedding-couple-portrait-prompt",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "绿园白纱贴面微笑",
+      "copy_title": "情侣+情侣写真+绿园白纱贴面微笑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_941bcd4884ef0511ea3ae97c_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:11dffbe8afc309bf2a5e7403",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/a-commercial-indian-wedding-editorial-poster-prompt",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "A commercial Indian wedding editorial poster Prompt",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；紫纱礼服婚礼拼贴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/a-commercial-indian-wedding-editorial-poster-prompt",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "紫纱礼服婚礼拼贴",
+      "copy_title": "情侣+情侣写真+紫纱礼服婚礼拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_11dffbe8afc309bf2a5e7403_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ba981e81826edf1d7440e1cc",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/romantic-forehead-kiss-wedding-photo-prompt",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Romantic Forehead Kiss Wedding Photo Prompt",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；头纱下轻吻额头",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/romantic-forehead-kiss-wedding-photo-prompt",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "头纱下轻吻额头",
+      "copy_title": "情侣+情侣写真+头纱下轻吻额头+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ba981e81826edf1d7440e1cc_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c2f5a07d7c1927990864d19a",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/south-indian-wedding-couple-portrait-ai-prompt",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "South Indian Wedding Couple Portrait AI Prompt",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；南印婚礼并肩席坐",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/south-indian-wedding-couple-portrait-ai-prompt",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "南印婚礼并肩席坐",
+      "copy_title": "情侣+情侣写真+南印婚礼并肩席坐+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c2f5a07d7c1927990864d19a_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0ab8d0e09eaeb8259033cd4e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-bright-candid-vertical-portrait-of-a-young-south-asian-couple",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "A Bright, Candid Vertical Portrait Of A Young South Asian Couple | MK Edit",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；亮色纱丽街头依偎",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/prompt/a-bright-candid-vertical-portrait-of-a-young-south-asian-couple/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "亮色纱丽街头依偎",
+      "copy_title": "情侣+情侣写真+亮色纱丽街头依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
       "scores": {
         "data": null,
         "creative": null
       },
       "metrics": {
-        "captured_at": "2026-12-18T02:16:06.760093+00:00",
-        "likes": 42,
+        "captured_at": "2026-12-18T07:25:45.799813+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9831,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-18T07:25:45.799813+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9831,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0ab8d0e09eaeb8259033cd4e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:057e46fbd14e158484b695c1",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/warm-cinematic-couple-portrait-prompt",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "warm cinematic couple portrait prompt",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；粉衫双人偷笑贴肩",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/warm-cinematic-couple-portrait-prompt",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "粉衫双人偷笑贴肩",
+      "copy_title": "情侣+情侣写真+粉衫双人偷笑贴肩+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_057e46fbd14e158484b695c1_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:58623afc5ede77fbffb58f49",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/close-up-portrait-photo-prompt-of-couple",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "close-up portrait photo prompt of couple",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；黑纱遮面贴脸特写",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/close-up-portrait-photo-prompt-of-couple",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑纱遮面贴脸特写",
+      "copy_title": "情侣+情侣写真+黑纱遮面贴脸特写+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_58623afc5ede77fbffb58f49_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:226a90284be51eb08836957f",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/indian-wedding-photo-prompt-gemini-ai-and-chatgpt",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Indian wedding photo prompt gemini ai and chatgpt",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；婚礼人潮慢门对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/indian-wedding-photo-prompt-gemini-ai-and-chatgpt",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "婚礼人潮慢门对望",
+      "copy_title": "情侣+情侣写真+婚礼人潮慢门对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_226a90284be51eb08836957f_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:2fd00cecd8cf082643b9cadb",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/black-white-portrait-of-a-cute-couple-prompt",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Black & white portrait of a cute couple Prompt",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；黑白托腮叠手合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/prompt/black-white-portrait-of-a-cute-couple-prompt",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白托腮叠手合影",
+      "copy_title": "情侣+情侣写真+黑白托腮叠手合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_2fd00cecd8cf082643b9cadb_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dgwih0WE8sL",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dgwih0WE8sL/",
+      "creator": "aryacreations_x01",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Try Prompt 🔥💞 \n\nFollow for me @aryacreations_x01\n.\n.\n.\n#protrait \n#nature \n#photoediting \n#trending \n#prompt",
+      "description": "@aryacreations_x01 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；咖啡馆对镜比手势",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/aryacreations_x01/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "咖啡馆对镜比手势",
+      "copy_title": "情侣+情侣写真+咖啡馆对镜比手势+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-18T07:24:31.259841+00:00",
+        "likes": 1151,
         "likes_display": null,
         "comments": 2,
-        "views": 204,
+        "views": null,
         "shares": null,
-        "source": "nightcafe_public_work"
+        "source": "instagram_public_original_and_embed"
       },
       "metric_snapshots": [
         {
-          "captured_at": "2026-12-18T02:16:06.760093+00:00",
-          "likes": 42,
+          "captured_at": "2026-12-18T07:24:31.259841+00:00",
+          "likes": 1151,
           "likes_display": null,
           "comments": 2,
-          "views": 204,
+          "views": null,
           "shares": null,
-          "source": "nightcafe_public_work"
+          "source": "instagram_public_original_and_embed"
         }
       ],
       "media": [
         {
           "position": 0,
           "kind": "image",
-          "preview": "assets/other_53131a89e13ca016b6e0b52c_0.jpg",
+          "preview": "assets/instagram_Dgwih0WE8sL_0.jpg",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
@@ -112,31 +908,29 @@
       ]
     },
     {
-      "id": "other:c35ffab33b751b452e094f1c",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/imneWntUS4oiMBwOhbD9",
-      "creator": "Romana",
+      "id": "instagram:Dg-I-HgCEc4",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dg-I-HgCEc4/",
+      "creator": "aryacreations_x01",
       "published_at": null,
       "published_date": null,
       "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
       "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Love!!\nprompts are hidden for this creation",
-      "description": "@Romana 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；圆拱落日浪漫插画",
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Try Prompt 🔥💞 \n\nFollow for me @aryacreations_x01\n.\n.\n.\n#protrait \n#nature \n#photoediting \n#trending \n#prompt",
+      "description": "@aryacreations_x01 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；清晨被窝相拥入睡",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "unverified",
+      "initial_screening": "preview_passed",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
+      "verification_notes": [],
       "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/Romana",
+      "source_profile_url": "https://www.instagram.com/aryacreations_x01/",
       "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
+      "discovery_origin": "user_provided_profile",
       "discovery_agent": "codex",
       "market_region": "india",
       "material_kind": "ai_image",
@@ -144,8 +938,8 @@
       "source_confidence": "unknown",
       "audience_tag": "情侣",
       "theme_tag": "情侣写真",
-      "image_description": "圆拱落日浪漫插画",
-      "copy_title": "情侣+情侣写真+圆拱落日浪漫插画+图片+原",
+      "image_description": "清晨被窝相拥入睡",
+      "copy_title": "情侣+情侣写真+清晨被窝相拥入睡+图片+原",
       "tags": {
         "audience_tags": [
           "情侣"
@@ -155,36 +949,36 @@
         ]
       },
       "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
       "scores": {
         "data": null,
         "creative": null
       },
       "metrics": {
-        "captured_at": "2026-12-18T02:16:06.166621+00:00",
-        "likes": 70,
+        "captured_at": "2026-12-18T07:24:31.006227+00:00",
+        "likes": 1590,
         "likes_display": null,
-        "comments": 23,
-        "views": 15,
+        "comments": 18,
+        "views": null,
         "shares": null,
-        "source": "nightcafe_public_work"
+        "source": "instagram_public_original_and_embed"
       },
       "metric_snapshots": [
         {
-          "captured_at": "2026-12-18T02:16:06.166621+00:00",
-          "likes": 70,
+          "captured_at": "2026-12-18T07:24:31.006227+00:00",
+          "likes": 1590,
           "likes_display": null,
-          "comments": 23,
-          "views": 15,
+          "comments": 18,
+          "views": null,
           "shares": null,
-          "source": "nightcafe_public_work"
+          "source": "instagram_public_original_and_embed"
         }
       ],
       "media": [
         {
           "position": 0,
           "kind": "image",
-          "preview": "assets/other_c35ffab33b751b452e094f1c_0.jpg",
+          "preview": "assets/instagram_Dg-I-HgCEc4_0.jpg",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
@@ -192,31 +986,29 @@
       ]
     },
     {
-      "id": "other:3ad3a358e59e69532f9789da",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/n7dBmzTjmz9zgkhvDLOr",
-      "creator": "AzdSAM",
+      "id": "tiktok:7651873165865438472",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7651873165865438472",
+      "creator": "gs__editz07",
       "published_at": null,
       "published_date": null,
       "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
       "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "prompts are hidden for this creation",
-      "description": "@AzdSAM 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；水彩光环笛声相依",
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & DM \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🍃👩‍❤️‍👨🥰 💕💐 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；绿园捧脸鼻尖相触",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "unverified",
+      "initial_screening": "preview_passed",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
+      "verification_notes": [],
       "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/AzdSAM",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
       "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
+      "discovery_origin": "user_provided_profile",
       "discovery_agent": "codex",
       "market_region": "india",
       "material_kind": "ai_image",
@@ -224,8 +1016,8 @@
       "source_confidence": "unknown",
       "audience_tag": "情侣",
       "theme_tag": "情侣写真",
-      "image_description": "水彩光环笛声相依",
-      "copy_title": "情侣+情侣写真+水彩光环笛声相依+图片+原",
+      "image_description": "绿园捧脸鼻尖相触",
+      "copy_title": "情侣+情侣写真+绿园捧脸鼻尖相触+图片+原",
       "tags": {
         "audience_tags": [
           "情侣"
@@ -235,36 +1027,36 @@
         ]
       },
       "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
       "scores": {
         "data": null,
         "creative": null
       },
       "metrics": {
-        "captured_at": "2026-12-18T02:16:02.693289+00:00",
-        "likes": 235,
+        "captured_at": "2026-12-17T07:03:48.908713+00:00",
+        "likes": 1142,
         "likes_display": null,
-        "comments": 94,
-        "views": 2974,
-        "shares": null,
-        "source": "nightcafe_public_work"
+        "comments": 29,
+        "views": 22500,
+        "shares": 78,
+        "source": "tiktok_public_creator_feed"
       },
       "metric_snapshots": [
         {
-          "captured_at": "2026-12-18T02:16:02.693289+00:00",
-          "likes": 235,
+          "captured_at": "2026-12-17T07:03:48.908713+00:00",
+          "likes": 1142,
           "likes_display": null,
-          "comments": 94,
-          "views": 2974,
-          "shares": null,
-          "source": "nightcafe_public_work"
+          "comments": 29,
+          "views": 22500,
+          "shares": 78,
+          "source": "tiktok_public_creator_feed"
         }
       ],
       "media": [
         {
           "position": 0,
           "kind": "image",
-          "preview": "assets/other_3ad3a358e59e69532f9789da_0.jpg",
+          "preview": "assets/tiktok_7651873165865438472_0.jpg",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
@@ -272,31 +1064,29 @@
       ]
     },
     {
-      "id": "other:e35e5f93c32d0a59b281e59a",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/OOioq94UappApnZY8LkY",
-      "creator": "KayKar",
+      "id": "tiktok:7662629025591938322",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7662629025591938322",
+      "creator": "gs__editz07",
       "published_at": null,
       "published_date": null,
       "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
       "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Love Across Cultures\nprompts are hidden for this creation",
-      "description": "@KayKar 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；橙红水彩新婚相拥",
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🌸🥰 💕🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；粉花枝下牵手对镜",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "unverified",
+      "initial_screening": "preview_passed",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
+      "verification_notes": [],
       "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/KayKar",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
       "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
+      "discovery_origin": "user_provided_profile",
       "discovery_agent": "codex",
       "market_region": "india",
       "material_kind": "ai_image",
@@ -304,8 +1094,8 @@
       "source_confidence": "unknown",
       "audience_tag": "情侣",
       "theme_tag": "情侣写真",
-      "image_description": "橙红水彩新婚相拥",
-      "copy_title": "情侣+情侣写真+橙红水彩新婚相拥+图片+原",
+      "image_description": "粉花枝下牵手对镜",
+      "copy_title": "情侣+情侣写真+粉花枝下牵手对镜+图片+原",
       "tags": {
         "audience_tags": [
           "情侣"
@@ -315,36 +1105,36 @@
         ]
       },
       "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
       "scores": {
         "data": null,
         "creative": null
       },
       "metrics": {
-        "captured_at": "2026-12-18T02:10:52.863833+00:00",
-        "likes": 35,
+        "captured_at": "2026-12-17T07:03:44.520553+00:00",
+        "likes": 1178,
         "likes_display": null,
-        "comments": 4,
-        "views": 335,
-        "shares": null,
-        "source": "nightcafe_public_work"
+        "comments": 20,
+        "views": 31200,
+        "shares": 81,
+        "source": "tiktok_public_creator_feed"
       },
       "metric_snapshots": [
         {
-          "captured_at": "2026-12-18T02:10:52.863833+00:00",
-          "likes": 35,
+          "captured_at": "2026-12-17T07:03:44.520553+00:00",
+          "likes": 1178,
           "likes_display": null,
-          "comments": 4,
-          "views": 335,
-          "shares": null,
-          "source": "nightcafe_public_work"
+          "comments": 20,
+          "views": 31200,
+          "shares": 81,
+          "source": "tiktok_public_creator_feed"
         }
       ],
       "media": [
         {
           "position": 0,
           "kind": "image",
-          "preview": "assets/other_e35e5f93c32d0a59b281e59a_0.jpg",
+          "preview": "assets/tiktok_7662629025591938322_0.jpg",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
@@ -352,31 +1142,29 @@
       ]
     },
     {
-      "id": "other:3f2ab8a48da23077507a7e94",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/ODcDOCh5YDI8CYI4XDXu",
-      "creator": "Jazzygirl111",
+      "id": "tiktok:7674670508075519250",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@the_illu_/photo/7674670508075519250",
+      "creator": "the_illu_",
       "published_at": null,
       "published_date": null,
       "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
       "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Indian Wedding\nprompts are hidden for this creation",
-      "description": "@Jazzygirl111 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；彩绘玻璃恋人侧影",
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "Tutorial edit in CHATGPT AI 🫵 Open the Chatgpt  app 📲 2. Put your photo 📸 3. Copy + paste prompt below 👇 #chatgpt #prompt #aiedit #viral #outfit",
+      "description": "@the_illu_ 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；女孩单膝献玫瑰",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "unverified",
+      "initial_screening": "preview_passed",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
+      "verification_notes": [],
       "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/Jazzygirl111",
+      "source_profile_url": "https://www.tiktok.com/@the_illu_",
       "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
+      "discovery_origin": "user_provided_profile",
       "discovery_agent": "codex",
       "market_region": "india",
       "material_kind": "ai_image",
@@ -384,8 +1172,8 @@
       "source_confidence": "unknown",
       "audience_tag": "情侣",
       "theme_tag": "情侣写真",
-      "image_description": "彩绘玻璃恋人侧影",
-      "copy_title": "情侣+情侣写真+彩绘玻璃恋人侧影+图片+原",
+      "image_description": "女孩单膝献玫瑰",
+      "copy_title": "情侣+情侣写真+女孩单膝献玫瑰+图片+原",
       "tags": {
         "audience_tags": [
           "情侣"
@@ -395,36 +1183,36 @@
         ]
       },
       "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
       "scores": {
         "data": null,
         "creative": null
       },
       "metrics": {
-        "captured_at": "2026-12-18T02:10:52.420146+00:00",
-        "likes": 36,
+        "captured_at": "2026-12-18T02:02:32.038929+00:00",
+        "likes": 1073,
         "likes_display": null,
-        "comments": 6,
-        "views": 61,
-        "shares": null,
-        "source": "nightcafe_public_work"
+        "comments": 54,
+        "views": 33800,
+        "shares": 69,
+        "source": "tiktok_public_creator_feed"
       },
       "metric_snapshots": [
         {
-          "captured_at": "2026-12-18T02:10:52.420146+00:00",
-          "likes": 36,
+          "captured_at": "2026-12-18T02:02:32.038929+00:00",
+          "likes": 1073,
           "likes_display": null,
-          "comments": 6,
-          "views": 61,
-          "shares": null,
-          "source": "nightcafe_public_work"
+          "comments": 54,
+          "views": 33800,
+          "shares": 69,
+          "source": "tiktok_public_creator_feed"
         }
       ],
       "media": [
         {
           "position": 0,
           "kind": "image",
-          "preview": "assets/other_3f2ab8a48da23077507a7e94_0.jpg",
+          "preview": "assets/tiktok_7674670508075519250_0.jpg",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
@@ -432,31 +1220,29 @@
       ]
     },
     {
-      "id": "other:20ab8f2431f050062b32d2e5",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/PYP2EqkZrvQm5pGC8pCN",
-      "creator": "ShanLanar",
+      "id": "tiktok:7644839763517754632",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7644839763517754632",
+      "creator": "gs__editz07",
       "published_at": null,
       "published_date": null,
       "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
       "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Indian Wedding\nprompts are hidden for this creation",
-      "description": "@ShanLanar 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；花柱下的宫廷恋人",
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"𝐊𝐚𝐧𝐧𝐮𝐤𝐤𝐮𝐥𝐥𝐞\" \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🩵🥰 💕👀 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；蓝天回眸三格拼贴",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "unverified",
+      "initial_screening": "preview_passed",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
+      "verification_notes": [],
       "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/ShanLanar",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
       "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
+      "discovery_origin": "user_provided_profile",
       "discovery_agent": "codex",
       "market_region": "india",
       "material_kind": "ai_image",
@@ -464,8 +1250,8 @@
       "source_confidence": "unknown",
       "audience_tag": "情侣",
       "theme_tag": "情侣写真",
-      "image_description": "花柱下的宫廷恋人",
-      "copy_title": "情侣+情侣写真+花柱下的宫廷恋人+图片+原",
+      "image_description": "蓝天回眸三格拼贴",
+      "copy_title": "情侣+情侣写真+蓝天回眸三格拼贴+图片+原",
       "tags": {
         "audience_tags": [
           "情侣"
@@ -475,36 +1261,36 @@
         ]
       },
       "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
       "scores": {
         "data": null,
         "creative": null
       },
       "metrics": {
-        "captured_at": "2026-12-18T02:10:51.180194+00:00",
-        "likes": 35,
+        "captured_at": "2026-12-17T07:03:50.229746+00:00",
+        "likes": 1390,
         "likes_display": null,
-        "comments": 11,
-        "views": 103,
-        "shares": null,
-        "source": "nightcafe_public_work"
+        "comments": 32,
+        "views": 29100,
+        "shares": 44,
+        "source": "tiktok_public_creator_feed"
       },
       "metric_snapshots": [
         {
-          "captured_at": "2026-12-18T02:10:51.180194+00:00",
-          "likes": 35,
+          "captured_at": "2026-12-17T07:03:50.229746+00:00",
+          "likes": 1390,
           "likes_display": null,
-          "comments": 11,
-          "views": 103,
-          "shares": null,
-          "source": "nightcafe_public_work"
+          "comments": 32,
+          "views": 29100,
+          "shares": 44,
+          "source": "tiktok_public_creator_feed"
         }
       ],
       "media": [
         {
           "position": 0,
           "kind": "image",
-          "preview": "assets/other_20ab8f2431f050062b32d2e5_0.jpg",
+          "preview": "assets/tiktok_7644839763517754632_0.jpg",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
@@ -512,31 +1298,29 @@
       ]
     },
     {
-      "id": "other:6af081215090ee74f04d1bea",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/wOTq8JxQ1ecnuHaDBMSA",
-      "creator": "Queen_Of_Denial",
+      "id": "tiktok:7652644832581651720",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7652644832581651720",
+      "creator": "gs__editz07",
       "published_at": null,
       "published_date": null,
       "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
       "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "The wedding\nGorgeous man and woman from India getting married at a beautiful temple dressed in traditional Indian wedding clothing, beautiful deep color sunset lighting, detailed matte painting hyperdetailed intricately detailed trending on Artstation Splash art Claude Monet Wes Anderson Thomas Kinkade WLOP colorful elegant expansive gossamer magnificent acrylic pour",
-      "description": "@Queen_Of_Denial 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；金殿落日花环婚礼",
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & DM \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🪟🥰 💕🥺 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；夜窗栏杆牵指对望",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "unverified",
+      "initial_screening": "preview_passed",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
+      "verification_notes": [],
       "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/Queen_Of_Denial",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
       "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
+      "discovery_origin": "user_provided_profile",
       "discovery_agent": "codex",
       "market_region": "india",
       "material_kind": "ai_image",
@@ -544,8 +1328,8 @@
       "source_confidence": "unknown",
       "audience_tag": "情侣",
       "theme_tag": "情侣写真",
-      "image_description": "金殿落日花环婚礼",
-      "copy_title": "情侣+情侣写真+金殿落日花环婚礼+图片+原",
+      "image_description": "夜窗栏杆牵指对望",
+      "copy_title": "情侣+情侣写真+夜窗栏杆牵指对望+图片+原",
       "tags": {
         "audience_tags": [
           "情侣"
@@ -555,36 +1339,36 @@
         ]
       },
       "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
       "scores": {
         "data": null,
         "creative": null
       },
       "metrics": {
-        "captured_at": "2026-12-18T02:10:48.858101+00:00",
-        "likes": 47,
+        "captured_at": "2026-12-17T07:03:48.099627+00:00",
+        "likes": 1399,
         "likes_display": null,
-        "comments": 36,
-        "views": 44,
-        "shares": null,
-        "source": "nightcafe_public_work"
+        "comments": 17,
+        "views": 18200,
+        "shares": 93,
+        "source": "tiktok_public_creator_feed"
       },
       "metric_snapshots": [
         {
-          "captured_at": "2026-12-18T02:10:48.858101+00:00",
-          "likes": 47,
+          "captured_at": "2026-12-17T07:03:48.099627+00:00",
+          "likes": 1399,
           "likes_display": null,
-          "comments": 36,
-          "views": 44,
-          "shares": null,
-          "source": "nightcafe_public_work"
+          "comments": 17,
+          "views": 18200,
+          "shares": 93,
+          "source": "tiktok_public_creator_feed"
         }
       ],
       "media": [
         {
           "position": 0,
           "kind": "image",
-          "preview": "assets/other_6af081215090ee74f04d1bea_0.jpg",
+          "preview": "assets/tiktok_7652644832581651720_0.jpg",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
@@ -592,31 +1376,29 @@
       ]
     },
     {
-      "id": "other:e7ebc18accd8812715b13a15",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/4UyYeIXWsuH0ADI26jrS",
-      "creator": "BunnyBear",
+      "id": "tiktok:7659058156634475794",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7659058156634475794",
+      "creator": "gs__editz07",
       "published_at": null,
       "published_date": null,
       "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
       "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "A sweet moment \nprompts are hidden for this creation",
-      "description": "@BunnyBear 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；门廊花束亲昵",
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & Comment \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🌍🌧️🍃🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；雨中托掌接雨依偎",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "unverified",
+      "initial_screening": "preview_passed",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
+      "verification_notes": [],
       "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/BunnyBear",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
       "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
+      "discovery_origin": "user_provided_profile",
       "discovery_agent": "codex",
       "market_region": "india",
       "material_kind": "ai_image",
@@ -624,8 +1406,8 @@
       "source_confidence": "unknown",
       "audience_tag": "情侣",
       "theme_tag": "情侣写真",
-      "image_description": "门廊花束亲昵",
-      "copy_title": "情侣+情侣写真+门廊花束亲昵+图片+原",
+      "image_description": "雨中托掌接雨依偎",
+      "copy_title": "情侣+情侣写真+雨中托掌接雨依偎+图片+原",
       "tags": {
         "audience_tags": [
           "情侣"
@@ -635,36 +1417,36 @@
         ]
       },
       "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
       "scores": {
         "data": null,
         "creative": null
       },
       "metrics": {
-        "captured_at": "2026-12-18T02:10:46.256216+00:00",
-        "likes": 55,
+        "captured_at": "2026-12-17T07:03:45.189069+00:00",
+        "likes": 1584,
         "likes_display": null,
-        "comments": 12,
-        "views": 620,
-        "shares": null,
-        "source": "nightcafe_public_work"
+        "comments": 25,
+        "views": 30300,
+        "shares": 197,
+        "source": "tiktok_public_creator_feed"
       },
       "metric_snapshots": [
         {
-          "captured_at": "2026-12-18T02:10:46.256216+00:00",
-          "likes": 55,
+          "captured_at": "2026-12-17T07:03:45.189069+00:00",
+          "likes": 1584,
           "likes_display": null,
-          "comments": 12,
-          "views": 620,
-          "shares": null,
-          "source": "nightcafe_public_work"
+          "comments": 25,
+          "views": 30300,
+          "shares": 197,
+          "source": "tiktok_public_creator_feed"
         }
       ],
       "media": [
         {
           "position": 0,
           "kind": "image",
-          "preview": "assets/other_e7ebc18accd8812715b13a15_0.jpg",
+          "preview": "assets/tiktok_7659058156634475794_0.jpg",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
@@ -672,31 +1454,29 @@
       ]
     },
     {
-      "id": "other:688938a80ac40c06296349d1",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/XhRW9ECwsBnNck9xEBD7",
-      "creator": "nanahwang",
+      "id": "tiktok:7653771113847196936",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7653771113847196936",
+      "creator": "gs__editz07",
       "published_at": null,
       "published_date": null,
       "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
+      "first_discovered_at": "2026-12-18T07:55:13+00:00",
       "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Essence of Ethnic Royalty \nbreathtaking epic manhwa film still of \"a mystical enchanting glowing south indian wedding!!!\" long shot, double exposure art photography, fantasy, vibrant, surrealism, hyperdetailed, hypermaximalist film still photography by Meg Chikhani, andree wallin, Ismail Inceoglu, Rlon Wang, Jeremy Mann, Android Jones \ncloseup, cropped, multiple bodies, out of frame, borders, cropped, multiple heads, cartoon, drawing, framed, out of frame, grainy, unclear, lowres, 2d, dull, flat, 3d digital art, bokeh\nugly, tiling, poorly drawn hands, poorly drawn feet, poorly drawn face, out of frame, extra limbs, disfigured, deformed, body out of frame, blurry, bad anatomy, blurred, watermark, grainy, signature, cut off, draft",
-      "description": "@nanahwang 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；幻彩繁花王室婚礼",
+      "last_collected_at": "2026-12-18T07:55:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Follow & DM \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🛕🕌🥰 💕🧕🤵 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已查看真实完整图片；紫衣花园眼眸海报",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "unverified",
+      "initial_screening": "preview_passed",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
+      "verification_notes": [],
       "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/nanahwang",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
       "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
+      "discovery_origin": "user_provided_profile",
       "discovery_agent": "codex",
       "market_region": "india",
       "material_kind": "ai_image",
@@ -704,8 +1484,8 @@
       "source_confidence": "unknown",
       "audience_tag": "情侣",
       "theme_tag": "情侣写真",
-      "image_description": "幻彩繁花王室婚礼",
-      "copy_title": "情侣+情侣写真+幻彩繁花王室婚礼+图片+原",
+      "image_description": "紫衣花园眼眸海报",
+      "copy_title": "情侣+情侣写真+紫衣花园眼眸海报+图片+原",
       "tags": {
         "audience_tags": [
           "情侣"
@@ -715,1076 +1495,36 @@
         ]
       },
       "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
+      "tag_checked_at": "2026-12-18T07:56:46+00:00",
       "scores": {
         "data": null,
         "creative": null
       },
       "metrics": {
-        "captured_at": "2026-12-18T02:10:43.965286+00:00",
-        "likes": 225,
+        "captured_at": "2026-12-17T07:03:46.690294+00:00",
+        "likes": 1905,
         "likes_display": null,
-        "comments": 33,
-        "views": 179,
-        "shares": null,
-        "source": "nightcafe_public_work"
+        "comments": 49,
+        "views": 28700,
+        "shares": 127,
+        "source": "tiktok_public_creator_feed"
       },
       "metric_snapshots": [
         {
-          "captured_at": "2026-12-18T02:10:43.965286+00:00",
-          "likes": 225,
+          "captured_at": "2026-12-17T07:03:46.690294+00:00",
+          "likes": 1905,
           "likes_display": null,
-          "comments": 33,
-          "views": 179,
-          "shares": null,
-          "source": "nightcafe_public_work"
+          "comments": 49,
+          "views": 28700,
+          "shares": 127,
+          "source": "tiktok_public_creator_feed"
         }
       ],
       "media": [
         {
           "position": 0,
           "kind": "image",
-          "preview": "assets/other_688938a80ac40c06296349d1_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:c40bd68819dc586a3de487fc",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/lIG6zBrSsiTnKPY7dBp2",
-      "creator": "SillyBlue",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Sikh Couple\nA large Sikh man dancing to impress a beautiful Indian woman.",
-      "description": "@SillyBlue 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；锡克情侣宫廊共舞",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/SillyBlue",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "锡克情侣宫廊共舞",
-      "copy_title": "情侣+情侣写真+锡克情侣宫廊共舞+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T02:00:28.352846+00:00",
-        "likes": 46,
-        "likes_display": null,
-        "comments": 37,
-        "views": 454,
-        "shares": null,
-        "source": "nightcafe_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T02:00:28.352846+00:00",
-          "likes": 46,
-          "likes_display": null,
-          "comments": 37,
-          "views": 454,
-          "shares": null,
-          "source": "nightcafe_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_c40bd68819dc586a3de487fc_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:ee0b13e8e0450dfa0df6dce4",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/xuAYJ9AhG8LNOeZlSeEX",
-      "creator": "MagisterLudorum",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Love in a Bengali Garden 240226A\nprompts are hidden for this creation",
-      "description": "@MagisterLudorum 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；孟加拉花园水彩恋人",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/MagisterLudorum",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "孟加拉花园水彩恋人",
-      "copy_title": "情侣+情侣写真+孟加拉花园水彩恋人+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T02:00:27.751375+00:00",
-        "likes": 53,
-        "likes_display": null,
-        "comments": 27,
-        "views": 1447,
-        "shares": null,
-        "source": "nightcafe_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T02:00:27.751375+00:00",
-          "likes": 53,
-          "likes_display": null,
-          "comments": 27,
-          "views": 1447,
-          "shares": null,
-          "source": "nightcafe_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_ee0b13e8e0450dfa0df6dce4_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:a2312d8653769a45ce893d49",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/oxXZJonAt6WRE6EZDt2r",
-      "creator": "L4pinator",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "B'Holi-wood\nPhotography of smoke sculpture! Couple of Bollywood dancers! Traditional Indian sari and Sherwani ! intricate smoke swirling :: Holi festival of colors on black background :: an eerie dark digital art by Andreas Lie : Ryohei Hase :: Cinematic :: Photography :: Shot on 70mm :: Depth of Field :: F/2.8 :: high Contrast :: 8K :: Cinematic Lighting :: Volumetric Lighting :: etheral light :: intricate details :: extremely detailed :: photorealistic\n plastic :: fake :: bad anatomy :: poorly drawn hands :: poorly drawn face :: Empty Background :: Watermark :: Signature :: Text :: amateur :: blurred blurry :: body out of frame :: cut off :: deformed :: draft :: extra limbs :: frame :: grainy :: poorly drawn face :: poorly drawn feet :: poorly drawn hands :: ugly",
-      "description": "@L4pinator 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；彩烟凝成舞伴",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/L4pinator",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "彩烟凝成舞伴",
-      "copy_title": "情侣+情侣写真+彩烟凝成舞伴+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T02:00:27.077784+00:00",
-        "likes": 54,
-        "likes_display": null,
-        "comments": 21,
-        "views": 72,
-        "shares": null,
-        "source": "nightcafe_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T02:00:27.077784+00:00",
-          "likes": 54,
-          "likes_display": null,
-          "comments": 21,
-          "views": 72,
-          "shares": null,
-          "source": "nightcafe_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_a2312d8653769a45ce893d49_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:cf35f74de6bfcfc5803e0575",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/RiRJdp2xnJbM4enTgSMG",
-      "creator": "KI_Katze",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "The Indian wedding 🪷\nprompts are hidden for this creation",
-      "description": "@KI_Katze 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；金色莲花婚礼对望",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/KI_Katze",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "金色莲花婚礼对望",
-      "copy_title": "情侣+情侣写真+金色莲花婚礼对望+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T02:00:25.323310+00:00",
-        "likes": 74,
-        "likes_display": null,
-        "comments": 10,
-        "views": 642,
-        "shares": null,
-        "source": "nightcafe_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T02:00:25.323310+00:00",
-          "likes": 74,
-          "likes_display": null,
-          "comments": 10,
-          "views": 642,
-          "shares": null,
-          "source": "nightcafe_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_cf35f74de6bfcfc5803e0575_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:ac1b5a7b7421ffde833834f7",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/8ODsNBlRpXbZ8oRlcl3A",
-      "creator": "Aanma_SOUL",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "🧑‍🌾🌾🥭 Autumn harvested fruits, vegetables & grains by happy village Farmers couple. 🍅🌿💗\nprompts are hidden for this creation",
-      "description": "@Aanma_SOUL 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；丰收果蔬摊夫妻",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/Aanma_SOUL",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "丰收果蔬摊夫妻",
-      "copy_title": "情侣+情侣写真+丰收果蔬摊夫妻+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T02:00:24.390726+00:00",
-        "likes": 101,
-        "likes_display": null,
-        "comments": 31,
-        "views": 706,
-        "shares": null,
-        "source": "nightcafe_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T02:00:24.390726+00:00",
-          "likes": 101,
-          "likes_display": null,
-          "comments": 31,
-          "views": 706,
-          "shares": null,
-          "source": "nightcafe_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_ac1b5a7b7421ffde833834f7_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:9ec9f042854bc37b969ac04b",
-      "platform": "other",
-      "post_url": "https://creator.nightcafe.studio/creation/SaYXyMM9ksDM6uwPh6cX",
-      "creator": "LeuGen",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Inspired by the movie \"Monsoon Wedding\" (2001) directed by Mira Nair. \nprompts are hidden for this creation",
-      "description": "@LeuGen 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；季风雨中婚礼共舞",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://creator.nightcafe.studio/u/LeuGen",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "季风雨中婚礼共舞",
-      "copy_title": "情侣+情侣写真+季风雨中婚礼共舞+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:06+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T02:00:22.019843+00:00",
-        "likes": 447,
-        "likes_display": null,
-        "comments": 205,
-        "views": 5068,
-        "shares": null,
-        "source": "nightcafe_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T02:00:22.019843+00:00",
-          "likes": 447,
-          "likes_display": null,
-          "comments": 205,
-          "views": 5068,
-          "shares": null,
-          "source": "nightcafe_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_9ec9f042854bc37b969ac04b_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:f19dde2669eae7d1ddfdc31e",
-      "platform": "other",
-      "post_url": "https://pixabay.com/illustrations/radha-krishna-krishna-hare-krishna-8705454",
-      "creator": "PurushottamSaini",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Devotional illustration of Radha and Krishna; Devotional illustration of Radha and Krishna in traditional clothing and ornate jewelry.; Radha Krishna, Krishna, Hare Krishna, Krishna Leela, Radha Krishn, Radha Krishna Idol, Radha Krishna Pics, Radhe Krishna, Radha Krishna Murti, Krishna Bhagwan",
-      "description": "@PurushottamSaini 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；莲花织锦神侣",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://pixabay.com/users/purushottamsaini-42092281/",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "莲花织锦神侣",
-      "copy_title": "情侣+情侣写真+莲花织锦神侣+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:05+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T01:55:18.310775+00:00",
-        "likes": 15,
-        "likes_display": null,
-        "comments": 1,
-        "views": 3784,
-        "shares": null,
-        "source": "pixabay_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T01:55:18.310775+00:00",
-          "likes": 15,
-          "likes_display": null,
-          "comments": 1,
-          "views": 3784,
-          "shares": null,
-          "source": "pixabay_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_f19dde2669eae7d1ddfdc31e_0.png",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:6b56bfb4cf994d1456d21c06",
-      "platform": "other",
-      "post_url": "https://pixabay.com/illustrations/parvati-shiva-parvati-lord-shiva-9272159",
-      "creator": "GodsFavoriteArts",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Shiva and Parvati in a temple illustration; AI illustration of Hindu deities Shiva and Parvati in a glowing temple.; Parvati, Shiva Parvati, Lord Shiva, Goddess Parvati, Hindu Gods, Hindu Goddesses, Divine Couple, Cosmic Couple, Shakti, Shiva Shakti, Ardhanarishvara, Divine Union, Sacred Union, Marriage Of Shiva And Parvati, Love Story, Hindu Mythology, Indian Mythology, Mythology, Divine Love, Spiritual Union, Power Couple, Eternal Couple, Shiva Family, Parvati Family, Ai Generated, Shiva",
-      "description": "@GodsFavoriteArts 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；蓝色庙光神侣相望",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://pixabay.com/users/godsfavoritearts-44026726/",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "蓝色庙光神侣相望",
-      "copy_title": "情侣+情侣写真+蓝色庙光神侣相望+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:05+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T01:55:17.931369+00:00",
-        "likes": 9,
-        "likes_display": null,
-        "comments": 0,
-        "views": 2631,
-        "shares": null,
-        "source": "pixabay_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T01:55:17.931369+00:00",
-          "likes": 9,
-          "likes_display": null,
-          "comments": 0,
-          "views": 2631,
-          "shares": null,
-          "source": "pixabay_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_6b56bfb4cf994d1456d21c06_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:988313ccc04dff49e092dd0d",
-      "platform": "other",
-      "post_url": "https://pixabay.com/illustrations/krishna-radha-god-hindu-india-10176337",
-      "creator": "satyam_tmk",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Radha and Krishna devotional illustration; Radha and Krishna in devotional art beside a riverside temple.; Krishna, Radha, God, Hindu, India, Hinduism, Culture, Religion, Vrindavan, Goddess, Religious, Krishn, Indian, Dp, Love, Pram, Mathura, Lord, Mandir, Asia, Temple, Janmashtami, Ai Generated",
-      "description": "@satyam_tmk 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；花树河畔笛声相依",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://pixabay.com/users/satyam_tmk-32790711/",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "花树河畔笛声相依",
-      "copy_title": "情侣+情侣写真+花树河畔笛声相依+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:05+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T01:55:17.601429+00:00",
-        "likes": 5,
-        "likes_display": null,
-        "comments": 1,
-        "views": 664,
-        "shares": null,
-        "source": "pixabay_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T01:55:17.601429+00:00",
-          "likes": 5,
-          "likes_display": null,
-          "comments": 1,
-          "views": 664,
-          "shares": null,
-          "source": "pixabay_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_988313ccc04dff49e092dd0d_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:cfa081b557b1591c5601dcf7",
-      "platform": "other",
-      "post_url": "https://pixabay.com/illustrations/ai-generated-couple-bride-groom-8602244",
-      "creator": "jobinscaria",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Indian wedding couple illustration; Illustrated wedding couple in festive attire beneath glowing lights.; Ai Generated, Couple, Bride, Groom, Woman, Man, Red Saree, Jewelry, Decoration, Husband, Wife, Wedding, Marriage, South Asian, Concept, Art, Caricature, Light, Blue Suit, String Light, Concept Art, White Shirt",
-      "description": "@jobinscaria 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；灯泡光瀑婚礼情侣",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://pixabay.com/users/jobinscaria-1018013/",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "灯泡光瀑婚礼情侣",
-      "copy_title": "情侣+情侣写真+灯泡光瀑婚礼情侣+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:05+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T01:55:16.063214+00:00",
-        "likes": 12,
-        "likes_display": null,
-        "comments": 0,
-        "views": 2445,
-        "shares": null,
-        "source": "pixabay_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T01:55:16.063214+00:00",
-          "likes": 12,
-          "likes_display": null,
-          "comments": 0,
-          "views": 2445,
-          "shares": null,
-          "source": "pixabay_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_cfa081b557b1591c5601dcf7_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:d5e56c639faa9bda238ad3c1",
-      "platform": "other",
-      "post_url": "https://pixabay.com/illustrations/ai-generated-couple-caricature-8599836",
-      "creator": "jobinscaria",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Indian wedding couple caricature illustration; Cheerful illustrated couple in Indian wedding attire with gold jewelry.; Ai Generated, Couple, Caricature, South Asian, Man, Woman, Saree, Marriage, Wedding, Cartoon, Family, Women, Purple Saree, Wedding Caricature, Concept Art, Yellow Background, South Asian Couple, Jewelry",
-      "description": "@jobinscaria 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；紫纱丽大头情侣",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://pixabay.com/users/jobinscaria-1018013/",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "紫纱丽大头情侣",
-      "copy_title": "情侣+情侣写真+紫纱丽大头情侣+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:05+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T01:55:15.714595+00:00",
-        "likes": 9,
-        "likes_display": null,
-        "comments": 0,
-        "views": 2516,
-        "shares": null,
-        "source": "pixabay_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T01:55:15.714595+00:00",
-          "likes": 9,
-          "likes_display": null,
-          "comments": 0,
-          "views": 2516,
-          "shares": null,
-          "source": "pixabay_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_d5e56c639faa9bda238ad3c1_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:9d3ea4c9ece1f73f9840f80b",
-      "platform": "other",
-      "post_url": "https://pixabay.com/illustrations/ai-generated-couple-indian-love-8345926",
-      "creator": "Παῦλος",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Indian couple in traditional attire, illustration; Illustration of an Indian couple in traditional attire framed by lush tropical leaves.; Ai Generated, Couple, Indian, Love, Traditional, Nature, Clothing, Indian Couple, Jungle, Trees, Traditional Dress, Portrait, Indians, Texture",
-      "description": "@Παῦλος 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；热带绿叶南印情侣",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://pixabay.com/users/%CF%80%CE%B1%E1%BF%A6%CE%BB%CE%BF%CF%82-5203796/",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "热带绿叶南印情侣",
-      "copy_title": "情侣+情侣写真+热带绿叶南印情侣+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:05+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T01:55:15.334534+00:00",
-        "likes": 12,
-        "likes_display": null,
-        "comments": 0,
-        "views": 1177,
-        "shares": null,
-        "source": "pixabay_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T01:55:15.334534+00:00",
-          "likes": 12,
-          "likes_display": null,
-          "comments": 0,
-          "views": 1177,
-          "shares": null,
-          "source": "pixabay_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_9d3ea4c9ece1f73f9840f80b_0.jpg",
-          "preview_status": "verified",
-          "result_status": "final_result",
-          "visual_analysis": null
-        }
-      ]
-    },
-    {
-      "id": "other:87e4a5a92e99fdd2b3d3add5",
-      "platform": "other",
-      "post_url": "https://pixabay.com/illustrations/ai-generated-couple-indian-love-8345929",
-      "creator": "Παῦλος",
-      "published_at": null,
-      "published_date": null,
-      "published_precision": "unknown",
-      "first_discovered_at": "2026-12-18T06:47:14+00:00",
-      "duration_seconds": null,
-      "last_collected_at": "2026-12-18T06:47:14+00:00",
-      "caption": "Indian couple in traditional attire illustration; Watercolor portrait of an Indian couple in traditional attire; Ai Generated, Couple, Indian, Love, Traditional, Clothing, Indian Couple, Man, Woman, Traditional Dress, Portrait, Beautiful, Water Color, Awesome",
-      "description": "@Παῦλος 的创意素材",
-      "recommendation_reason": "已查看真实完整图片；水彩新人侧影",
-      "content_nature": "final_result",
-      "suitability": "safe",
-      "initial_screening": "unverified",
-      "screening_scope": "full_post",
-      "record_stage": "formal",
-      "verification_notes": [
-        "内容信息待核实"
-      ],
-      "review_status": "pending",
-      "source_profile_url": "https://pixabay.com/users/%CF%80%CE%B1%E1%BF%A6%CE%BB%CE%BF%CF%82-5203796/",
-      "alternate_sources": [],
-      "discovery_origin": "codex_discovery",
-      "discovery_agent": "codex",
-      "market_region": "india",
-      "material_kind": "ai_image",
-      "discovery_labels": [],
-      "source_confidence": "unknown",
-      "audience_tag": "情侣",
-      "theme_tag": "情侣写真",
-      "image_description": "水彩新人侧影",
-      "copy_title": "情侣+情侣写真+水彩新人侧影+图片+原",
-      "tags": {
-        "audience_tags": [
-          "情侣"
-        ],
-        "theme_tags": [
-          "情侣写真"
-        ]
-      },
-      "tag_source": "manual_visual",
-      "tag_checked_at": "2026-12-18T06:49:05+00:00",
-      "scores": {
-        "data": null,
-        "creative": null
-      },
-      "metrics": {
-        "captured_at": "2026-12-18T01:55:14.142566+00:00",
-        "likes": 31,
-        "likes_display": null,
-        "comments": 0,
-        "views": 3798,
-        "shares": null,
-        "source": "pixabay_public_work"
-      },
-      "metric_snapshots": [
-        {
-          "captured_at": "2026-12-18T01:55:14.142566+00:00",
-          "likes": 31,
-          "likes_display": null,
-          "comments": 0,
-          "views": 3798,
-          "shares": null,
-          "source": "pixabay_public_work"
-        }
-      ],
-      "media": [
-        {
-          "position": 0,
-          "kind": "image",
-          "preview": "assets/other_87e4a5a92e99fdd2b3d3add5_0.jpg",
+          "preview": "assets/tiktok_7653771113847196936_0.jpg",
           "preview_status": "verified",
           "result_status": "final_result",
           "visual_analysis": null
