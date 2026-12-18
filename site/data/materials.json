@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T06:50:33+00:00",
+  "generated_at": "2026-12-18T07:26:49+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -27,7 +27,7 @@
   "export_stats": {
     "formal": 2485,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2144,
+    "confirmed_duplicates_skipped": 2122,
     "suspected_duplicates_included": 1
   },
   "materials": [
@@ -47,10 +47,12 @@
       "recommendation_reason": "已查看真实完整图片；火焰羽翼情侣",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/Arkelon",
       "alternate_sources": [],
@@ -125,10 +127,12 @@
       "recommendation_reason": "已查看真实完整图片；圆拱落日浪漫插画",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/Romana",
       "alternate_sources": [],
@@ -203,10 +207,12 @@
       "recommendation_reason": "已查看真实完整图片；水彩光环笛声相依",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/AzdSAM",
       "alternate_sources": [],
@@ -281,10 +287,12 @@
       "recommendation_reason": "已查看真实完整图片；橙红水彩新婚相拥",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/KayKar",
       "alternate_sources": [],
@@ -359,10 +367,12 @@
       "recommendation_reason": "已查看真实完整图片；彩绘玻璃恋人侧影",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/Jazzygirl111",
       "alternate_sources": [],
@@ -437,10 +447,12 @@
       "recommendation_reason": "已查看真实完整图片；花柱下的宫廷恋人",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/ShanLanar",
       "alternate_sources": [],
@@ -515,10 +527,12 @@
       "recommendation_reason": "已查看真实完整图片；金殿落日花环婚礼",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/Queen_Of_Denial",
       "alternate_sources": [],
@@ -593,10 +607,12 @@
       "recommendation_reason": "已查看真实完整图片；门廊花束亲昵",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/BunnyBear",
       "alternate_sources": [],
@@ -671,10 +687,12 @@
       "recommendation_reason": "已查看真实完整图片；幻彩繁花王室婚礼",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/nanahwang",
       "alternate_sources": [],
@@ -749,10 +767,12 @@
       "recommendation_reason": "已查看真实完整图片；锡克情侣宫廊共舞",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/SillyBlue",
       "alternate_sources": [],
@@ -827,10 +847,12 @@
       "recommendation_reason": "已查看真实完整图片；孟加拉花园水彩恋人",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/MagisterLudorum",
       "alternate_sources": [],
@@ -905,10 +927,12 @@
       "recommendation_reason": "已查看真实完整图片；彩烟凝成舞伴",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/L4pinator",
       "alternate_sources": [],
@@ -983,10 +1007,12 @@
       "recommendation_reason": "已查看真实完整图片；金色莲花婚礼对望",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/KI_Katze",
       "alternate_sources": [],
@@ -1061,10 +1087,12 @@
       "recommendation_reason": "已查看真实完整图片；丰收果蔬摊夫妻",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/Aanma_SOUL",
       "alternate_sources": [],
@@ -1139,10 +1167,12 @@
       "recommendation_reason": "已查看真实完整图片；季风雨中婚礼共舞",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://creator.nightcafe.studio/u/LeuGen",
       "alternate_sources": [],
@@ -1217,10 +1247,12 @@
       "recommendation_reason": "已查看真实完整图片；莲花织锦神侣",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://pixabay.com/users/purushottamsaini-42092281/",
       "alternate_sources": [],
@@ -1295,10 +1327,12 @@
       "recommendation_reason": "已查看真实完整图片；蓝色庙光神侣相望",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://pixabay.com/users/godsfavoritearts-44026726/",
       "alternate_sources": [],
@@ -1373,10 +1407,12 @@
       "recommendation_reason": "已查看真实完整图片；花树河畔笛声相依",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://pixabay.com/users/satyam_tmk-32790711/",
       "alternate_sources": [],
@@ -1451,10 +1487,12 @@
       "recommendation_reason": "已查看真实完整图片；灯泡光瀑婚礼情侣",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://pixabay.com/users/jobinscaria-1018013/",
       "alternate_sources": [],
@@ -1529,10 +1567,12 @@
       "recommendation_reason": "已查看真实完整图片；紫纱丽大头情侣",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://pixabay.com/users/jobinscaria-1018013/",
       "alternate_sources": [],
@@ -1607,10 +1647,12 @@
       "recommendation_reason": "已查看真实完整图片；热带绿叶南印情侣",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://pixabay.com/users/%CF%80%CE%B1%E1%BF%A6%CE%BB%CE%BF%CF%82-5203796/",
       "alternate_sources": [],
@@ -1685,10 +1727,12 @@
       "recommendation_reason": "已查看真实完整图片；水彩新人侧影",
       "content_nature": "final_result",
       "suitability": "safe",
-      "initial_screening": "preview_passed",
+      "initial_screening": "unverified",
       "screening_scope": "full_post",
       "record_stage": "formal",
-      "verification_notes": [],
+      "verification_notes": [
+        "内容信息待核实"
+      ],
       "review_status": "pending",
       "source_profile_url": "https://pixabay.com/users/%CF%80%CE%B1%E1%BF%A6%CE%BB%CE%BF%CF%82-5203796/",
       "alternate_sources": [],
