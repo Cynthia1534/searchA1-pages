@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T03:28:31+00:00",
+  "generated_at": "2026-12-21T08:16:44+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,2352 @@
     ]
   },
   "export_stats": {
-    "formal": 2545,
+    "formal": 2575,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2204,
+    "confirmed_duplicates_skipped": 2234,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "instagram:DhHeZIGCFPH",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhHeZIGCFPH/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "❤️ **9 Frames, Infinite Love Stories!** 🥹💑\n\nOne couple, a thousand emotions, and nine unforgettable moments! ❤️ From sweet hugs and playful smiles to cheek kisses and little surprises, every frame tells a beautiful love story. 🫶✨\n\nBecause love isn't just about saying \"I Love You\"… it's about creating a million little moments worth remembering forever! 💕\n\n**Which frame stole your heart?** 😍👇\\\n1️⃣ Romantic Hug\\\n2️⃣ Heartfelt Love\\\n3️⃣ Cute Heart Moments\\\n4️⃣ Love & Smiles\\\n5️⃣ Sweet Surprise\\\n6️⃣ Cheek Kiss\\\n7️⃣ Forehead Love\\\n8️⃣ Heart Eyes\\\n9️⃣ Playful Romance\n\n💌 **Tag your favourite person and recreate these adorable couple moments!**\n\n❤️ Save this post for your next AI couple photoshoot and share it with someone special!\n\n**Hashtags:**\n\n\\#CoupleGoals #LoveStory #RomanticCouple #AICouplePortrait #AIPhotoEditing \n\nCouplePhotography LoveMoments ValentinesVibes CouplePhotoshoot AIGeneratedArt RomanticVibes InstaLove TrendingReels AIArtCommunity LoveForever\n\n✨ *Some pictures capture faces. The best ones capture feelings.* ❤️",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；蓝衣爱心情侣九格",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝衣爱心情侣九格",
+      "copy_title": "情侣+情侣写真+蓝衣爱心情侣九格+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T03:49:13.066647+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": 32,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T03:49:13.066647+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": 32,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhHeZIGCFPH_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4ca088694e052f10b9b75caa",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4877",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "young South Indian couple in love, both wearing light blue outfits, girl in light blue embroidered salwar kameez with dupatta, boy in light blue shirt with beard, both holding pink roses near nose with eyes closed smelling, bright blue sky with white clouds background, text \"Love\" in big white stylish font on top, text \"Let the world think what it may, I will always think of you\" in small cursive at bottom, romantic movie poster style ratio 4:5 perfect look.\r\nFace same as reference image.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；蓝衣情侣玫瑰海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝衣情侣玫瑰海报",
+      "copy_title": "情侣+情侣写真+蓝衣情侣玫瑰海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:37:28.719305+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8488,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:37:28.719305+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8488,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4ca088694e052f10b9b75caa_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:914d1ef216c8b2a7cd771e04",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/monsoon-romance-cinematic-rain-love-portrait",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "Create an ultra-realistic, romantic cinematic portrait photograph of a young Indian couple embracing each other passionately under heavy rainfall.\nMale Subject & Appearance: \nA handsome young Indian man with thick, naturally curly, wet black hair falling loosely over his forehead, a well-groomed full beard and mustache, strong facial features, and a romantic expression. His eyes are gently closed as he lovingly rests his forehead and lips against the woman's forehead.\nFemale Subject & Appearance: \nA beautiful young Indian woman with long, wet black hair falling naturally around her face and shoulders, delicate facial features, expressive closed eyes, a small traditional black bindi, subtle eyeliner, and natural pink lips. Her expression is peaceful, romantic, and emotional.\nOutfit & Styling:\n- Man wearing a fitted black button-down shirt with sleeves rolled up, completely soaked by rain, creating realistic wet fabric textures. \n- Woman wearing a beautiful deep emerald-green traditional saree with a matching blouse, soaked by rain, with the fabric naturally draping around her body. \n- Minimal traditional jewelry and a delicate necklace.\nPose & Romantic Composition: \nThe couple stands very close, embracing each other intimately.\n- The man gently bends his head down, placing a tender kiss on the woman's forehead. \n- The woman rests her head against his chest with her eyes closed. \n- Her arms lovingly wrap around his waist. \n- His arms hold her securely around her back and waist. \n- Both display natural, tender romantic expressions.\nBackground & Environment: \nA dramatic outdoor setting during heavy monsoon rainfall. Thousands of visible rain droplets and vertical streams of water falling throughout the background. Dark, moody atmosphere with a soft silver-grey rainy backdrop.\nLighting & Photography: \nProfessional cinematic photography, dramatic soft lighting, subtle highlights reflecting off wet skin and clothing, realistic water droplets on hair and fabric, beautiful contrast between the black shirt and emerald-green saree.\nCamera & Composition: \nVertical 9:16 full-body to three-quarter portrait, eye-level camera angle, 85mm professional portrait lens, shallow depth of field, sharply focused couple, detailed facial features, cinematic background blur.\nImage Quality & Style: \nUltra-realistic 4K photography, photorealistic skin texture, natural body proportions, detailed wet hair, realistic rainfall, romantic Bollywood movie aesthetic, dramatic monsoon atmosphere, premium cinematic color grading.\nImportant Instructions: \nMaintain the exact facial identity of both reference subjects. Do not change their facial structure, hairstyle, or natural expressions. Avoid cartoon effects, artificial skin, distorted hands, extra fingers, or unrealistic body proportions.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；雨夜黑衫拥抱绿纱",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雨夜黑衫拥抱绿纱",
+      "copy_title": "情侣+情侣写真+雨夜黑衫拥抱绿纱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:04:37.890401+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8204,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:04:37.890401+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8204,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_914d1ef216c8b2a7cd771e04_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4863208b46782c3533e11961",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=1447",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "Cinematic photo of a young, smiling Indian couple in a village, the man pumping water from a hand pump into a bucket while the woman washes clothes nearby, golden hour, hyperrealistic, detailed, 8k\"",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；乡村水泵并肩洗衣",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "乡村水泵并肩洗衣",
+      "copy_title": "情侣+情侣写真+乡村水泵并肩洗衣+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:04:33.065467+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8096,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:04:33.065467+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8096,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4863208b46782c3533e11961_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:47bde8d1dc2e93a49bc3ef96",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4225",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "\"A vibrant, high-definition photograph capturing a joyful moment from a traditional Indian wedding ceremony. The couple stands center-stage, holding hands and twirling together happily.\r\nThe bride wears an intricately embroidered deep red lehenga choli with heavy gold zari work, layered gold necklaces, jhumka earrings, bangles, and a flowing net dupatta with delicate embroidery. The groom wears a cream-colored sherwani with subtle gold embroidery, a beige turban, layered pearl necklaces, and traditional red-and-white floral garlands (jaimala).\r\nBehind them is a grand circular floral arch made of blush pink roses, cream roses, and white hydrangeas. The backdrop features shimmering white drapes, glowing candle stands, crystal décor, and warm ambient lighting.\r\nRich wedding colors, joyful expressions on both faces, luxury Indian wedding photography, cinematic composition, ultra-realistic details, sharp focus, DSLR quality, 8K resolution, professional color grading, warm and romantic atmosphere.\"\r\nNegative Prompt (Recommended):\r\n\"deformed face, blurry, low quality, extra limbs, bad anatomy, distorted hands, ugly, cartoon, AI artifacts, plastic skin, overexposed, underexposed, text, watermark, logo, modern clothing, western dress, sad expression, dull colors\"\r\nFace same as reference image Ratio 4:5",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；粉花拱下婚纱旋舞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "粉花拱下婚纱旋舞",
+      "copy_title": "情侣+情侣写真+粉花拱下婚纱旋舞+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:04:32.880955+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8266,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:04:32.880955+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8266,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_47bde8d1dc2e93a49bc3ef96_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:5d3957234becce0f8a0aad4f",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4691",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "A romantic cinematic shot of a young South Indian couple during their engagement ceremony. In the upper half, a beautiful young Indian woman with long dark hair, wearing traditional jewelry, smiles lovingly at a young man with curly dark hair and a light beard. They are looking deep into each other's eyes. In the lower half, a close-up shot seamlessly blends in, showing the man's hands gently putting a diamond ring onto the woman's ring finger. Her wrist is adorned with traditional purple and gold bangles, and her hand features intricate mehendi designs. Soft, warm cinematic lighting, ethereal hazy background, highly detailed, realistic skin textures, 8k resolution.\r\nFace same as reference image Ratio 4:5",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；戒指手部订婚拼照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "戒指手部订婚拼照",
+      "copy_title": "情侣+情侣写真+戒指手部订婚拼照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:04:32.630880+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8488,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:04:32.630880+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8488,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_5d3957234becce0f8a0aad4f_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:15928db3ea6dbe17acd2f1de",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=3272",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "A cinematic full-shot of a romantic Indian couple standing in the middle of a shallow river with a massive, roaring waterfall in the background. The man, with a beard and athletic build, is wearing a wet olive green shirt and white dhoti pants, lifting the woman in his arms. The woman is wearing a stunning, wet teal silk saree with intricate gold embroidery. They are looking into each other's eyes with intense emotion. Water droplets are frozen in mid-air, creating a mist effect. Dramatic lighting, high contrast, vibrant colors, shot on 85mm lens, photorealistic, 8k resolution, Bollywood movie poster aesthetic.\"",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；瀑布溪水抱起绿纱",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "瀑布溪水抱起绿纱",
+      "copy_title": "情侣+情侣写真+瀑布溪水抱起绿纱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:04:27.706072+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8531,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:04:27.706072+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8531,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_15928db3ea6dbe17acd2f1de_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:17c4fdc3b4dbee688a4b377b",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5667",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "Using the attached photos as exact face references - [FACE 1] for the man, [FACE 2 = WOMAN → not provided, generate a natural Indian woman's face] - create a warm nostalgic Indian retro couple portrait. Keep both faces, hair, and features exactly as in the references, change no facial detail. They lie together on a woven straw mat on the ground, seen from a high top- down angle. The man rests on his side, propped on one elbow, looking at her with a soft warm smile; he wears a plain white cotton kurta, a light moustache and tousled retro hair. The woman lies on her back laughing joyfully, one hand playfully covering her eyes, dark wavy hair spread out, wearing a cream saree with a blue floral block-print border, glass bangles and jhumka earrings. Between them: a vintage black curved-handle umbrella and an old hardcover book with a decorative cover.\r\nSetting: warm golden afternoon sunlight, earthy natural tones, gentle shadows.\r\nStyle: nostalgic 70s-80s film grade, soft film grain, faded warm colour, slightly aged look, cinematic. Realistic un-retouched skin with natural texture, no smoothing, no beauty-filter. Shot on vintage film, 35mm, top- down full-body, vertical 9:16. Face same as reference image.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；草席俯拍复古情侣",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "草席俯拍复古情侣",
+      "copy_title": "情侣+情侣写真+草席俯拍复古情侣+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:04:27.705327+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8597,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:04:27.705327+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8597,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_17c4fdc3b4dbee688a4b377b_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:697470c0263b3aa90d193860",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4560",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "CREATE A DREAMY ROMANTIC COUPLE COLLAGE IN SOFT GOLDEN\r\nLIGHTING, FEATURING A STYLISH YOUNG INDIAN COUPLE IN MULTIPLE CUTE POSES TOGETHER. THE MAN HAS DARK HAIR, A\r\nTRIMMED BEARD, AND WEARS ROUND\r\nTINTED SUNGLASSES WITH A BEIGE KURTA. THE\r\nWOMAN HAS LONG WAWY BLACK HAIR, EXPRESSIVE EYES, A TINY BINDI, JHUMKA EARRINGS, AND WEARS A GREY FLORAL\r\nETHNIC DRESS WITH PASTEL FLOWER PRINTS, A HIGH QUALITY, MASTERPIECE QUALITY, 8K\r\nPHOTOREALISM,\r\nFace same as reference image Ratio 4:5",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；暖金情侣多姿拼照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "暖金情侣多姿拼照",
+      "copy_title": "情侣+情侣写真+暖金情侣多姿拼照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:04:27.704867+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8677,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:04:27.704867+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8677,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_697470c0263b3aa90d193860_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7666102301756607752",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7666102301756607752",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 AI Image Generation Prompt: Create an ultra-realistic, cinematic three-panel tropical romantic collage featuring a young South Indian husband and wife during a dreamy beach photoshoot. The husband wears a stylish sky-blue full-sleeve linen shirt with white trousers, while the wife wears a flowing pastel pink chiffon saree with a sleeveless blouse embellished with delicate shimmer embroidery. She has long, silky black hair styled with soft waves and tiny pink floral accessories, elegant chandelier earrings, natural makeup, and a radiant smile. Panel 1: The couple stands beneath tropical palm trees decorated with warm string lights, gently touching foreheads with their eyes closed while smiling lovingly. The husband embraces his wife around the waist as she places one hand on his chest, creating a tender romantic moment. Panel 2: At a beautiful sunset beach, the husband hugs his wife from behind as she smiles joyfully. Her pink saree pallu flows gracefully in the ocean breeze, with golden sunlight reflecting on the water and a dreamy pastel sky creating a magical atmosphere. Panel 3: Near a luxurious tropical beach resort surrounded by palm trees and pink flowers, the couple holds hands while leaning their foreheads together, smiling softly in a peaceful romantic pose. The overall mood is warm, intimate, elegant, and cinematic, featuring soft golden-hour lighting, tropical scenery, pastel pink and sky-blue color harmony, shallow depth of field, creamy bokeh, natural skin tones, ultra-sharp facial details, HDR, 8K resolution, professional wedding photography style, and a premium luxury travel romance aesthetic. Vertical three-panel collage, perfectly balanced composition, ultra-realistic, magazine-quality cinematic portrait. crystal clear face 100% ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🩵🫂 🩷🫶 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；椰林粉纱牵手贴额",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "椰林粉纱牵手贴额",
+      "copy_title": "情侣+情侣写真+椰林粉纱牵手贴额+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-19T14:11:54.461470+00:00",
+        "likes": 543,
+        "likes_display": null,
+        "comments": 10,
+        "views": 12100,
+        "shares": 49,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-19T14:11:54.461470+00:00",
+          "likes": 543,
+          "likes_display": null,
+          "comments": 10,
+          "views": 12100,
+          "shares": 49,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7666102301756607752_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7655995732377210119",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7655995732377210119",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Prompt: Ultra-realistic 8K cinematic South Indian traditional couple portrait at an ancient temple courtyard, warm golden-hour lighting, highly detailed stone temple architecture in the background. Handsome young South Indian man with curly voluminous hair and a well-groomed beard, wearing a deep maroon-red full-sleeve shirt and traditional white Kerala-style mundu/veshti with golden border, standing casually beside an ornate wooden temple chariot (ratha), one hand raised holding the carved canopy, confident and thoughtful expression, looking into the distance. Beautiful young South Indian woman walking behind him, admiring him with a gentle smile, wearing an elegant black saree with rich maroon-red pallu and golden border, matching blouse, traditional earrings and bangles, long wavy black hair flowing naturally. Traditional temple festival atmosphere, authentic Tamil Nadu/Kerala cultural aesthetics, romantic storytelling composition, cinematic depth of field, soft bokeh background, ultra-detailed facial features, realistic skin textures, natural poses, warm color grading, masterpiece photography, professional portrait lens, volumetric lighting, high contrast, HDR, shallow depth of field, award-winning cultural portrait, photorealistic, 8K, sharp focus. 4:5 ratio less don't change reference image faces 100% ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🙏🛕🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；花门红金传统情侣",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花门红金传统情侣",
+      "copy_title": "情侣+情侣写真+花门红金传统情侣+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:22:27.425027+00:00",
+        "likes": 805,
+        "likes_display": null,
+        "comments": 13,
+        "views": 12400,
+        "shares": 70,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:22:27.425027+00:00",
+          "likes": 805,
+          "likes_display": null,
+          "comments": 13,
+          "views": 12400,
+          "shares": 70,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7655995732377210119_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7656096939292904722",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7656096939292904722",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic 8K cinematic romantic couple portrait, lush green tree-lined street after light rain, soft natural overcast daylight, DSLR photography, shallow depth of field, creamy bokeh, HDR, realistic skin texture, vibrant yet natural color grading, candid lifestyle photography, Instagram aesthetic. A handsome young man with thick, voluminous wavy black hair, a clean youthful face, and a warm smile stands casually wearing a black-and-white plaid flannel shirt over a plain white T-shirt, light blue relaxed-fit jeans, one hand in his pocket. A beautiful young woman with shoulder-length wavy dark brown hair, wearing a cropped white hoodie and light-wash denim jeans, stands close to him with a joyful smile, gently touching his cheek with one hand while holding a small red lipstick in the other, playfully applying a tiny mark on his cheek. The man looks at her with an affectionate smile, creating a natural romantic moment. Background features a peaceful residential street with large leafy trees forming a green canopy overhead, wet brick pavement after recent rain, parked cars along the roadside, black metal fence, tropical plants, and elegant white houses partially visible. Soft diffused lighting, authentic candid expressions, realistic body proportions, highly detailed facial features, premium DSLR quality, cinematic composition, vertical portrait (4:5), ultra-detailed, photorealistic, emotional South Indian romance aesthetic. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 💄🫶🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；雨后绿巷抚发相望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雨后绿巷抚发相望",
+      "copy_title": "情侣+情侣写真+雨后绿巷抚发相望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:22:27.425027+00:00",
+        "likes": 952,
+        "likes_display": null,
+        "comments": 7,
+        "views": 21600,
+        "shares": 41,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:22:27.425027+00:00",
+          "likes": 952,
+          "likes_display": null,
+          "comments": 7,
+          "views": 21600,
+          "shares": 41,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7656096939292904722_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7656724960227904786",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7656724960227904786",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic cinematic portrait of a young South Indian couple indoors at night. A caring boyfriend is kneeling on one knee, gently helping his girlfriend wear and adjust her saree. The girlfriend stands shyly, looking down at him with a soft smile. She is wearing an elegant olive-green floral saree with long black hair, while the boy wears a black kurta and white pants. Modern apartment interior with large glass windows, warm ambient lighting, minimal background, candid romantic moment, soft shadows, natural skin tones, shallow depth of field, highly detailed, 4K, cinematic photography, emotional and intimate atmosphere. 4:5 ratio less ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；单膝整理花纹纱丽",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "单膝整理花纹纱丽",
+      "copy_title": "情侣+情侣写真+单膝整理花纹纱丽+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:22:27.425027+00:00",
+        "likes": 577,
+        "likes_display": null,
+        "comments": 6,
+        "views": 10800,
+        "shares": 53,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:22:27.425027+00:00",
+          "likes": 577,
+          "likes_display": null,
+          "comments": 6,
+          "views": 10800,
+          "shares": 53,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7656724960227904786_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7656828334738885896",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7656828334738885896",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 A couple in a loving pose, mimicking the image you sent. The man has a modern hairstyle and is wearing a white shirt, gently holding the woman's face. The woman has long, dark hair with a flower crown, wearing a patterned top and a white and pink sari. She is making a playful, slightly squished face as she looks at him. The background is softly blurred with outdoor lighting, similar to a bokeh effect. Focus on capturing a sweet, romantic. Don't change my face 4:5 ratio less ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 😘💞🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；花冠粉纱轻捏脸颊",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花冠粉纱轻捏脸颊",
+      "copy_title": "情侣+情侣写真+花冠粉纱轻捏脸颊+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:22:27.425027+00:00",
+        "likes": 1044,
+        "likes_display": null,
+        "comments": 13,
+        "views": 19900,
+        "shares": 118,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:22:27.425027+00:00",
+          "likes": 1044,
+          "likes_display": null,
+          "comments": 13,
+          "views": 19900,
+          "shares": 118,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7656828334738885896_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7672993735180897554",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7672993735180897554",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 > Subject & Pose: A romantic close-up medium shot of a young South Asian couple standing extremely close to each other, outdoors. The man on the left has wavy dark hair, light stubble, and is wearing a textured, thick-knit off-white/cream sweater or open cardigan over a casual top. His head is gently tilted down towards her. The woman on the right is smiling affectionately, looking up into his eyes, her face inches from his. She has long, dark, wavy hair styled with a crown braid on the side and decorated with blue and grey flower hair accessories. She wears a deep blue sleeveless dress/saree top with draped fabric around her waist. She holds a section of dark blue fabric in her hands, holding it up near his chest. Composition & Lighting: Romantic intimate framing, medium shot focusing on the upper body and faces. Aspect ratio 4:6 vertical format. Soft, diffused natural daylight with muted, vintage cinematic lighting. Low-contrast, cool blue and desaturated neutral color palette. Texture & Art Style: A blend of vintage halftone screen print and retro newsprint texture. Micro-dot halftones, subtle newsprint paper grain, and faint printed text overlay texture across the entire image. Analog film aesthetic, soft focus background, filmic grain, subtle chromatic aberration, moody romantic cinematic frame. High detail on fabric textures and facial features while maintaining a vintage paper printed look. --ar 4:6 Key Style Elements Included: Halftone & Newsprint Texture: Captures the unique printed/dotted texture overlay seen across the original image. Aspect Ratio: Explicitly set for 4:6 framing. Color Palette: Muted blues, creams, desaturated grays, and cool tones. Lighting & Vibe: Cinematic, intimate, soft diffused light.  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕😘 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；蓝纱情侣胶片近照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝纱情侣胶片近照",
+      "copy_title": "情侣+情侣写真+蓝纱情侣胶片近照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:22:26.499749+00:00",
+        "likes": 1051,
+        "likes_display": null,
+        "comments": 10,
+        "views": 36900,
+        "shares": 115,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:22:26.499749+00:00",
+          "likes": 1051,
+          "likes_display": null,
+          "comments": 10,
+          "views": 36900,
+          "shares": 115,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7672993735180897554_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7653741148728511752",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7653741148728511752",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Ultra-realistic cinematic romantic couple photoshoot in a lush green garden during bright golden daylight. A young South Indian couple wearing matching red outfits, captured in a vertical three-panel collage. In the first frame, the girl gently rests her head on the boy’s shoulder while both look at the camera with soft emotional expressions. In the second frame, the couple stands face-to-face, sharing intense eye contact and romantic chemistry, with the girl lightly holding the boy’s shirt collar. In the third frame, they sit together under a tree on green grass, the girl leaning affectionately on his shoulder. Vibrant greenery, soft natural sunlight, creamy bokeh background, shallow depth of field, realistic skin texture, detailed hair strands, cinematic color grading, dreamy atmosphere, professional DSLR photography, 85mm lens, f/1.8, ultra-sharp focus, HDR, highly detailed, natural poses, romantic mood, magazine-quality portrait, 8K resolution, vertical composition, soft white transitions between frames. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🥰 💕 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；红衣花园情侣三格",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红衣花园情侣三格",
+      "copy_title": "情侣+情侣写真+红衣花园情侣三格+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:20:56.545820+00:00",
+        "likes": 3006,
+        "likes_display": null,
+        "comments": 34,
+        "views": 65300,
+        "shares": 346,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:20:56.545820+00:00",
+          "likes": 3006,
+          "likes_display": null,
+          "comments": 34,
+          "views": 65300,
+          "shares": 346,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7653741148728511752_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7686017053790047496",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7686017053790047496",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Create an ultra-realistic, high-resolution romantic couple beach photoshoot inspired by the uploaded reference image. Preserve the exact overall pose, composition, proportions, clothing style, natural body appearance, and candid playful emotion of the reference. A young couple is posing playfully on a wide, open sandy beach under a clear bright blue sky. The woman stands on the left side, smiling and laughing naturally while looking slightly upward. Her long, thick, wavy dark hair flows freely in the ocean breeze. She wears dark sunglasses, a relaxed blue denim button-up shirt, matching light-blue denim jeans, and casual black-and-white sneakers. The man is kneeling on one knee on the right side, facing the woman with a playful romantic expression and looking upward toward her. He wears dark sunglasses, a blue denim button-up shirt with light-blue denim pants, and white/grey sporty sneakers. His hands gently hold the woman's waist while she places her hands naturally around his shoulders/upper chest, creating a fun, affectionate proposal-style pose. Environment: expansive pale beige/white sandy beach, minimal background, faint ocean and horizon line in the distance, huge clean blue sky occupying most of the upper frame. Keep the scene spacious and uncluttered. Lighting: bright natural daylight, soft realistic sunlight, subtle shadows on the sand, natural skin tones, realistic denim texture, authentic hair movement, crisp details, balanced exposure, DSLR-quality photography. Composition: full-body couple visible from head to shoes, centered slightly below the middle of the frame, large amount of clean sky above them and spacious foreground sand below. Maintain the same visual balance and perspective as the reference. Style: photorealistic, candid romantic photography, natural expressions, realistic anatomy, authentic skin texture, sharp focus on the couple, subtle depth of field, professional beach photoshoot, high dynamic range, ultra-detailed, 8K quality. Important: Keep the faces and identities exactly consistent with the provided reference image. Do not alter facial structure, facial proportions, skin tone, or identity. No face replacement, beautification, artificial skin smoothing, or facial distortion. Keep the original natural blue color tone and overall mood of the reference image. Aspect ratio: 4:6 vertical. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Photo Editing Tutorial Prompt ChatGPT and Google Gemini\" 🩵🥰 💕🫂 Explanation and steps: ? Here is a step by step guide for ChatGPT Al and Google Gemini how to make photos:  1- Open ChatGPT and Google Gemini  2- Upload your picture  3- From the top of ChatGPT or Google Gemini copy and paste prompt 4- Don't forget to follow HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；海滩牛仔单膝拥抱",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "海滩牛仔单膝拥抱",
+      "copy_title": "情侣+情侣写真+海滩牛仔单膝拥抱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:02:08.379789+00:00",
+        "likes": 1879,
+        "likes_display": null,
+        "comments": 30,
+        "views": 52600,
+        "shares": 300,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:02:08.379789+00:00",
+          "likes": 1879,
+          "likes_display": null,
+          "comments": 30,
+          "views": 52600,
+          "shares": 300,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7686017053790047496_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok:7647470874894847239",
+      "platform": "tiktok",
+      "post_url": "https://www.tiktok.com/@gs__editz07/photo/7647470874894847239",
+      "creator": "gs__editz07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "🅿🆁🅾🅼🅿🆃 👇 Award-winning cinematic South Indian wedding photography masterpiece captured in an intimate documentary storytelling style, featuring a newlywed (the uploaded couple) seated at the center during a sacred wedding ritual. The composition feels emotionally alive, natural, and deeply immersive - like a frame from a Cannes-winning Indian art film blended with elite luxury wedding photography. The bride is the uploaded female, with hair styled elegantly with jasmine flowers woven naturally into the hairstyle. She has a breathtaking authentic smile filled with emotion. She wears a luxurious muted antique-gold traditional saree with rich woven textures and elegant draping, layered with premium temple-style bridal jewelry including a heavy gold choker, long haram necklaces, intricate jhumkas, maang tikka, waist belt, and stacked bangles. Thick white-and-green flower garlands fall organically across her shoulders and lap. The groom is the uploaded male, hair - naturally textured, cinematic under warm lighting. He has a calm romantic energy. He leans intimately toward the bride while gently placing sacred blessing on her forehead with his right hand in a naturally emotional ritual sint moment. His gaze is fully locked onto the bride with warmth, admiration, and affection. He wears a cream-gold traditional silk shirt and veshti with luxurious realistic silk reflections and natural folds, along with matching thick flower garlands. The entire frame is surrounded tightly by family members creating authentic layered human depth and emotional visual storytelling. Elder women werring vibrant royal blue and deep maroon silk sarees lean inward naturally during the ritual. A young boy in bright royal kurka stands soft the backgard observing silently. A ceremonial brass pooja tray extends organically into frame from the right side containing flowers, sacred offerings, and glowing ritual elements. Foreground contains large dreamy out-focus golden oil lamp bokeh dominating the bottom-lfoff foregourd, creating rich cinematic obstruction and premium depth layering. Additional soft bturred ritual elements in foregourd right, giving image a true documentary lens feel. Lighting is extraordinary - warm practical tungsten wedding lighting mixed with subtle soft ambient diffusion and natural firelight reflections. Jewelry glows softly without clipping highlights, skin tones remain creamy and realistic, shadows are deep yet detailed, and the overall mood feels rich, emotional, timeless, and cinematic. Color grading resembles award-winning Indian cinematic DI with Kodak Portra and ARRICAM film inspiration - warm golds, ivory cream, earthy browns, muted maroons, teal-blue accents, deep cinematic blacks, soft highlight bloom, realistic skin texture, luxurious tonal separation, and subtle analog film grain. Captured on a full-frame cinema camera using an 85mm master prime lens at ultra shallow depth of field. Bride and groom faces remain tack sharp while surrounding family melts softly into cinematic focus falloff. Natural lens compression, realistic skin pores, micro contrast, atmospheric depth, HDR tonal richness, soft halation around the premium editorial wedding photography realism. Composition follows elite international award-winning wedding photography principles - layered framing, emotional realism, foreground obstruction, imperfect human placement, intimate cinematic negative space compression, and completely unposed natural interation. The image must feel like a once-in-a-lifetime emotionally powerful cand captured by a world-class wedding photographer. hyper-realistic, cinematic masterpiece, national award-winning photography aesthetic, unreal emotional depth, luxury Indian wedding editorial, authentic candid moment, immersive atmosphere, timeless visual storytelling. --ar 4:5--style raw --v6--q2--s 200 ultra HD 8k quality ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ HASHTAG #Gs_editz07 #gemini #ai #prompt #chatgpt",
+      "description": "@gs__editz07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；婚礼亲颊新娘笑颜",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.tiktok.com/@gs__editz07",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "婚礼亲颊新娘笑颜",
+      "copy_title": "情侣+情侣写真+婚礼亲颊新娘笑颜+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T03:58:14.108759+00:00",
+        "likes": 14400,
+        "likes_display": null,
+        "comments": 66,
+        "views": 304900,
+        "shares": 1824,
+        "source": "tiktok_public_creator_feed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T03:58:14.108759+00:00",
+          "likes": 14400,
+          "likes_display": null,
+          "comments": 66,
+          "views": 304900,
+          "shares": 1824,
+          "source": "tiktok_public_creator_feed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/tiktok_7647470874894847239_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DZ-WlnOklQE",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DZ-WlnOklQE/",
+      "creator": "11am_nellai_cpl",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "En kadhali...🫂✨️@11am_nellai_cpl\nSlide to get prompt....🫴➡️\n\n#picoftheday\n#aiart \n#prompt \n#lovenature \n#coupleoutdoorshoot",
+      "description": "@11am_nellai_cpl 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；海滩红纱电影海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/11am_nellai_cpl/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "海滩红纱电影海报",
+      "copy_title": "情侣+情侣写真+海滩红纱电影海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:39:25.445526+00:00",
+        "likes": 2337,
+        "likes_display": null,
+        "comments": 42,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:39:25.445526+00:00",
+          "likes": 2337,
+          "likes_display": null,
+          "comments": 42,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DZ-WlnOklQE_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgSMacsAJzl",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgSMacsAJzl/",
+      "creator": "zphotocovers",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "KOHRA — Where the fog holds us close. 🤍\n\nDal Lake had gone completely still.\nNo sun, no sound —\njust the soft fog, a shikara drifting through it,\nand the two of them, wrapped in one shawl.\n\nThe first snow came down quietly.\nShe laughed and caught a flake on her fingertip.\nHe didn’t watch the snow.\nHe watched her. ❄️\n\nSome love stories start with a big moment.\nThis one started in the fog.\n\nKohra (कोहरा) — the fog that keeps the world away,\nso it’s only us.\n\nWhich frame is your favourite? Tell me\n\nAi Concept Images created by @zphotocovers \n\n#aigenerated #prewedding #kashmir❤️ #couplegoals❤️",
+      "description": "@zphotocovers 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；雪地婚纱抱起爱人",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/zphotocovers/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雪地婚纱抱起爱人",
+      "copy_title": "情侣+情侣写真+雪地婚纱抱起爱人+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:10:49.658730+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": 61,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:10:49.658730+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": 61,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgSMacsAJzl_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhFW_hykqLB",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhFW_hykqLB/",
+      "creator": "avi.edit_106",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "prompt.@avi.edit_106 📌🫵 Trending Gemini Ai photo genration prompt \n#géminiai #ai #photoai #geminiaipro #promts \numsgrwgeminipromts\n\nprompt.@avi.edit_106 📌🫵👇👇A romantic Indian young couple sitting together near a riverside,\nthe boy wearing a black shirt, stylish hair,  and pointing forward  hand,\nthe girl sitting slightly behind him, wearing a traditional floral kurti with a bright yellow dupatta,\nlong straight black hair,  fair glowing skin,\nemotional romantic expression, love bond, couple chemistry,\nlush green blurred background, natural outdoor light, dreamy green color grading,\nsoft bokeh effect, smooth skin, realis No smile",
+      "description": "@avi.edit_106 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；溪边黄披肩指远方",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/avi.edit_106/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "溪边黄披肩指远方",
+      "copy_title": "情侣+情侣写真+溪边黄披肩指远方+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:39:25.064531+00:00",
+        "likes": 823,
+        "likes_display": null,
+        "comments": 4,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:39:25.064531+00:00",
+          "likes": 823,
+          "likes_display": null,
+          "comments": 4,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhFW_hykqLB_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DdLFXkgjOsZ",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DdLFXkgjOsZ/",
+      "creator": "ajuu_d07",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "❤️ कुछ तस्वीरें सिर्फ़ तस्वीरें नहीं होतीं… वो एक पूरा दौर अपने अंदर समेटे होती हैं। 📸✨\nपुराना अंदाज़, सच्चा प्यार और 90s वाली मासूमियत। 🫶🏻❤️\n\n#VintageCouple #90sVibes #RetroCouple #AIPhotography #CinematicPhotography",
+      "description": "@ajuu_d07 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；红裙牛仔复古合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/ajuu_d07/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红裙牛仔复古合影",
+      "copy_title": "情侣+情侣写真+红裙牛仔复古合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:39:24.800196+00:00",
+        "likes": 2604,
+        "likes_display": null,
+        "comments": 64,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:39:24.800196+00:00",
+          "likes": 2604,
+          "likes_display": null,
+          "comments": 64,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DdLFXkgjOsZ_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhA3GvZOIEm",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhA3GvZOIEm/",
+      "creator": "promptfyai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "✨ A new chapter begins, written with love and sealed with forever. ❤️\n\nPrompt Code: P-26396708\n\n#engagedlife #engagementlove #foreverbegins #justengaged #couplegoals #engagementphotography #weddingvibes #lovestory #togetherforever #soulmates #indiancouple #dreamymoments #engagementshoot #weddinginspirations #promptfyai",
+      "description": "@promptfyai 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；订婚戒指双重曝光",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptfyai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "订婚戒指双重曝光",
+      "copy_title": "情侣+情侣写真+订婚戒指双重曝光+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T03:49:17.340693+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": 70,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T03:49:17.340693+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": 70,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhA3GvZOIEm_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dg1sa4DEmoK",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dg1sa4DEmoK/",
+      "creator": "mrrajput_sk",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "Comment ( Prompt ) | Picture Swipe left side ➡️ for prompt 📌)\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#chatgpt #chatgptedit #prompt #Gemini #trend",
+      "description": "@mrrajput_sk 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；树上情侣提琴萤光",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/mrrajput_sk/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "树上情侣提琴萤光",
+      "copy_title": "情侣+情侣写真+树上情侣提琴萤光+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T03:49:20.396011+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": 217,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T03:49:20.396011+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": 217,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dg1sa4DEmoK_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhKF0VnkUuT",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhKF0VnkUuT/",
+      "creator": "gb_creativeimages",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "💞 மஞ்சள் நிறக் கனவுகளுக்கு நடுவே… சிவப்பு நிறக் காதலாய்… இதயங்கள் நிறைந்த உலகத்தில் இரு மனங்கள் ஒன்றாகும் அழகிய தருணம்! ❤️\n\n🌹 அவள் சிரிப்பில் ஒரு கவிதை…\nஅவன் பார்வையில் ஒரு காதல்…\nஇருவரும் இணைந்தால் அதுவே ஓர் அழகான காவியம்! 🥰\n\n❤️ காதல் என்பது அருகில் நிற்பது மட்டுமல்ல… ஒருவரின் உலகமாக மற்றொருவர் மாறுவதுதான்!\n\n✨ உங்கள் புகைப்படத்தையும் இப்படியொரு அழகான Romantic AI Artwork-ஆக மாற்ற ஆசையா?\n\n💌 இந்த அழகான AI Art பிடித்திருந்தால் ❤️ ஒரு Heart கொடுங்கள்!\n🥰 உங்கள் காதலுக்குப் பொருந்தும் ஒருவரை Tag செய்யுங்கள்!\n📌 பிடித்திருந்தால் Save செய்து வைத்துக்கொள்ளுங்கள்!\n\n**உங்கள் காதல் கதைக்கு என்ன நிறம்? ❤️ சிவப்பா? 🌹**\n\n#GBCreatimages #TamilLove #RomanticCouple #AICoupleArt #AIPhotoEditing\n\n CoupleGoals LoveStory TamilCouple RomanticArtwork ValentinesVibes LoveIllustration AIPrompt GeminiAI AIGeneratedArt CouplePortrait DigitalArt LoveForever TamilInstagram TrendingReels ExplorePage",
+      "description": "@gb_creativeimages 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；红衣情侣爱心俯拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/gb_creativeimages/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红衣情侣爱心俯拍",
+      "copy_title": "情侣+情侣写真+红衣情侣爱心俯拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:14+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T03:49:13.066647+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": 96,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T03:49:13.066647+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": 96,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhKF0VnkUuT_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhHMTediJlk",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhHMTediJlk/",
+      "creator": "laxman_done_official",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": ": Prompt 💫 Comment 🤔\n#aiprompt \n#instagram \n#viralpost \n#trendingpost",
+      "description": "@laxman_done_official 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；蓝衣情侣双重曝光",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/laxman_done_official/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝衣情侣双重曝光",
+      "copy_title": "情侣+情侣写真+蓝衣情侣双重曝光+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:13+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:39:24.114155+00:00",
+        "likes": 715,
+        "likes_display": null,
+        "comments": 10,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:39:24.114155+00:00",
+          "likes": 715,
+          "likes_display": null,
+          "comments": 10,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhHMTediJlk_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgIQom1Emnl",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgIQom1Emnl/",
+      "creator": "simpleytofficials",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "Lovely picture 😍😍🔥💖\n.\n.\n#lovelypicture #coupleimage #geminiptompt #editimage #explorepage",
+      "description": "@simpleytofficials 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；蓝衣情侣婚礼灯串",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/simpleytofficials/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝衣情侣婚礼灯串",
+      "copy_title": "情侣+情侣写真+蓝衣情侣婚礼灯串+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:13+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:39:23.915554+00:00",
+        "likes": 2450,
+        "likes_display": null,
+        "comments": 19,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:39:23.915554+00:00",
+          "likes": 2450,
+          "likes_display": null,
+          "comments": 19,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgIQom1Emnl_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgNfaQ5Etyq",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgNfaQ5Etyq/",
+      "creator": "simpleytofficials",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "Lovely picture 😍🥰💖🔥\n.\n.\n#lovelypicture #couplevibes #geminiptompt #editimage #explorepage",
+      "description": "@simpleytofficials 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；黑衣情侣暖光花拱",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/simpleytofficials/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑衣情侣暖光花拱",
+      "copy_title": "情侣+情侣写真+黑衣情侣暖光花拱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:13+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:39:22.891440+00:00",
+        "likes": 946,
+        "likes_display": null,
+        "comments": 5,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:39:22.891440+00:00",
+          "likes": 946,
+          "likes_display": null,
+          "comments": 5,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgNfaQ5Etyq_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DgXljIMEotU",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DgXljIMEotU/",
+      "creator": "simpleytofficials",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "Raj Movies image shooting place 🥰😍💀\n.\n.\n#rajmoviesshootimage #coupleloves #geminiprompt #editimage #explorepage",
+      "description": "@simpleytofficials 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；蓝雾森林树旁依偎",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/simpleytofficials/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝雾森林树旁依偎",
+      "copy_title": "情侣+情侣写真+蓝雾森林树旁依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:13+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:39:22.891134+00:00",
+        "likes": 1654,
+        "likes_display": null,
+        "comments": 25,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:39:22.891134+00:00",
+          "likes": 1654,
+          "likes_display": null,
+          "comments": 25,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DgXljIMEotU_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhJ4gwKoHXT",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhJ4gwKoHXT/",
+      "creator": "promptgallery.ig",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-21T08:13:13+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-21T08:13:13+00:00",
+      "caption": "Three iconic celebrity couples, one viral AI aesthetic—which pair owns the pink shirt & yellow wall portrait look best? Drop a vote!\n\n#chatgpt #prompt #couplegoals #aiphotoediting #celebritycouple\n\n[AI couple photo editing, celebrity couple AI portrait, ChatGPT photo editing prompt, viral couple AI trend 2026, realistic AI couple photo, romantic candid couple edit, traditional Indian couple portrait, South Indian celebrity couple edit, Instagram trending AI photo, Bollywood couple AI look]",
+      "description": "@promptgallery.ig 的创意素材",
+      "recommendation_reason": "已实看写实AI情侣成品；粉衣黑纱黄墙合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptgallery.ig/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "粉衣黑纱黄墙合影",
+      "copy_title": "情侣+情侣写真+粉衣黑纱黄墙合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-21T08:15:13+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T04:39:22.890367+00:00",
+        "likes": 579,
+        "likes_display": null,
+        "comments": 54,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T04:39:22.890367+00:00",
+          "likes": 579,
+          "likes_display": null,
+          "comments": 54,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhJ4gwKoHXT_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "tiktok:7638922163780603154",
       "platform": "tiktok",
