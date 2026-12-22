@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T05:05:55+00:00",
+  "generated_at": "2026-12-22T06:30:09+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,816 @@
     ]
   },
   "export_stats": {
-    "formal": 2654,
+    "formal": 2665,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2313,
+    "confirmed_duplicates_skipped": 2324,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:7fd728a2bfb3791fe4b8ec0d",
+      "platform": "other",
+      "post_url": "https://mkprompt.com/prompt/maharashtrian-birthday-tribute-male-collage-portrait",
+      "creator": "MK Prompt",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "Create a premium, ultra-photorealistic 8K birthday tribute collage portrait featuring only one male subject, using the uploaded reference face as the exact and authoritative facial identity reference.\r\n\r\nSTRICT 100% FACIAL IDENTITY LOCK: Preserve the subject’s exact facial identity across every panel, including facial structure, proportions, eyes, eyebrows, nose, lips, cheeks, jawline, natural masculine skin tone, realistic skin texture, hairstyle, and every distinctive facial characteristic. Do not reshape, beautify, regenerate, age, feminize, or reinterpret the face. Maintain completely consistent identity throughout all six surrounding panels and the central portrait.\r\n\r\nWardrobe\r\n\r\nDress the man in a sophisticated golden-yellow fitted shirt, paired with a traditional Maharashtrian dhoti and authentic Kolhapuri chappals. Add a simple elegant gold bracelet on his wrist. Preserve realistic fabric weave, natural folds, subtle shirt sheen, dhoti texture, detailed stitching, and authentic leather texture on the footwear.\r\n\r\nCentral Panel\r\n\r\nMake the largest central panel a full-color three-quarter standing portrait. The subject gently touches his gold bracelet with one hand while maintaining a warm, confident smile and direct eye contact with the camera. Keep his posture relaxed, natural, and masculine.\r\n\r\nSix Surrounding Panels\r\n\r\nArrange six smaller photographic panels around the central image with subtle tilts, layered overlaps, and softly faded edges:\r\n\r\nTop-left: Close-up portrait capturing a gentle, natural laugh.\r\n\r\nTop-center: Elegant side profile with his gaze directed upward.\r\n\r\nTop-right: Hands naturally joined together in a respectful Namaste gesture.\r\n\r\nBottom-left: Relaxed seated pose on traditional steps.\r\n\r\nBottom-center: Full-body walking pose with confident natural movement.\r\n\r\nBottom-right: Detailed close-up emphasizing his expressive eyes and joyful expression.\r\n\r\nRender all six surrounding panels in a sophisticated soft sepia tone, while maintaining realistic facial identity and consistent clothing across every image.\r\n\r\nBackground & Atmosphere\r\n\r\nFor the central panel, use a beautifully blurred festive Indian courtyard decorated with traditional marigold garlands and warm glowing lanterns. Introduce subtle traditional rangoli patterns within the surrounding panel backgrounds. Add a delicate layer of soft golden mist throughout the collage and a few naturally floating marigold petals to create a dreamy, celebratory atmosphere.\r\n\r\nLighting & Quality\r\n\r\nIlluminate the central portrait with warm golden-hour natural light, complemented by a softer diffused glow across the surrounding sepia panels. Create realistic highlights on the golden-yellow shirt, detailed fabric sheen on the dhoti, authentic leather texture on the Kolhapuri chappals, and subtle reflections on the gold bracelet.\r\n\r\nUse premium cinematic photography aesthetics, realistic skin pores, natural hair strands, authentic textile textures, controlled highlights and shadows, refined depth, precise multi-panel geometry, varied yet believable poses, soft atmospheric haze, and high-end editorial composition. Maintain a joyful traditional Maharashtrian menswear aesthetic with a polished birthday-tribute feel. Ultra-sharp 8K photorealistic rendering.\r\n\r\nStrictly one male subject only. No women, no additional people, no text, no captions, no logos, and no watermarks.\r\n\r\nNegative prompt: altered identity, inconsistent face, facial reshaping, different facial features, feminized appearance, female subject, duplicate people, additional subjects, distorted anatomy, malformed hands, extra fingers, missing fingers, duplicated limbs, unnatural poses, artificial expressions, plastic skin, excessive smoothing, incorrect Maharashtrian clothing, unrealistic dhoti folds, distorted footwear, low resolution, blurry details, excessive saturation, broken panel arrangement, harsh lighting, cartoon, anime, CGI appearance, unwanted text, logos, and watermarks.\r\n\r\nFace same as reference image.\r\nAspect Ratio: 1:1.\r\n\r\nCreate a premium, ultra-photorealistic 8K birthday tribute collage portrait featuring only one male subject, using the uploaded reference face as the exact and authoritative facial identity reference.\r\n\r\nSTRICT 100% FACIAL IDENTITY LOCK: Preserve the subject’s exact facial identity across every panel, including facial structure, proportions, eyes, eyebrows, nose, lips, cheeks, jawline, natural masculine skin tone, realistic skin texture, hairstyle, and every distinctive facial characteristic. Do not reshape, beautify, regenerate, age, feminize, or reinterpret the face. Maintain completely consistent identity throughout all six surrounding panels and the central portrait.\r\n\r\nWardrobe\r\n\r\nDress the man in a sophisticated golden-yellow fitted shirt, paired with a traditional Maharashtrian dhoti and authentic Kolhapuri chappals. Add a simple elegant gold bracelet on his wrist. Preserve realistic fabric weave, natural folds, subtle shirt sheen, dhoti texture, detailed stitching, and authentic leather texture on the footwear.\r\n\r\nCentral Panel\r\n\r\nMake the largest central panel a full-color three-quarter standing portrait. The subject gently touches his gold bracelet with one hand while maintaining a warm, confident smile and direct eye contact with the camera. Keep his posture relaxed, natural, and masculine.\r\n\r\nSix Surrounding Panels\r\n\r\nArrange six smaller photographic panels around the central image with subtle tilts, layered overlaps, and softly faded edges:\r\n\r\nTop-left: Close-up portrait capturing a gentle, natural laugh.\r\n\r\nTop-center: Elegant side profile with his gaze directed upward.\r\n\r\nTop-right: Hands naturally joined together in a respectful Namaste gesture.\r\n\r\nBottom-left: Relaxed seated pose on traditional steps.\r\n\r\nBottom-center: Full-body walking pose with confident natural movement.\r\n\r\nBottom-right: Detailed close-up emphasizing his expressive eyes and joyful expression.\r\n\r\nRender all six surrounding panels in a sophisticated soft sepia tone, while maintaining realistic facial identity and consistent clothing across every image.\r\n\r\nBackground & Atmosphere\r\n\r\nFor the central panel, use a beautifully blurred festive Indian courtyard decorated with traditional marigold garlands and warm glowing lanterns. Introduce subtle traditional rangoli patterns within the surrounding panel backgrounds. Add a delicate layer of soft golden mist throughout the collage and a few naturally floating marigold petals to create a dreamy, celebratory atmosphere.\r\n\r\nLighting & Quality\r\n\r\nIlluminate the central portrait with warm golden-hour natural light, complemented by a softer diffused glow across the surrounding sepia panels. Create realistic highlights on the golden-yellow shirt, detailed fabric sheen on the dhoti, authentic leather texture on the Kolhapuri chappals, and subtle reflections on the gold bracelet.\r\n\r\nUse premium cinematic photography aesthetics, realistic skin pores, natural hair strands, authentic textile textures, controlled highlights and shadows, refined depth, precise multi-panel geometry, varied yet believable poses, soft atmospheric haze, and high-end editorial composition. Maintain a joyful traditional Maharashtrian menswear aesthetic with a polished birthday-tribute feel. Ultra-sharp 8K photorealistic rendering.\r\n\r\nStrictly one male subject only. No women, no additional people, no text, no captions, no logos, and no watermarks.\r\n\r\nNegative prompt: altered identity, inconsistent face, facial reshaping, different facial features, feminized appearance, female subject, duplicate people, additional subjects, distorted anatomy, malformed hands, extra fingers, missing fingers, duplicated limbs, unnatural poses, artificial expressions, plastic skin, excessive smoothing, incorrect Maharashtrian clothing, unrealistic dhoti folds, distorted footwear, low resolution, blurry details, excessive saturation, broken panel arrangement, harsh lighting, cartoon, anime, CGI appearance, unwanted text, logos, and watermarks.\r\n\r\nFace same as reference image.\r\nAspect Ratio: 1:1.",
+      "description": "@MK Prompt 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；金盏花生日七格照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://mkprompt.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "金盏花生日七格照",
+      "copy_title": "单人男性+节庆+金盏花生日七格照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:47+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_7fd728a2bfb3791fe4b8ec0d_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:533e763cf9a3d9db0c081d11",
+      "platform": "other",
+      "post_url": "https://mkprompt.com/prompt/window-prewedding-prompt-t4m8",
+      "creator": "MK Prompt",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "Create a hyper-realistic cinematic pre-wedding portrait of a young couple framed by elegant dark wooden window mullions. Use the uploaded reference images as the ONLY face and identity source. Preserve both faces, facial features, skin tones, hairstyles, expressions, and overall identity with 100% accuracy. No face modification, beautification, replacement, or identity changes.\r\n\r\nThe couple shares a romantic candid moment, standing close together with genuine smiles and a warm emotional connection. The man leans casually against the wooden window frame in a confident yet relaxed pose, while the woman stands beside him, sharing a joyful and affectionate glance.\r\n\r\nSoft natural light filters through the window, creating a rich cinematic atmosphere with gentle highlights and realistic shadows.\r\n\r\nThe background consists of deeply blurred lush green foliage, producing beautiful bokeh and strong visual contrast. Out-of-focus green leaves in the foreground add depth and create a layered, immersive composition. The earthy dark-green color palette enhances the luxurious, serene, and romantic mood.\r\n\r\nProfessional pre-wedding photography, cinematic color grading, shallow depth of field, realistic skin textures, ultra-detailed fabrics, soft shadows, natural lighting, luxury editorial styling, photorealistic rendering, HDR quality, masterpiece composition, DSLR-quality realism, and 8K ultra-HD detail.\r\n\r\n**Negative Prompt:** blurry face, distorted features, extra limbs, duplicate people, low quality, overexposed lighting, cartoon, CGI, watermark, text, logo, identity changes, face modification, unrealistic anatomy.",
+      "description": "@MK Prompt 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；木窗框绿庭婚前照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://mkprompt.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "木窗框绿庭婚前照",
+      "copy_title": "情侣+节庆+木窗框绿庭婚前照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_533e763cf9a3d9db0c081d11_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:d9461129563db908513c9a59",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/20262027-new-year-split-screen-ai-poster-prompt-for-girl",
+      "creator": "Promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "Create an ultra-realistic, premium-quality, cinematic New Year 2026–2027 conceptual editorial poster using the uploaded reference image as the EXACT visual reference for composition, split-screen layout, burning throne, female subject, outfit, facial appearance, standing posture, hand placement, leg positioning, background, lighting, colors, and overall artistic arrangement. \r\n \r\nRecreate the same visual concept with maximum accuracy while maintaining professional luxury editorial poster design. \r\n \r\n1. EXACT SPLIT-SCREEN COMPOSITION \r\n \r\nCreate a vertical 4:5 portrait poster divided into TWO perfectly equal vertical halves. \r\n \r\nLEFT HALF — 2026 (THE PAST): \r\n \r\n- Entire left half is monochromatic black and white. \r\n- Dark, dramatic outdoor environment with thick atmospheric smoke. \r\n- An antique Victorian-style black throne positioned in the lower-middle area. \r\n- Elaborate carved wooden frame, ornate armrests, decorative details, and tall button-tufted backrest. \r\n- The entire throne is surrounded by intense, realistic white flames. \r\n- Flames rise dramatically above the throne and spread around its sides, seat, and legs. \r\n- Thick dark smoke rises into the upper background. \r\n- Add subtle burning embers, fire particles, and atmospheric smoke. \r\n- Dark grayscale grass covers the foreground. \r\n- A distant tree line appears along the horizon. \r\n \r\nRIGHT HALF — 2027 (THE FUTURE): \r\n \r\n- Beautiful natural countryside landscape. \r\n- Soft pale-blue sky with subtle warm clouds. \r\n- Vibrant green agricultural field extending into the foreground. \r\n- Distant dark-green tree line. \r\n- Warm golden-hour sunlight illuminating the landscape and woman. \r\n- Peaceful, open, optimistic atmosphere representing ambition and a fresh beginning. \r\n \r\nMaintain a perfectly vertical division at the exact center. \r\n \r\n2. FEMALE SUBJECT — FACIAL IDENTITY & APPEARANCE \r\n \r\nA beautiful young adult Indian woman standing confidently in the RIGHT HALF of the poster. \r\n \r\nUse the uploaded female reference photograph as the EXACT facial identity reference. \r\n \r\nPreserve: \r\n \r\n- Natural facial proportions. \r\n- Original eyes, eyebrows, nose, lips, and jawline. \r\n- Natural warm skin tone. \r\n- Realistic skin texture and subtle facial details. \r\n- Dark expressive eyes. \r\n- Naturally dark brown to black hair. \r\n \r\nHer hairstyle is a sophisticated, slightly messy low bun with a few loose strands framing her face. \r\n \r\nHer facial expression must communicate AMBITION, CONFIDENCE, DETERMINATION, MATURITY, and SERIOUSNESS ABOUT LIFE. \r\n \r\nExpression details: \r\n \r\n- No smile. \r\n- Calm but intense facial expression. \r\n- Focused, determined eyes. \r\n- Slightly raised chin. \r\n- Strong, self-assured personality. \r\n- Eyes looking toward the burning throne on the LEFT side. \r\n- A thoughtful expression suggesting she has learned from the past and is ready to conquer the future. \r\n \r\nAvoid a cute, playful, shy, glamorous-model, or overly fashionable expression. \r\n \r\n3. EXACT OUTFIT \r\n \r\nMaintain the same sophisticated formal outfit: \r\n \r\n- Elegant white button-down shirt with slightly open collar. \r\n- Dark chocolate-brown tailored sleeveless waistcoat. \r\n- Matching high-waisted, wide-leg brown formal trousers. \r\n- Shirt sleeves casually rolled up to the forearms. \r\n- Minimal accessories. \r\n- Natural professional styling. \r\n \r\nThe clothing should look realistic, premium, and naturally fitted. \r\n \r\n4. EXACT CONFIDENT STANDING POSE — VERY IMPORTANT \r\n \r\nThe woman must stand in a STRONG, STRAIGHT, BALANCED POWER STANCE. \r\n \r\nHer complete body must be visible from head to feet. \r\n \r\nUPPER BODY: \r\n \r\n- Stand completely upright. \r\n- Shoulders naturally pulled back. \r\n- Chest open with relaxed confidence. \r\n- Neck straight. \r\n- Chin slightly raised. \r\n- Torso facing slightly toward the camera. \r\n- Head turned toward the LEFT side of the poster. \r\n- Maintain a calm, determined expression. \r\n \r\nHAND POSITION: \r\n \r\n- BOTH HANDS placed naturally inside the front pockets of her brown trousers. \r\n- Both hands remain inside their respective pockets. \r\n- Elbows slightly bent outward. \r\n- Shoulders relaxed. \r\n- No hand gestures. \r\n- No crossed arms. \r\n- No hands hanging outside the pockets. \r\n \r\nLEG POSITION — STRICT REQUIREMENT: \r\n \r\n- BOTH LEGS MUST BE COMPLETELY UNCROSSED. \r\n- Stand with both legs straight and naturally separated. \r\n- Feet positioned approximately shoulder-width apart. \r\n- Both feet firmly planted on the ground. \r\n- Weight distributed naturally and evenly. \r\n- Knees facing forward. \r\n- Legs parallel with a natural, balanced stance. \r\n- Trousers fall naturally over both legs. \r\n- Both shoes clearly visible. \r\n \r\nABSOLUTELY NO CROSSING OF LEGS. \r\nNO OVERLAPPING LEGS. \r\nNO CROSSED ANKLES. \r\nNO ONE LEG PLACED IN FRONT OF THE OTHER. \r\nNO WALKING OR RUNWAY-MODEL POSE. \r\n \r\nThe overall body language must communicate leadership, independence, ambition, strength, and self-confidence. \r\n \r\n5. TOP LEFT TYPOGRAPHY — 2026 \r\n \r\nAt the upper portion of the LEFT panel, display the following text exactly: \r\n \r\n💔 😔 \r\n \r\n2026 \r\n \r\nThankyou for \r\nall the lessons \r\n \r\nTypography styling: \r\n \r\n- Oversized white luxurious italic serif typography for 2026. \r\n- High-fashion editorial display font. \r\n- Elegant, bold, sophisticated letterforms. \r\n- Bright yellow italic serif lettering for the supporting sentence. \r\n- Two-line centered arrangement. \r\n- Beautiful kerning and refined spacing. \r\n- Subtle shadow for readability. \r\n- Keep all text inside the left panel. \r\n \r\n6. TOP RIGHT TYPOGRAPHY — 2027 \r\n \r\nAt the upper portion of the RIGHT panel, display: \r\n \r\n🔵 🏆 💸 \r\n \r\n2027 \r\n \r\nI'm Ready to \r\nconquer \r\n \r\nIMPORTANT: Keep the exact wording \"I'm Ready to conquer\". \r\n \r\nTypography styling: \r\n \r\n- Massive, luxurious white italic serif typography for 2027. \r\n- Premium high-fashion magazine headline appearance. \r\n- Bold, elegant, high-contrast letterforms. \r\n- Golden-yellow italic serif typography for \"I'm Ready to conquer\". \r\n- Two-line centered composition. \r\n- Subtle golden glow and soft shadow. \r\n- Refined letter spacing and professional kerning. \r\n- Keep typography clearly readable and inside the right panel. \r\n \r\n7. LIGHTING & CINEMATIC COLOR GRADING \r\n \r\nLEFT: \r\n \r\n- Dramatic monochromatic black-and-white treatment. \r\n- Deep charcoal shadows. \r\n- Bright white flames. \r\n- Detailed smoke and atmospheric contrast. \r\n- Realistic fire illumination. \r\n \r\nRIGHT: \r\n \r\n- Natural warm golden-hour sunlight. \r\n- Pale-blue sky. \r\n- Vibrant green grass. \r\n- Realistic skin tones. \r\n- Soft highlights on the woman's face and hair. \r\n- Natural cinematic shadows. \r\n \r\nCreate a powerful visual contrast between the burning past and the peaceful, ambitious future. \r\n \r\n8. CAMERA & COMPOSITION \r\n \r\n- Vertical 4:5 aspect ratio. \r\n- Full-body environmental portrait. \r\n- Straight-on professional camera perspective. \r\n- Woman positioned in the center of the right panel. \r\n- Entire body and both feet visible. \r\n- Burning throne completely visible in the left panel. \r\n- Typography occupies the upper portions of both panels. \r\n- Balanced spacing between text, subject, throne, and landscape. \r\n- Professional cinematic poster composition. \r\n \r\n9. FINAL IMAGE QUALITY \r\n \r\nUltra-photorealistic, premium cinematic photography, luxury editorial art direction, realistic human anatomy, natural skin texture, highly detailed formal clothing, realistic fire simulation, dramatic smoke, beautiful rural landscape, sophisticated typography, professional color grading, high dynamic range, crisp details, 4K quality. \r\n \r\n10. STRICT NEGATIVE PROMPT \r\n \r\nCrossed legs, overlapping legs, crossed ankles, one leg in front of the other, walking pose, runway pose, tilted body, slouching, bent knees, unbalanced stance, hands outside pockets, crossed arms, smiling face, cute expression, shy expression, fashion-model attitude, incorrect facial identity, distorted hands, extra fingers, extra limbs, malformed feet, cropped shoes, cropped legs, missing throne, incorrect split-screen proportions, colorful left panel, monochrome right panel, blurry subject, illegible typography, misspelled words, extra text, watermark, logo, cartoon, illustration, artificial skin. \r\n \r\nFINAL PRIORITY: \r\nThe woman must look like a serious, ambitious, confident individual who is determined to achieve her goals. Both hands must remain inside her trouser pockets, and BOTH LEGS MUST BE STRAIGHT, PARALLEL, NATURALLY SEPARATED, AND FIRMLY PLANTED ON THE GROUND. Do not cross her legs under any circumstances. \r\n \r\nAspect Ratio: 4:5 — Vertical Portrait Poster.",
+      "description": "@Promptbird 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；燃烧旧年踏向新生",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "燃烧旧年踏向新生",
+      "copy_title": "单人女性+节庆+燃烧旧年踏向新生+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_d9461129563db908513c9a59_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e77038eccfc9335a5e88925e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/goodbye-2026-welcome-2027-cinematic-new-year-photo-editing-prompt",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "Create an extremely realistic, premium-quality cinematic photograph in 9:16 vertical portrait ratio, using my uploaded reference photo as the primary identity reference.\nIMPORTANT: KEEP MY FACE 100% IDENTICAL TO THE UPLOADED REFERENCE PHOTO. My original face identity must remain unchanged. Preserve every facial detail, including original face shape, forehead, natural hairline, eyebrows, eye shape, nose structure, lips, cheeks, jawline, chin, beard style, moustache pattern and natural facial asymmetry. Maintain my original hairstyle, hair length, thickness, volume, curls and texture. Keep my natural Indian medium skin tone with realistic skin texture. Do not make my skin excessively white, do not smooth my face, do not make me look like another person, and do not create an artificial AI face.\nSUBJECT AND OUTFIT: \nShow me as a stylish, handsome young Indian man standing naturally in a beautiful green agricultural field. I am wearing a premium off-white or cream-colored full-sleeve oversized casual shirt, with the top two buttons open and sleeves casually rolled up to the elbows. The shirt should have natural fabric folds, realistic stitching and a relaxed premium fit. Pair it with elegant loose-fit black trousers with a wide-leg silhouette. Add stylish black rectangular sunglasses with realistic dark lenses, perfectly straight and centered on my face.\nPOSE AND BODY LANGUAGE: \nMy body should be visible from head to feet. Stand confidently in a relaxed fashion-model pose. Keep my right hand naturally placed behind my neck, with the elbow pointing slightly outward. Keep my left hand casually inside my trouser pocket. My shoulders should look relaxed, my posture natural and confident. Turn my face slightly towards the right side, with my chin naturally raised and a calm, thoughtful expression. Maintain realistic body proportions and natural hand anatomy.\nBACKGROUND AND ENVIRONMENT: \nCreate a beautiful wide green agricultural field filled with fresh, tall green crops and natural grass. Add distant trees along the horizon with soft atmospheric depth. The sky should be large, clean and light greyish-white with a soft cloudy appearance. Keep the background peaceful, minimal and naturally blurred, while the subject remains sharply focused. Create a realistic outdoor photography atmosphere.\nSPECIAL NEW YEAR TYPOGRAPHY: \nAt the upper center of the image, add beautiful, perfectly readable black typography. Write exactly: \n\"365/365 GOOD BYE\" \nDisplay the year \"2026\" in extremely large, bold, artistic black textured typography. Place the final digit \"6\" slightly towards the upper right and the digit \"7\" below it to create a stylish overlapping transition from 2026 to 2027. Under the main year, write: \n\"A NEW BEGINNING\" \nAdd two emotional emojis 🥺❤️ beneath the text. Make the typography elegant, balanced, sharp, properly aligned and clearly readable without spelling mistakes. Keep enough empty sky space around the text.\nLIGHTING AND CAMERA QUALITY: \nUse soft natural daylight, realistic shadows, gentle cinematic color grading, detailed fabric texture, natural skin highlights and professional DSLR photography. Use a portrait lens effect with beautiful depth of field, sharp facial details and realistic background separation. The image should look like an authentic professional outdoor fashion photoshoot, not an illustration or painting.\nFINAL QUALITY: \nUltra-realistic 8K photography, premium Instagram and Faymas poster aesthetic, accurate human anatomy, natural hands and fingers, detailed hair strands, realistic clothing texture, beautiful composition, balanced colors, crisp details and professional finishing.\nSTRICT NEGATIVE INSTRUCTIONS: \nDo not change my identity, do not replace my face, no different hairstyle, no extra fingers, no deformed hands, no distorted sunglasses, no unnatural body proportions, no plastic skin, no excessive whitening, no cartoon effect, no duplicate person, no incorrect year, no spelling errors, no cropped feet and no unnecessary objects. Preserve the exact original face identity throughout the final image.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；绿野白衫辞旧迎新",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "绿野白衫辞旧迎新",
+      "copy_title": "单人男性+节庆+绿野白衫辞旧迎新+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T06:08:40.992816+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 4823,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T06:08:40.992816+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 4823,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e77038eccfc9335a5e88925e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:60498e24ea6394330d853d45",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/hello-2027-new-year-new",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "Hello 2027 🚀 | New Year, New Journey 🖤 \nCreate an ultra-realistic, premium 4K UHD cinematic New Year 2027 fashion poster using the uploaded face photo as the exact identity reference.\n1. FACE IDENTITY – HIGHEST PRIORITY \nPreserve the exact same face and identity from the uploaded reference photo. Maintain the original face shape, forehead, eyebrows, eyes, nose, lips, cheeks, jawline, chin, beard and moustache pattern. Do not replace, reshape, modify or beautify the face. Keep the original natural skin tone and realistic skin texture. The face must remain clearly recognizable and identical to the reference person.\n2. OUTFIT \nA stylish premium black casual button-down shirt with sleeves rolled up to the forearms, slightly open top buttons and a relaxed fashionable fit. Pair it with light blue loose-fit denim jeans and clean white sneakers. Keep the outfit minimal, modern and elegant.\n3. HAIRSTYLE & ACCESSORIES \nThick, naturally voluminous black hair styled in a modern textured hairstyle with a lifted front. Neatly maintained natural beard and moustache. Stylish black rectangular sunglasses, elegant black wristwatch and a simple bracelet.\n4. POSE & BODY LANGUAGE \nA handsome young Indian man walking confidently through a beautiful green grassy field. Natural walking pose with one leg forward and the other behind. Holding a stylish black backpack by its top handle in one hand. Other arm relaxed naturally while walking. Head slightly turned towards the left, looking into the distance. Confident, sophisticated expression.\n5. BACKGROUND & ENVIRONMENT \nBeautiful lush green hills and mountains in the background, soft blue cloudy sky, natural green grass in the foreground and a peaceful outdoor landscape. Cinematic depth of field with softly blurred mountains.\n6. NEW YEAR TYPOGRAPHY – IMPORTANT \nAdd huge, bold, premium dark teal typography reading exactly:\n\"2027\"\nPlace the massive number 2027 across the upper background, behind the subject. The man's head and upper body should naturally overlap the numbers, creating a professional layered poster effect.\nBelow the year, on the right side, add bold matching dark teal text:\n\"365/DAYS\"\nMake the typography clean, sharp, modern, perfectly spelled and clearly readable. Do not add any other unwanted text.\n7. LIGHTING & CAMERA \nSoft natural daylight, cinematic color grading, professional DSLR fashion photography, realistic shadows, crisp facial details and beautiful natural colors.\n8. IMAGE QUALITY \nUltra-photorealistic, 4K UHD, premium editorial fashion photography, realistic clothing texture, natural hands and fingers, sharp subject details.\n9. FINAL COMPOSITION \nVertical 9:16 aspect ratio. Full-body portrait with shoes visible. Keep the subject centered, large 2027 typography behind him, and green mountain scenery visible.\nFACE PRESERVATION IS MANDATORY: Use the uploaded face reference to maintain the exact original identity. No face swapping, no facial changes, no artificial beauty effects.\nNEGATIVE PROMPT: \nDifferent face, changed identity, distorted face, artificial skin, extra fingers, deformed hands, incorrect backpack, missing typography, misspelled 2027, blurry text, cartoon, anime, low resolution, watermark, unwanted text",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；拎包走向新年山野",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "拎包走向新年山野",
+      "copy_title": "单人男性+节庆+拎包走向新年山野+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T06:08:39.932009+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9884,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T06:08:39.932009+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9884,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_60498e24ea6394330d853d45_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:030091b58ac7a33c9a88099f",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/happy-new-year-2027-premium-cinematic-portrait-poster",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "IMAGE REFERENCE & IDENTITY LOCK:\nUse the uploaded reference photo as the exact identity reference. Preserve the person's original face and identity with maximum accuracy.\nMaintain the exact facial structure, eyes, eyebrows, nose, lips, jawline, skin tone, hairstyle, facial hair, natural skin texture, age, and recognizable expression.\nDo not beautify, reshape, smooth, or modify the face. Identity preservation is the highest priority.\nSUBJECT & OUTFIT:\nCreate a premium, ultra-realistic portrait of the same young South Asian man wearing the exact elegant white traditional Panjabi with delicate pink embroidery from the reference photo.\nGive him a confident, natural standing pose with arms comfortably crossed, looking directly at the camera.\nBACKGROUND & ENVIRONMENT:\nCreate a beautiful dreamy garden atmosphere with vibrant pink bougainvillea flowers, lush green foliage, a soft blue sky, and a peaceful countryside landscape.\nAdd elegant golden fireworks in the upper background to create a festive New Year celebration mood.\nPOSTER TYPOGRAPHY:\nOn the left side, create beautiful, large, highly readable typography:\n\"Happy New Year\"\n\"2027\"\nUse luxurious metallic gold 3D lettering for 2027, combined with elegant red and navy blue calligraphy for the greeting.\nGREETING TEXT:\n\"May this New Year bring new hope, new opportunities and new happiness in your life.\"\n\"Wish you and your family a Very Happy New Year 2027!\"\n\"LET'S WELCOME 2027 WITH POSITIVITY, GOOD VIBES AND BIG DREAMS.\"\nDESIGN & QUALITY:\nPremium international greeting poster design, cinematic DSLR photography, ultra-realistic details, natural skin texture, professional lighting, vibrant festive colors, elegant typography, realistic floral details, beautiful depth of field, high dynamic range.\nComposition: Subject on the right, greeting typography on the left.\nAspect Ratio: 4:5 vertical portrait poster.\nResolution: Ultra HD, 4K quality.\nNEGATIVE PROMPT:\nNo face modification, no identity change, no artificial skin, no distorted hands, no extra fingers, no blurry face, no misspelled text, no duplicate subject, no watermark, no unnecessary logos.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白绣衫花园新年礼",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "白绣衫花园新年礼",
+      "copy_title": "单人男性+节庆+白绣衫花园新年礼+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T06:08:39.680724+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9536,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T06:08:39.680724+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9536,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_030091b58ac7a33c9a88099f_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0dfa94aa47c1fdad17c24d62",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/stepping-into-2027-goodbye-2026-hello-2027",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "DSLR 4:5 portrait of a young Indian man walking on a coastal stone promenade, wearing an ivory linen shirt with rolled sleeves, beige trousers, and a black watch, hands in pockets, looking down calmly. Overcast slate-blue sky, ocean waves, and railing. Minimalist sky typography: \"365/365 GOODBYE\", bold \"2026\" to \"2027\" transition numbers, \"A NEW BEGINNING 🥺❤️‍🩹\", thin white underline. Soft natural daylight, muted RAW color grading, photorealistic.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；海滨白衫双年告别",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "海滨白衫双年告别",
+      "copy_title": "单人男性+节庆+海滨白衫双年告别+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T06:08:39.038937+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9806,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T06:08:39.038937+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9806,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0dfa94aa47c1fdad17c24d62_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:bd21744bcb03c906dfc650c8",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/leaving-2026-stepping-into-2027",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "PROMPT: LEAVING 2026 – STEPPING INTO 2027 | PREMIUM MALE STREETWEAR NEW YEAR POSTER\nTransform my original uploaded photograph into an ultra-realistic, high-impact 3D New Year 2027 advertising poster.\n1. FACIAL IDENTITY \nUse my original photograph as the only facial reference. Preserve my exact face, curly dark hairstyle, beard, moustache, skin tone and natural masculine appearance. No face reshaping or artificial beautification.\n2. TRENDING MALE STREETWEAR \nCreate a premium modern streetwear outfit: \n- Black oversized graphic T-shirt. \n- Stylish charcoal-black textured denim jacket. \n- Light grey oversized hoodie layered underneath. \n- Dark charcoal distressed cargo-style jeans. \n- Premium white and black high-top sneakers. \n- Stylish metallic wristwatch. \n- Minimal silver accessories. \n- Relaxed, youthful, confident masculine styling.\nT-shirt typography:\n\"BIGGER GOALS \nSTRONGER ME\"\nUse elegant white handwritten typography with a small red underline and crown symbol.\n3. DYNAMIC ACTION \n- Break dramatically through a giant vintage calendar. \n- One sneaker extended towards the camera. \n- Other leg supporting the body. \n- One hand gripping torn calendar paper. \n- Other hand reaching forward. \n- Realistic extreme wide-angle perspective. \n- Confident expression and natural anatomy.\n4. BACKGROUND \n- Giant vintage calendar. \n- Bold headline: LEAVING 2026. \n- Large year: 2027. \n- Torn beige paper and flying fragments. \n- Realistic paper textures and dramatic depth.\n5. MAIN TYPOGRAPHY \nTop: LEAVING 2026\nCentre: STEPPING INTO 2027\nBottom: NEW YEAR. NEW ENERGY. NEW POSSIBILITIES.\n6. PHOTOGRAPHY \n- Ultra-realistic commercial photography. \n- 24mm wide-angle lens aesthetic. \n- Professional lighting. \n- Sharp facial details. \n- Natural skin texture. \n- Realistic shadows and fabric textures. \n- Dramatic forced perspective. \n- Premium turquoise, charcoal, black and beige colour grading.\n7. OUTPUT \n- Vertical 9:16. \n- 1080 × 1920. \n- Full-body composition. \n- TikTok and Instagram Reels ready. \n- Photorealistic 3D advertising-poster quality.\nNEGATIVE PROMPT \nNo altered identity, artificial face, cartoon appearance, excessive CGI, distorted hands, extra fingers, unnatural legs, oversized distorted sneakers, incorrect text, fake clothing textures or blurry face.\nFINAL INSTRUCTION: Make this look like an internationally produced New Year streetwear advertising campaign. Preserve my original identity and make the outfit modern, masculine, fashionable and realistic.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；踹破日历跨入新年",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "踹破日历跨入新年",
+      "copy_title": "单人男性+节庆+踹破日历跨入新年+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T06:08:38.257160+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8264,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T06:08:38.257160+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8264,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_bd21744bcb03c906dfc650c8_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e2b5e9e7e5d30830f2744b26",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/new-year-2027-ai-photo-prompt-split-wall-and-overcoat",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "Use the uploaded reference photo for the person's face and keep their exact facial identity, skin tone and age. Create a minimal New Year poster, STRICTLY 3:4 vertical (Instagram post). The background is a plain, softly textured studio wall split exactly down the middle by one sharp vertical line: dark charcoal brown on the left, warm light greige on the right. The person stands in the centre of the lower two thirds, in front of the dividing line, framed from the thighs up, with the top of the head just above the middle of the frame. The body is turned three-quarters to the left, the head is in profile facing left and tilted back, the chin is raised towards the sky, and both hands are in the trouser pockets. Expression: calm, lips closed. Hair: voluminous, dark curly hair; for a woman, the same dark curls in a natural longer length. They wear black rectangular sunglasses and a small hoop earring. Outfit: a long dark brown wool overcoat worn open with slightly pushed-up sleeves, a black ribbed turtleneck, black trousers, a long cream fringed scarf hanging loose down the front and a black-dial wristwatch with a black strap; for a woman, adapt it into the same coat, turtleneck and scarf in a feminine fit. Lettering, in thin white modern sans-serif type, centred on each half in the upper third: on the left \"2026\" in large numbers with \"Thank you for the lesson\" in two small lines below; on the right \"2027\" in large numbers with \"I'm ready for a new chapter\" in two small lines below. On the light side, just behind the head, a loose flock of about fifteen small black bird silhouettes is in flight. Lighting: soft, diffused studio light from the front left, gentle shadows on the coat, realistic skin and wool texture. Camera: straight-on at chest height, 50mm lens, everything sharp. Colour: muted charcoal, chocolate brown, cream and greige. Mood: reflective, hopeful, quietly confident. Apart from the lettering described above: no text, no watermark, no logos, no extra people, no distorted hands or faces.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；双色墙大衣跨年",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "双色墙大衣跨年",
+      "copy_title": "单人男性+节庆+双色墙大衣跨年+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T06:08:38.158464+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8742,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T06:08:38.158464+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8742,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e2b5e9e7e5d30830f2744b26_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:39f8ea233e8fde9e4a1f49ff",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/2027-ka-new-year-photo-editing",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "Create an ultra-realistic, premium cinematic aerial selfie portrait of the same young South Asian woman from the reference photograph. Preserve her original facial identity, natural complexion, dark expressive eyes, small black bindi, long wavy dark hair and gentle smile. Outfit & Styling: - Stylish premium brown leather jacket. - Elegant fitted black top. - Black high-waisted cargo trousers. - White fashionable sneakers. - Minimal gold hoop earrings and delicate pendant. - Modern, sophisticated western fashion look. Pose & Camera Angle: - Standing on a futuristic circular glass observation deck. - One hand holding an extended selfie stick towards the camera. - Other hand naturally placed near the waist. - Extreme wide-angle 14mm selfie perspective. - Slightly zoomed-out framing showing more of the outfit and surroundings. - Natural confident expression with a gentle smile. Background & Environment: - Spectacular futuristic cityscape viewed from above. - Massive circular green island surrounded by illuminated roads. - Beautiful river winding through the modern skyline. - Giant illuminated golden numerals \"2027\" displayed prominently in the centre of the island. - Transparent glass observation platform with realistic reflections. - Beautiful sunset on the horizon. Lighting & Colour Grading: - Dramatic orange, golden and purple sunset sky. - Natural golden-hour rim lighting. - Balanced facial brightness with slightly reduced face glow. - Realistic skin texture, no artificial beauty filter. - Beautiful city lights and cinematic reflections. - Deep atmospheric contrast and HDR colour grading. Image Quality: Ultra-realistic professional DSLR photography, 16K-quality detailing, crystal-clear face, sharp eyes, realistic hair strands, detailed leather texture, accurate hands, premium cinematic HDR, high dynamic range. Composition:",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；高空自拍环岛新年",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "高空自拍环岛新年",
+      "copy_title": "单人男性+节庆+高空自拍环岛新年+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T06:08:36.903530+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8446,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T06:08:36.903530+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8446,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_39f8ea233e8fde9e4a1f49ff_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:278afda2a8e9eb05f2385353",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/happy-new-year-2027",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T06:26:59+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T06:26:59+00:00",
+      "caption": "Create an ultra-realistic, cinematic New Year sunset portrait of a handsome man standing casually against a seaside promenade railing, overlooking the ocean at golden hour. \nComposition & Pose: A vertical 4:5 medium-body portrait. The man is positioned slightly left of center, leaning casually against a dark stone seaside wall with his body angled slightly toward the right. His head is turned to his right, looking toward the right. His left hand rests inside his trouser pocket, while his other arm hangs naturally by his side. Relaxed, thoughtful posture. \nAppearance & Outfit: Neatly styled hair. Wearing a sophisticated black long-sleeved collared shirt with the sleeves casually rolled up, paired with elegant cream-colored tailored trousers. The shirt is neatly tucked into the trousers. Minimal, refined styling. \nBackground & Environment: A beautiful open ocean extending toward the horizon, with a dramatic bright golden-orange sunset. The sun sits just above the horizon, creating a brilliant golden reflection across the gently rippling water. A few seagulls are naturally scattered across the sky. A dark stone promenade wall and sleek metal railing run diagonally through the lower background, adding depth and perspective. \nSky & Lighting: A breathtaking sunset sky transitioning from soft deep blue and lavender at the top into warm peach, vibrant orange, and deep golden tones near the horizon. Cinematic golden-hour lighting with warm sunset highlights and natural atmospheric shadows. Beautiful golden reflections on the ocean and promenade. \nTypography & Graphic Design: At the upper center of the image, incorporate elegant, clean, bold typography with the following exact text and arrangement: \n- Small uppercase text: \"HAPPY NEW YEAR\" \n- Large, bold black numerals: \"2027\" \n- Below the year, smaller widely spaced uppercase text: \"A NEW BEGINNING\" \nKeep the typography crisp, accurately spelled, well-aligned, and visually balanced, with generous negative space around the text. \nOverall Style: Premium New Year editorial photography, emotional and reflective atmosphere, cinematic vibrant color grading, photorealistic details, realistic skin texture, natural body proportions, beautifully detailed ocean waves, sharp subject focus, professional photography, 8K quality.Create an ultra-realistic, cinematic New Year sunset portrait of a handsome man standing casually against a seaside promenade railing, overlooking the ocean at golden hour. \nComposition & Pose: A vertical 4:5 medium-body portrait. The man is positioned slightly left of center, leaning casually against a dark stone seaside wall with his body angled slightly toward the right. His head is turned to his right, looking toward the right. His left hand rests inside his trouser pocket, while his other arm hangs naturally by his side. Relaxed, thoughtful posture. \nAppearance & Outfit: Neatly styled hair. Wearing a sophisticated black long-sleeved collared shirt with the sleeves casually rolled up, paired with elegant cream-colored tailored trousers. The shirt is neatly tucked into the trousers. Minimal, refined styling. \nBackground & Environment: A beautiful open ocean extending toward the horizon, with a dramatic bright golden-orange sunset. The sun sits just above the horizon, creating a brilliant golden reflection across the gently rippling water. A few seagulls are naturally scattered across the sky. A dark stone promenade wall and sleek metal railing run diagonally through the lower background, adding depth and perspective. \nSky & Lighting: A breathtaking sunset sky transitioning from soft deep blue and lavender at the top into warm peach, vibrant orange, and deep golden tones near the horizon. Cinematic golden-hour lighting with warm sunset highlights and natural atmospheric shadows. Beautiful golden reflections on the ocean and promenade. \nTypography & Graphic Design: At the upper center of the image, incorporate elegant, clean, bold typography with the following exact text and arrangement: \n- Small uppercase text: \"HAPPY NEW YEAR\" \n- Large, bold black numerals: \"2027\" \n- Below the year, smaller widely spaced uppercase text: \"A NEW BEGINNING\" \nKeep the typography crisp, accurately spelled, well-aligned, and visually balanced, with generous negative space around the text. \nOverall Style: Premium New Year editorial photography, emotional and reflective atmosphere, cinematic vibrant color grading, photorealistic details, realistic skin texture, natural body proportions, beautifully detailed ocean waves, sharp subject focus, professional photography, 8K quality. \nGale mai silver chain.Create an ultra-realistic, cinematic New Year sunset portrait of a handsome man standing casually against a seaside promenade railing, overlooking the ocean at golden hour. \nComposition & Pose: A vertical 4:5 medium-body portrait. The man is positioned slightly left of center, leaning casually against a dark stone seaside wall with his body angled slightly toward the right. His head is turned to his right, looking toward the right. His left hand rests inside his trouser pocket, while his other arm hangs naturally by his side. Relaxed, thoughtful posture. \nAppearance & Outfit: Neatly styled hair. Wearing a sophisticated black long-sleeved collared shirt with the sleeves casually rolled up, paired with elegant cream-colored tailored trousers. The shirt is neatly tucked into the trousers. Minimal, refined styling. \nBackground & Environment: A beautiful open ocean extending toward the horizon, with a dramatic bright golden-orange sunset. The sun sits just above the horizon, creating a brilliant golden reflection across the gently rippling water. A few seagulls are naturally scattered across the sky. A dark stone promenade wall and sleek metal railing run diagonally through the lower background, adding depth and perspective. \nSky & Lighting: A breathtaking sunset sky transitioning from soft deep blue and lavender at the top into warm peach, vibrant orange, and deep golden tones near the horizon. Cinematic golden-hour lighting with warm sunset highlights and natural atmospheric shadows. Beautiful golden reflections on the ocean and promenade. \nTypography & Graphic Design: At the upper center of the image, incorporate elegant, clean, bold typography with the following exact text and arrangement: \n- Small uppercase text: \"HAPPY NEW YEAR\" \n- Large, bold black numerals: \"2027\" \n- Below the year, smaller widely spaced uppercase text: \"A NEW BEGINNING\" \nKeep the typography crisp, accurately spelled, well-aligned, and visually balanced, with generous negative space around the text. \nOverall Style: Premium New Year editorial photography, emotional and reflective atmosphere, cinematic vibrant color grading, photorealistic details, realistic skin texture, natural body proportions, beautifully detailed ocean waves, sharp subject focus, professional photography, 8K quality.Create an ultra-realistic, cinematic New Year sunset portrait of a handsome man standing casually against a seaside promenade railing, overlooking the ocean at golden hour. \nComposition & Pose: A vertical 4:5 medium-body portrait. The man is positioned slightly left of center, leaning casually against a dark stone seaside wall with his body angled slightly toward the right. His head is turned to his right, looking toward the right. His left hand rests inside his trouser pocket, while his other arm hangs naturally by his side. Relaxed, thoughtful posture. \nAppearance & Outfit: Neatly styled hair. Wearing a sophisticated black long-sleeved collared shirt with the sleeves casually rolled up, paired with elegant cream-colored tailored trousers. The shirt is neatly tucked into the trousers. Minimal, refined styling. \nBackground & Environment: A beautiful open ocean extending toward the horizon, with a dramatic bright golden-orange sunset. The sun sits just above the horizon, creating a brilliant golden reflection across the gently rippling water. A few seagulls are naturally scattered across the sky. A dark stone promenade wall and sleek metal railing run diagonally through the lower background, adding depth and perspective. \nSky & Lighting: A breathtaking sunset sky transitioning from soft deep blue and lavender at the top into warm peach, vibrant orange, and deep golden tones near the horizon. Cinematic golden-hour lighting with warm sunset highlights and natural atmospheric shadows. Beautiful golden reflections on the ocean and promenade. \nTypography & Graphic Design: At the upper center of the image, incorporate elegant, clean, bold typography with the following exact text and arrangement: \n- Small uppercase text: \"HAPPY NEW YEAR\" \n- Large, bold black numerals: \"2027\" \n- Below the year, smaller widely spaced uppercase text: \"A NEW BEGINNING\" \nKeep the typography crisp, accurately spelled, well-aligned, and visually balanced, with generous negative space around the text. \nOverall Style: Premium New Year editorial photography, emotional and reflective atmosphere, cinematic vibrant color grading, photorealistic details, realistic skin texture, natural body proportions, beautifully detailed ocean waves, sharp subject focus, professional photography, 8K quality.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；海边夕照新年海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "海边夕照新年海报",
+      "copy_title": "单人男性+节庆+海边夕照新年海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T06:28:46+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T06:08:36.902585+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8639,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T06:08:36.902585+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8639,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_278afda2a8e9eb05f2385353_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "instagram:DhNU8VPGA5X",
       "platform": "instagram",
