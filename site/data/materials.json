@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T04:39:59+00:00",
+  "generated_at": "2026-12-22T05:05:55+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,246 @@
     ]
   },
   "export_stats": {
-    "formal": 2651,
+    "formal": 2654,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2310,
+    "confirmed_duplicates_skipped": 2313,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "instagram:DhNU8VPGA5X",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhNU8VPGA5X/",
+      "creator": "laxman_done_official",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:55:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:55:57+00:00",
+      "caption": ": Prompt 💫 Comment 🤔\n#trendingpost \n#viralpost \n#aiprompt \n#instagram",
+      "description": "@laxman_done_official 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；红绸蝴蝶生日双影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/laxman_done_official/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "红绸蝴蝶生日双影",
+      "copy_title": "单人女性+节庆+红绸蝴蝶生日双影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:58:21+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:33:13.201428+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": 2,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:33:13.201428+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": 2,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhNU8VPGA5X_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhNmcupmHIq",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhNmcupmHIq/",
+      "creator": "laxman_done_official",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:55:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:55:57+00:00",
+      "caption": ": Prompt 💫 Comment 🤔\n#aiprompt \n#viralpost \n#trendingpost \n#instagram",
+      "description": "@laxman_done_official 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黑白婚礼海边叠影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/laxman_done_official/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "黑白婚礼海边叠影",
+      "copy_title": "情侣+节庆+黑白婚礼海边叠影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:58:21+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:33:13.201428+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": 4,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:33:13.201428+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": 4,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhNmcupmHIq_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhKisf3oIfH",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhKisf3oIfH/",
+      "creator": "promptgallery.ig",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:55:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:55:57+00:00",
+      "caption": "A timeless black and gold Banarasi saree paired with a teal blouse and fresh red roses creates an unforgettable traditional look.\n\n[black gold Banarasi saree, teal blouse styling, traditional Indian fashion, South Indian bridal look, festive saree inspiration, gold jhumka earrings, floral bun hairstyle, ethnic wear trend, AI saree portrait, elegant saree draping]\n\n#chatgpt #prompt #banarasisaree #traditionalfashion #sareeportrait",
+      "description": "@promptgallery.ig 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黑金纱丽玫瑰新娘",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptgallery.ig/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "黑金纱丽玫瑰新娘",
+      "copy_title": "单人女性+节庆+黑金纱丽玫瑰新娘+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:58:21+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:33:23.270193+00:00",
+        "likes": 171,
+        "likes_display": null,
+        "comments": 11,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:33:23.270193+00:00",
+          "likes": 171,
+          "likes_display": null,
+          "comments": 11,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhKisf3oIfH_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:2dde5b17a9a8fcf5a4ce5350",
       "platform": "other",
