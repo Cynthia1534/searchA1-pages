@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T11:56:12+00:00",
+  "generated_at": "2026-12-22T04:39:59+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,1260 @@
     ]
   },
   "export_stats": {
-    "formal": 2635,
+    "formal": 2651,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2294,
+    "confirmed_duplicates_skipped": 2310,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:2dde5b17a9a8fcf5a4ce5350",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=1789",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Create a hyper-realistic Muslim wedding couple photo. Use the uploaded 100% accuracy and maintain the same pose, hand position, and facial expressions as the reference. The groom is wearing an elegant off-white embroidered sherwani, and the bride is in a beautiful white traditional bridal dress with intricate embroidery and a matching dupatta on her head. The couple is standing front and holding hands. Keep the same outdoor muslim wedding background",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白金婚服牵手合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "白金婚服牵手合影",
+      "copy_title": "情侣+节庆+白金婚服牵手合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:40+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:24:01.424338+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 11475,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:24:01.424338+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 11475,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_2dde5b17a9a8fcf5a4ce5350_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:3883ecbac97895201d24ce88",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4683",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Ultra-realistic luxury toddler birthday poster featuring the uploaded Son as the main subject, with 100% facial identity preservation from the reference photo. The son is sitting confidently on a premium vintage Vespa scooter in a luxury professional studio setup. Soft grey gradient background with elegant minimalist aesthetics. Large bold white typography reading \"HAPPY BIRTHDAY\" fills the background behind the child. Child Details: Exact facial features matched from uploaded image Adorable natural smile Expressive realistic eyes Natural toddler pose Beautiful pastel cream suit with premium fabric texture One hand resting gently on his lap Sitting comfortably on the scooter seat Realistic skin texture and authentic toddler proportions Scooter Details: Luxury vintage Vespa-style scooter White and golden-yellow color combination Glossy premium paint finish Chrome mirrors and metallic details Studio floor reflections Cute number \"3\" displayed on the scooter front High-end commercial photography styling Birthday Elements: Large freestanding 3D white number \"3\" beside the scooter. Premium glossy material Modern minimalist luxury design Elegant birthday celebration styling Typography: Giant bold white text: HAPPY BIRTHDAY Child name: AARYAN Elegant luxury modern font Subtitle: \"Turns Three\" Premium magazine-cover layout Perfect text alignment and spacing Background: Clean luxury grey gradient backdrop Soft spotlight from upper-left corner Premium studio lighting setup Subtle floor reflections High-end advertising campaign atmosphere Minimalist modern birthday theme Composition: Vertical 4:5 portrait ratio (1080x1350) Child centered on scooter HAPPY BIRTHDAY text behind subject Large 3D number \"3\" beside scooter Balanced luxury poster composition Full body visible with comfortable top and bottom margins Professional print-ready layout optimized for Instagram posts Color Palette: Soft grey Pure white Pastel cream Golden yellow Champagne gold accents Photography Style: Luxury studio photography, premium birthday campaign, commercial advertising quality, soft beauty lighting, realistic skin texture, hyper-detailed eyes, shallow depth of field, premium color grading, luxury editorial portrait, photorealistic, ultra-detailed, masterpiece, 8K resolution, sharp focus, professional print quality. Aspect Ratio: 4:5 portrait (1080x1350), perfectly composed for Instagram feed, no cropping, full- body visible, premium print- ready composition. Face same as reference image. Ratio 4:5",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；奶油西装童车庆生",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "节庆",
+      "image_description": "奶油西装童车庆生",
+      "copy_title": "宝宝儿童+节庆+奶油西装童车庆生+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:40+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:23:44.328652+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 10159,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:23:44.328652+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 10159,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_3883ecbac97895201d24ce88_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9ed3fb21cd2888326132e544",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4775",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "A cute Indian baby girl around 1 year old sitting in a pink toy car, wearing an extravagant pink sequined dress with a huge matching bow and tulle skirt. Her hair is in pigtails with pink bows. A bright neon \"One\" light sign is visible in the background, and a decorated cake is placed in front. Soft studio lighting, elegant first birthday theme, highly detailed, vibrant pink tones. \"1 Year Old\" milestone, no watermarks. 4:5 aspect ratio, vertical portrait orientation. Face same as reference image.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；粉色童车周岁庆生",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "节庆",
+      "image_description": "粉色童车周岁庆生",
+      "copy_title": "宝宝儿童+节庆+粉色童车周岁庆生+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:40+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:23:47.622313+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9799,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:23:47.622313+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9799,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9ed3fb21cd2888326132e544_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:8052f282150c25c78200bcfd",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4167",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Create A Image Ultra-realistic birthday collage poster, stylish Indian girl same face upload image face match 100%, smile face, in yellow outfit and sunglasses, double portrait composition, one large, faded background portrait with ink splash effect, right side one full-body smile face, long lose curly hair, small black bindi, white platform sandals with a thick textured sole. small gold Jhumki's, black glassy bangles, anklets on the feet's, neck surrounding gold chain (no necklace), cute expressive face, soft golden cinematic lighting, minimal white background, elegant \"YOUR NAME\" typography, aesthetic photo, studio manipulation, smooth skin, trendy fashion look, high detail, 16k. 100% original face no changes in face,4:5 vertical ratio. Face same as reference image",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黄纱丽双影生日卡",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "黄纱丽双影生日卡",
+      "copy_title": "单人女性+节庆+黄纱丽双影生日卡+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:40+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:23:55.097095+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 10601,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:23:55.097095+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 10601,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_8052f282150c25c78200bcfd_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a9ff73058806ea59f52f0081",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=1109",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Indian bride posing with beautifully designed mehndi on her back palm and hands, smiling and looking at camera, floral backdrop with lights, detailed henna patterns visible, warm golden tones, cinematic portrait style, high-resolution realistic wedding image, face should be as same as i sent you reference with 100% face match accuracy",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；花灯前新娘秀海娜",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "花灯前新娘秀海娜",
+      "copy_title": "单人女性+节庆+花灯前新娘秀海娜+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:40+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:23:58.877019+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 13594,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:23:58.877019+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 13594,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a9ff73058806ea59f52f0081_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:622f0ce2dff9be4113913a02",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=1100",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Indian bride and groom posing together on reception stage at night, glamorous lighting, floral and LED background, elegant attire, polished and professional photography, luxury wedding vibe, high-quality detailed image, both faces should be as same as i sent you reference with 100% face match accuracy",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；花墙灯幕婚礼合照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "花墙灯幕婚礼合照",
+      "copy_title": "情侣+节庆+花墙灯幕婚礼合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:40+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:23:57.393039+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 13859,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:23:57.393039+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 13859,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_622f0ce2dff9be4113913a02_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:147a56517468e9c11f8a0769",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=3809",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Generate a stylish attitude birthday collage poster of the subject (uploaded reference image face) as a young Indian man. LEFT SIDE (full-body cutout, no background): he is sitting on the ground leaning back on one arm in a cool relaxed pose wearing a brown leather jacket over a black t-shirt, dark ripped jeans, black boots, silver rings on fingers, messy textured hair, confident smirk. Clean cutout on white. RIGHT SIDE: three tilted diagonal photo strips cascading down. STRIP 1 (TOP, full color): close-up of him, leaning on a vintage car hood, cool effortless smile, urban street background with warm sunset tones, leather jacket collar popped slightly. STRIP 2 (MIDDLE, B&W monochrome): close-up looking directly at camera with intense eyes, one hand touching his jawline, brooding expression, dark moody lighting, shot against a textured concrete wall. STRIP 3 (BOTTOM, full color): candid laughing close-up, head thrown back slightly with a big genuine laugh, outdoor cafe background blurred, warm golden afternoon light Strips tilted with rounded corners and drop shadow. BOTTOM RIGHT: 'Happy' in rugged handwritten font in dark brown, 'Birthday' in large bold vintage distressed gold font, 'SAURYA' in edgy signature calligraphy. Decorations: small flame icons, a black crown, tiny lightning bolts, subtle gear/mechanical design elements. White background. Attitude birthday poster, rebel style, ultra-realistic, 4K quality, ratio 4:5.\r\nFace same as reference image",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；皮衣型男生日贴纸",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "皮衣型男生日贴纸",
+      "copy_title": "单人男性+节庆+皮衣型男生日贴纸+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:20:09.957928+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 13271,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:20:09.957928+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 13271,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_147a56517468e9c11f8a0769_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:b327109348d36529b0ceda01",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=989",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "A 5-year-old girl with dark curly hair and a bindi on her forehead, wearing a white and pastel multi-colored fairy dress with sheer pink fairy wings, and a delicate floral headpiece. She stands smiling brightly, looking at the viewer, next to a two-tier green cake with fruit and a '5' candle, placed on a wooden tree stump. To her left, a large pink balloon with a green leafy vine is tied. The background is magical woodland scene with tall trees, soft lighting, glowing fairy lights, and large pastel paper flowers (pink, blue, purple, yellow) decorating the scene. C glittery gold banner reads \"HAPPY 5th BIRTHDAY, PRINCESS!\". On the ground in front of her is a wooden 'FIVE' sign. The overall mood is whimsical enchanting, and joyful",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；林间花仙生日蛋糕",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "节庆",
+      "image_description": "林间花仙生日蛋糕",
+      "copy_title": "宝宝儿童+节庆+林间花仙生日蛋糕+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:20:09.816278+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 13368,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:20:09.816278+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 13368,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_b327109348d36529b0ceda01_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:bd5cc9871e58cb3fd3fdcbe2",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5219",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Use my uploaded photo as the ONLY facial identity reference and preserve my exact face and natural features. Recreate this exact 4:5 luxury birthday poster composition: full-body South Indian woman standing gracefully in a lush flower garden, head slightly tilted, looking at camera with a soft smile, left arm relaxed, right hand gently holding the saree near the waist. Bright orange floral safee with decorative border, deep green blouse, jhumka earrings, delicate necklace and stacked darkecial bangles, long black side-parted hair cascading over one shoulder. Three vertically stacked black- and-white portraits on the left. Right side has faint HAPPY BIRTHDAY background lettering, elegant orange \"Birthday\" script, large metallic-gold \"YOUR NAME\" with crown and flourish, and the message \"May your day be as beautiful and special as you are.\" Dense pink/orange flowers, floating petals, soft dreamy daylight, shallow depth of field, photorealistic premium editorial photography, natural skin and fabric texture, no CGI, no extra people, no watermark.\r\nFace same as reference image. Ratio 4:5.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；花园橙纱丽生日卡",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "花园橙纱丽生日卡",
+      "copy_title": "单人女性+节庆+花园橙纱丽生日卡+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:20:17.328071+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 11003,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:20:17.328071+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 11003,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_bd5cc9871e58cb3fd3fdcbe2_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ca54ab5e3f28c186f2442a8a",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4681",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Ultra-realistic sowth indian baby boy instagram poster Create image luxury\r\nbirthday poster design for a 1-year-old baby boy, large creative number \"1\" collage filled with multiple adorable baby portraits, soft pink and purple bokeh background inside the number, one large black-and-white close-up face portrait on the right side, cute seated baby in the foreground wearing a white t-shirt, blue ripped. jeans, white sneakers, stylish modern haircut, toy car beside him, clean white studio background, elegant typography saying \"Happy Birthday\",personalized SHIVANSH in blue calligraphy, premium children birthday banner, high-end photo manipulation, soft cinematic lighting, shallow depth of\r\nfield, natural skin texture, glossy finish, vibrant colors, professional Photoshop editing, luxury birthday album cover, ultra detailed, 8K resolution, DSLR photography, sharp focus,\r\nmodern minimalist composition, realistic shadows, magazine-quality\r\ndesign. Face same as reference image. Ratio 4:5",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；一岁宝宝成长拼贴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "节庆",
+      "image_description": "一岁宝宝成长拼贴",
+      "copy_title": "宝宝儿童+节庆+一岁宝宝成长拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:20:16.681869+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 11143,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:20:16.681869+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 11143,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ca54ab5e3f28c186f2442a8a_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:5f7a7cefe8862c041339a030",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=3697",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "\"A beautiful Indian girl with a long braid,\r\nwearing a vibrant orange saree and a dark teal blouse. The image is a double\r\nexposure creative edit on a clean white background. Top half shows a close-up\r\nportrait with a warm smile, and the bottom half shows her in a stylish pose wearing sunglasses. Surrounded by soft watercolor\r\nsplashes in shades of yellow, blue, and\r\npink, with delicate butterflies floating\r\naround. At the bottom, 'Happy Birthday' is\r\nwritten in elegant black cursive\r\ncalligraphy.\"",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；橙纱丽水彩生日卡",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "橙纱丽水彩生日卡",
+      "copy_title": "单人女性+节庆+橙纱丽水彩生日卡+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:20:13.848025+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 11976,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:20:13.848025+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 11976,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_5f7a7cefe8862c041339a030_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e3f43d127dc74f797d9c8efe",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4849",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Create a premium minimalist birthday poster in 3:4 ratio featuring the uploaded woman as the main subject. Place one large color portrait in the center wearing an elegant ivory embroidered saree with a natural smile. Surround it with five black-and-white framed portraits in a modern magazine collage layout. Use a clean white background with subtle gradients, dotted patterns, crosses, thin corner lines, arrows, and orange accent dots. Add \"CUTEST BEAUTY\" at the top with wide letter spacing, \"Your Name\" vertically on\r\nthe left, bold \"HAPPY BIRTHDAY\" at the bottom with \"DAY\" in golden orange, and \"Beautiful Princess\" in elegant handwritten script below. Include the message \"Wishing you a birthday filled with love, laughter and happiness.\" Soft studio lighting, Sony A1, 85mm, f/2, HDR, ultra-realistic 8K, luxury editorial style, crisp typography, photorealistic skin, highly detailed embroidery. Negative: blurry, watermark, logo, bad anatomy, extra fingers, text errors, oversaturated, cartoon.\r\nFace same as reference image Ratio 4:5",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；象牙纱丽生日拼贴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "象牙纱丽生日拼贴",
+      "copy_title": "单人女性+节庆+象牙纱丽生日拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:20:13.557230+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 12098,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:20:13.557230+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 12098,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e3f43d127dc74f797d9c8efe_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:20ec3c2130faa9f243d897ab",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=3006",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Ultra-realistic 8K vertical birthday collage portrait, strictly male version.\r\nCharacter (use uploaded face 100% facial accuracy, natural male skin texture, no changes)\r\nwearing\r\n- Sage green bandhgala jacket with minimal embroidery\r\n- White straight pants\r\n- Tan leather loafers\r\n- Rose gold watch and thin chain bracelet\r\nCollage layout (100% exact multi-panel design):\r\n- Center largest panel (full natural color): Relaxed leaning against wall, hands in pockets, subtle confident smirk, direct gaze\r\n- Five geometric hexagon panels around center (cool monochrome with green accents):\r\n- Top: Close-up eyes and smile\r\n- Left: Hands adjusting watch\r\n- Right: Side profile looking away\r\n- Bottom-left: Seated pose with legs crossed\r\n- Bottom-right: Walking toward camera\r\nPanels connected with clean white lines and soft geometric overlaps\r\nBackground & effects:\r\n- Blurred modern minimalist courtyard with plants and concrete\r\n- Subtle floating geometric confetti particles\r\n- Clean crisp atmosphere\r\nLighting:\r\n- Cool natural daylight with soft shadows in color panel\r\n- High-key bright lighting in monochrome panels\r\nUltra-sharp 8K fabric weave, watch reflection, and skin detail\r\nStyle:\r\n100% photorealistic birthday tribute collage, modern ethnic fusion menswear vibe, exact hexagonal geometric arrangement, confident relaxed poses - strictly male, no female elements, no text",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；绿立领生日六边格",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "绿立领生日六边格",
+      "copy_title": "单人男性+节庆+绿立领生日六边格+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:20:06.212740+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 14341,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:20:06.212740+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 14341,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_20ec3c2130faa9f243d897ab_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:8e397973cf4276409e16d712",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=6925",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "A beautiful young Indian woman with long wavy brown hair, soft makeup and bright smile, wearing a light purple off-shoulder puffy sleeve dress, standing behind a wooden table and cutting a two-tier white cake decorated with colorful cartoon characters, fireworks, and “HAPPY NEW YEAR 2027” written on it. Background has large foil balloons saying “HAPPY NEW YEAR 2027” in gold, pink and purple, with pink, purple, gold and confetti balloons around. Wooden wall background, confetti on the table, festive and cheerful New Year atmosphere, photorealistic --ar 4:5. Face same as reference image.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；紫裙切新年蛋糕",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "紫裙切新年蛋糕",
+      "copy_title": "单人女性+节庆+紫裙切新年蛋糕+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:19:56.971434+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7056,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:19:56.971434+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7056,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_8e397973cf4276409e16d712_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:58d8cf0547ac9223805f3828",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=6886",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Young Indian girl with long straight black hair, smiling brightly and making a peace sign with her right hand. She is sitting on large white 3D numbers \"2027\". Wearing a bright yellow oversized hoodie, black skinny jeans, and white sneakers. Lush green outdoor background with trees. Fresh, cheerful and youthful vibe, highly detailed, 4:5 aspect ratio.\r\nFace same as reference image.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黄卫衣坐新年数字",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "黄卫衣坐新年数字",
+      "copy_title": "单人女性+节庆+黄卫衣坐新年数字+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:19:56.970916+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9189,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:19:56.970916+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9189,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_58d8cf0547ac9223805f3828_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhF2qAjCBY9",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhF2qAjCBY9/",
+      "creator": "editingboy1296",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-22T04:36:57+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-22T04:36:57+00:00",
+      "caption": "Create an ultra-realistic cinematic New Year 2027 poster, vertical 4:5. Use the uploaded reference as identity guide. The man walks away from the camera down an empty highway toward a glowing golden sunset, shown mostly from behind with his head turned slightly toward the horizon, just enough to hint his profile. Preserve his natural build, proportions and recognizable features, no beautification. One hand rests in his pocket, the other hangs naturally at his side.",
+      "description": "@editingboy1296 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；落日公路迎接新年",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/editingboy1296/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "落日公路迎接新年",
+      "copy_title": "单人男性+节庆+落日公路迎接新年+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-22T04:38:39+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T03:49:22.277157+00:00",
+        "likes": 21,
+        "likes_display": null,
+        "comments": 0,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T03:49:22.277157+00:00",
+          "likes": 21,
+          "likes_display": null,
+          "comments": 0,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhF2qAjCBY9_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:2e0714aac7f1f6dc069cf95e",
       "platform": "other",
