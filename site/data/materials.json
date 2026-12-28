@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T01:25:44+00:00",
+  "generated_at": "2026-12-28T03:58:48+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,2352 @@
     ]
   },
   "export_stats": {
-    "formal": 3037,
+    "formal": 3067,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2696,
+    "confirmed_duplicates_skipped": 2726,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:34faa92579225896f44a9eff",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2560",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Indian girl wearing a pink frock with mirror-work jacket, carrying a small basket filled with tilgul ladoos, rooftop background with vibrant kites and clear blue sky, golden sunlight, natural wind in hair ribbons, soft shadows, realistic textures, cheerful expression, festive kids portrait, cinematic HDR look.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；粉色长袖裙女孩节庆甜点",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "节庆",
+      "image_description": "粉色长袖裙女孩节庆甜点",
+      "copy_title": "宝宝儿童+节庆+粉色长袖裙女孩节庆甜点+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:44+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:58.295668+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5857,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:58.295668+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5857,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_34faa92579225896f44a9eff_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:2e5650486b6afdc33fd7ad4e",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2549",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Indian woman in traditional cotton saree (cream with red border), holding sugarcane sticks, open village field behind her, bullock cart in distance, colorful kites in sky, warm sunlight, earthy tones, natural wind effect, realistic Indian skin tone, rural Sankranti essence, cinematic village portrait.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；红边白纱丽女性持甘蔗",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "红边白纱丽女性持甘蔗",
+      "copy_title": "单人女性+节庆+红边白纱丽女性持甘蔗+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:44+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:59.409318+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5681,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:59.409318+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5681,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_2e5650486b6afdc33fd7ad4e_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:551e367cbcb3c4a65ef6b12a",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2558",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Young Indian couple in coordinated yellow outfits (woman in yellow floral anarkali, man in yellow kurta), releasing a kite together into the bright sky, candid laughter, wind blowing through outfits, vibrant kites in background, sun flare behind them, rooftop festive setting, realistic Indian skin tone, ultra-detailed lighting, cinematic dreamy atmosphere, high-resolution festive portrait.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黄衣情侣屋顶欢笑放鸢",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "黄衣情侣屋顶欢笑放鸢",
+      "copy_title": "情侣+节庆+黄衣情侣屋顶欢笑放鸢+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:58.983230+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5786,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:58.983230+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5786,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_551e367cbcb3c4a65ef6b12a_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:db14faea34d01b744ff9fc93",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2570",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Young couple wearing coordinated pastel outfits — the woman in a pastel lavender embroidered lehenga and the man in a pastel sky-blue kurta, gently holding a large vibrant kite together on a modern city rooftop with sleek glass railings, clear bright blue sky above, soft golden sun flare illuminating their faces, natural wind movement in hair and outfits, ultra-clean textures, dreamy cinematic lighting, realistic skin tones, elegant romantic festival mood captured beautifully.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；淡紫情侣落日屋顶依偎",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "淡紫情侣落日屋顶依偎",
+      "copy_title": "情侣+节庆+淡紫情侣落日屋顶依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:54.657900+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 6581,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:54.657900+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 6581,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_db14faea34d01b744ff9fc93_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:edeb61497fde15760810fadc",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2571",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Indian couple in coordinated royal blue outfits (woman in royal blue embroidered anarkali, man in royal blue kurta), standing close together while flying a colorful kite, rooftop decorated with traditional Gujarati torans, sky filled with vibrant patangs, soft golden sun flare behind them, natural wind effect in their clothes and hair, romantic candid moment, ultra-detailed skin texture, crisp fabric detailing, cinematic festive lighting, high-resolution Sankranti atmosphere.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；蓝衣情侣放飞彩色风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "蓝衣情侣放飞彩色风筝",
+      "copy_title": "情侣+节庆+蓝衣情侣放飞彩色风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:51.831857+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7246,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:51.831857+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7246,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_edeb61497fde15760810fadc_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f9b76e9862840e5db2ce2295",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2600",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Ultra-realistic 8K Makar Sankranti couple scene with EXACT faces from uploaded images.\r\nThe woman stands gracefully inside an intricately carved stone jharokha, smiling softly at the camera. She wears a maroon Indo-Western maxi gown made of Banarasi Brocade/Jacquard Silk, sleeveless, fitted bodice with deep U-shaped neckline, flared box-pleated skirt, and intricate golden floral/paisle motifs. She accessorizes with gold drop earrings and a delicate gold chain, holding a colorful kite. The handsome boyfriend stands behind her, holding her waist gently with one arm, wearing a white kurta-pajama with deep red bandhani dupatta and\r\nblack smartwatch, holding a colorful firki. Both look directly at the camera with warm, romantic expressions, Background shows flying kites, golden sunlight, and festive decorations - vibrant, joyful, and perfect for Makar Sankranti",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；石雕阳台情侣迎丰收节",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "石雕阳台情侣迎丰收节",
+      "copy_title": "情侣+节庆+石雕阳台情侣迎丰收节+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:47.779889+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7870,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:47.779889+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7870,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f9b76e9862840e5db2ce2295_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:42cdcc7b16382a567b57e575",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2565",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "A Marathi woman in a pink Paithani saree with magenta pallu and golden peacock motifs, wearing pearl nath, heavy temple earrings, layered gold necklace, jasmine gajra, and magenta glass bangles.\r\nShe is holding a beautiful brass plate filled with colorful tilgul, sugarcane cubes, and mini kites as décor.\r\nRooftop decorated with orange flags fluttering in wind, soft sun flare behind her, clear blue sky with flying kites, gentle breeze lifting the pallu, cinematic festive glow, ultra-realistic 2026 Sankranti portrait with rich Paithani textures.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；粉纱丽女性节庆盘迎风",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "粉纱丽女性节庆盘迎风",
+      "copy_title": "单人女性+节庆+粉纱丽女性节庆盘迎风+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:47.351058+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8200,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:47.351058+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8200,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_42cdcc7b16382a567b57e575_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a65feef5c6523090a384cc56",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2543",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "A young Indian woman in traditional saree holding a kite and smiling, Makar Sankranti theme, background of blue sky and rooftops, soft golden lighting, natural wind effect in hair, realistic skin tone, vibrant kite colors reflecting sunlight, cinematic portrait close-up, ultra-realistic face, DSLR lens detail, emotional and aesthetic festive feeling captured perfectly",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；米色毛衣女性芝麻甜点",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "米色毛衣女性芝麻甜点",
+      "copy_title": "单人女性+节庆+米色毛衣女性芝麻甜点+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:44.045018+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8463,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:44.045018+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8463,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a65feef5c6523090a384cc56_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a9fe7144ea14aafa3731221b",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2548",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Elegant Indian woman in pastel lavender chiffon saree, standing against a rooftop edge decorated with tiny marigold garlands, holding a designer kite with mirror-work detailing, soft golden sunlight illuminating her face, cinematic bokeh background of sky and rooftops, natural hair movement, ultra-realistic skin texture, glossy festive makeup look, HDR portrait style, magazine-style photography with warm tones.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；紫纱丽女性镜面风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "紫纱丽女性镜面风筝",
+      "copy_title": "单人女性+节庆+紫纱丽女性镜面风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:43.399814+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8663,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:43.399814+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8663,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a9fe7144ea14aafa3731221b_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:6cdd9db407aff3a1d8d7948c",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=1776",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "A young Indian couple joyfully flying colorful kites shaped like birds on a rooftop under a bright blue sky. The man, wearing stylish sunglasses and a light blue traditional kurta, holds a large vibrant kite\r\nwith blue, purple, and gold patterns, smiling confidently. Behind him, a woman dressed in a white ethnic outfit holds another colorful kite with rainbow patterns, smiling warmly. The sky is dotted with many kites flying high, symbolizing a festive of Makar Sankranti atmosphere. The scene captures happiness, culture, and celebration in bright daylight with vivid colors and a cheerful, energetic mood.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；青白情侣巨型彩鸟风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "青白情侣巨型彩鸟风筝",
+      "copy_title": "情侣+节庆+青白情侣巨型彩鸟风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:44.192989+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8433,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:44.192989+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8433,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_6cdd9db407aff3a1d8d7948c_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:53278889094da35668d435d3",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=1775",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "A young Indian couple flying a colourful kite shaped like a bird on a rooftop during sunset. The man, wearing an elegant cream-colored kurta and glasses, is joyfully flying the kite, while the woman beside him, dressed in a traditional saree with intricate patterns and a red blouse, holds the large spool of thread. The sky is filled with many kites, glowing under the warm golden-orange hues of the evening light. The background shows a cityscape of rooftops and water tanks, creating a festive of Makar Sankranti and serene atmosphere. The overall mood is cheerful, cultural, and vibrant, with soft natural lighting and cinematic depth of field.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；情侣屋顶放飞彩鸟风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "情侣屋顶放飞彩鸟风筝",
+      "copy_title": "情侣+节庆+情侣屋顶放飞彩鸟风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:40.063361+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8978,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:40.063361+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8978,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_53278889094da35668d435d3_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0955d14a163faf029e773218",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2556",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Indian man in white dhoti–kurta with an orange Pheta (traditional Marathi turban), holding a large bright orange kite in his hand, standing on a festive rooftop decorated with marigold garlands and toran. Background filled with people flying kites on nearby terraces, dozens of colorful kites in the clear blue sky, natural wind adding motion to the kites. Strong golden sunlight illuminating his face and outfit, realistic Indian skin tone, detailed fabric texture, vibrant festive atmosphere, cultural warmth, Marathi Sankranti theme captured perfectly in cinematic HDR style.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；橙头巾男性持橙色风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "橙头巾男性持橙色风筝",
+      "copy_title": "单人男性+节庆+橙头巾男性持橙色风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:39.584579+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 10651,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:39.584579+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 10651,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0955d14a163faf029e773218_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:98f5afe15bb84b40092a0ecc",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2563",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "A Marathi woman wearing a royal purple Nauvari saree with golden kanjeevaram border, traditional nath, jasmine gajra, gold temple jewelry, and green–gold bangles. She is holding a decorated brass thali filled with tilgul ladoos, sugarcane pieces, sesame chikki, and haldi-kumkum.\r\nRooftop decorated with saffron triangular flags, marigold torans, and scattered colorful patangs.\r\nSky is bright and clear with sunlight creating warm golden highlights on her saree folds, realistic skin texture, natural wind movement in pallu, cultural festive glow, ultra-detailed HDR Sankranti 2026 portrait.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；紫纱丽女性端节庆甜点",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "紫纱丽女性端节庆甜点",
+      "copy_title": "单人女性+节庆+紫纱丽女性端节庆甜点+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:35.820462+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 11057,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:35.820462+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 11057,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_98f5afe15bb84b40092a0ecc_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:cf8bd4b1489aa0291d8b3954",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2555",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Indian man in contemporary indo-fusion outfit (black kurta paired with a denim jacket), standing on a modern rooftop with a clear skyline view, holding a premium printed kite and manja spool, background filled with dozens of colorful kites flying in the sky, strong golden-hour sunlight adding warm glow, soft shadows on face, natural breeze creating motion in clothes and hair, vibrant patang colors reflecting sunlight, ultra-realistic Indian skin tone, DSLR lens detail, sharp edges, cinematic depth of field, stylish and modern Makar Sankranti festive portrait.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；牛仔男性屋顶彩绘风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "牛仔男性屋顶彩绘风筝",
+      "copy_title": "单人男性+节庆+牛仔男性屋顶彩绘风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:35.297871+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 11143,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:35.297871+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 11143,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_cf8bd4b1489aa0291d8b3954_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4f22bf5f3240a4d1b4efcda5",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=7077",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Create a photorealistic luxury New Year 2027 portrait poster, vertical 4:5, using the uploaded woman's face as the identity reference. Preserve her natural facial features, age, and skin\r\ntone.\r\nSUBJECT & POSE\r\nA glamorous woman positioned on the right side of the frame, captured in a chest-up, three-quarter portrait at eye level. Her torso is turned approximately 40° toward image-left, with the shoulder on image-right closest to the camera and the opposite shoulder receding behind her flowing hair. Both shoulders remain relaxed and lowered. Her face turns gently back toward the camera, head nearly upright with a subtle tilt toward image-right, chin naturally level, eyes looking directly into the lens, wearing a warm, graceful, teeth-visible smile.\r\nLong, softly waved hair in a loose half-up hairstyle with gentle crown volume and face-framing strands, cascading naturally down both sides of her chest. Champagne-gold off-shoulder satin gown with smooth horizontal folds around the upper arms, delicate gold stud earrings, defined eyelashes, soft-glam makeup, and glossy rosy-pink lips.\r\nLIGHTING & BACKGROUND\r\nT Nearly pure black studio background with subtle warm brown undertones. Concentrated golden backlighting from behind the upper-left side illuminates the outer strands of her hair. Soft, diffused frontal lighting creates warm, evenly illuminated facial features, gentle shadows, and a natural golden skin glow. Controlled satin reflections and rich contrast.\r\nCOMPOSITION & TYPOGRAPHY\r\nHer head sits close to the upper-right edge with minimal headroom. Reserve the left 45% of the frame for a centered gold typography block, beginning approximately 16% below the top edge. -\"2027\" - oversized, tall, elegant Didone serif numerals with dramatic thick-to-thin strokes\r\nand reflective metallic-gold gradients.\r\n- \"NAME\" - widely spaced uppercase gold serif lettering, customizable with any name. -A thin, tapered horizontal gold light streak.\r\n-\"THE GOLDEN ERA\" - smaller, widely spaced uppercase serif lettering. Render the text without quotation marks or brackets.\r\nSTYLE: Timeless luxury beauty portrait, warm black-and-gold palette, polished studio photography, realistic skin texture, silky hair detail, and sophisticated editorial finish.\r\nAvoid: Mirrored body orientation, frontal torso, exaggerated head tilt, raised chin, lifted shoulders, dramatic fashion poses, harsh highlights, excessive fabric folds, visible light sources, additional decorations, and watermarks.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；金衣女性黑底新年肖像",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "金衣女性黑底新年肖像",
+      "copy_title": "单人女性+节庆+金衣女性黑底新年肖像+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-22T04:20:02.197583+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 1291,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-22T04:20:02.197583+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 1291,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4f22bf5f3240a4d1b4efcda5_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:3341e2b732bbd6009c401b34",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/hello-2027-new-year-royal-attitude",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Create an ultra-realistic, premium cinematic New Year 2027 fashion portrait in vertical 9:16 aspect ratio, featuring a handsome young Indian man walking confidently along a beautiful ocean beach during a breathtaking golden sunset. Recreate the reference photograph's overall composition, walking pose, outfit styling, sunglasses, ocean background, sunset atmosphere, and luxury editorial photography aesthetic.\nFACE IDENTITY PRESERVATION – HIGHEST PRIORITY:\nUse the uploaded reference photograph as the exact facial identity source. Preserve the original person's face with maximum possible accuracy. Maintain the same face shape, forehead, natural hairline, eyebrows, eye shape, nose structure, lips, cheeks, jawline, facial proportions, natural asymmetry, beard and moustache pattern, and realistic skin texture. Do not replace, redesign, beautify, slim, reshape, whiten, or artificially modify his face. Do not generate a different person or generic AI model. The final photograph must clearly resemble the same person from the uploaded reference image.\nHAIRSTYLE AND APPEARANCE:\nMaintain thick, naturally voluminous, slightly curly black hair with realistic individual strands and natural texture. Give him a stylish, well-groomed masculine appearance. Add premium black rectangular sunglasses with dark lenses, naturally fitted to his face. Keep his original facial hair and natural skin complexion.\nOUTFIT AND FASHION STYLING:\nDress him in a premium crisp white oversized casual shirt with a stylish open collar and sleeves folded neatly up to the forearms. The shirt should have realistic cotton fabric texture and a relaxed luxury fit. Pair it with dark navy-black oversized cargo jeans featuring stylish side pockets, natural denim texture, and a modern wide-leg silhouette. Add clean premium white sneakers with realistic details. Include a classy black smartwatch and a subtle silver bracelet.\nPOSE AND BODY LANGUAGE:\nRecreate the same confident walking pose from the reference image. His left hand should rest casually inside his jeans pocket while his right arm hangs naturally beside his body. Show one foot slightly forward to create a realistic walking movement. Keep his shoulders relaxed, head naturally turned slightly toward the right, and expression calm, confident, and stylish. Maintain realistic body proportions and natural posture.\nBEACH AND OCEAN BACKGROUND:\nCreate a beautiful open beach with gentle ocean waves reaching the wet golden sand. Place the setting sun near the left side of the frame, close to the ocean horizon. Add a spectacular golden-orange sunset sky with soft clouds, warm sunlight, and beautiful reflections of sunlight across the wet sand. The ocean should look realistic with detailed waves and natural water reflections.\nNEW YEAR 2027 TYPOGRAPHY:\nAt the top of the image, prominently display the exact text: HAPPY NEW YEAR 2027. Use large, bold, premium 3D typography. Make the numbers 20 glossy metallic black and 27 vibrant glossy red, with beautiful silver-white outlines, realistic depth, subtle shadows, and stylish red brushstroke accents underneath. Keep the text perfectly spelled, sharp, readable, and professionally positioned without covering the man's head.\nLIGHTING AND COLOR GRADING:\nUse warm golden-hour sunlight, cinematic orange and golden highlights, realistic shadows, rich ocean blues, natural skin tones, and premium professional color grading. Create a beautiful contrast between the white shirt, dark cargo jeans, and glowing sunset background.\nCAMERA AND FINAL QUALITY:\nProfessional DSLR fashion photography, 85mm portrait lens appearance, sharp facial details, realistic hair strands, detailed clothing textures, natural depth of field, HDR lighting, ultra-realistic 8K quality, premium magazine-style composition, and authentic photographic realism.\nFinal output must be vertical 9:16, full-body walking portrait, complete sneakers visible, same original face identity, same hairstyle, same outfit concept, beautiful sunset beach, realistic ocean waves, and accurately written HAPPY NEW YEAR 2027 typography. Make the result look like an expensive professional New Year fashion campaign, not an illustration or artificial AI painting.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白衫男性海岸日落迎新年",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "白衫男性海岸日落迎新年",
+      "copy_title": "单人男性+节庆+白衫男性海岸日落迎新年+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:35.060900+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9363,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:35.060900+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9363,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_3341e2b732bbd6009c401b34_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9c1b530c8d5ee27aa6798ebd",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-new-journey-begins-2027-new-year-new-dreams-se",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Create an ultra-realistic, premium 9:16 vertical fashion portrait of the same woman from the uploaded reference photo. Preserve her exact original face identity with 100% facial resemblance, including face shape, eyes, eyebrows, nose, lips, cheeks, jawline, natural skin tone, and facial proportions. Do not change, replace, beautify, or reshape her face.\nShe is standing confidently beside a stylish black metal balcony railing in a breathtaking mountain landscape. Behind her are beautiful mist-covered green pine forests, distant mountains, and a magical golden sunset glowing on the horizon. The atmosphere should feel peaceful, luxurious, cinematic, and naturally beautiful.\nOutfit: oversized charcoal-grey to black gradient T-shirt with loose half sleeves, premium black cargo pants with detailed side pockets, and a modern black smartwatch. Accessories include elegant black rectangular sunglasses, a delicate bracelet, and small earrings.\nHairstyle: beautiful messy high bun with naturally falling loose strands framing her face, decorated with a delicate pearl hair accessory.\nPose: relaxed standing position, both hands gently joined in front of her waist, body facing slightly sideways, head turned naturally to the side, confident and elegant expression.\nLighting: soft golden-hour sunlight, realistic shadows, natural Indian medium skin complexion, cinematic color grading, professional DSLR photography, sharp facial details, realistic skin texture, shallow depth of field, beautiful background blur, premium fashion editorial quality, ultra-detailed 8K realism.\nAt the top, add bold black typography: \"365/365\" and large stylish \"2027\" with the subtitle \"A NEW JOURNEY BEGINS\". Keep text perfectly spelled, clean, centered, and professionally designed.\nMaintain the original reference face without alteration. Avoid artificial skin whitening, face distortion, extra fingers, blurry details, or incorrect text.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；山间女性跨年数字海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "山间女性跨年数字海报",
+      "copy_title": "单人女性+节庆+山间女性跨年数字海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:34.288601+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7455,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:34.288601+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7455,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9c1b530c8d5ee27aa6798ebd_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:62a6bdb4fa76e8574a0a00be",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/2027-new-beginning-1-365-welcome-new-year-royal-look",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Create an ultra-realistic, premium cinematic New Year 2027 poster using my uploaded reference photo as the ONLY face and identity reference.\nIMPORTANT FACE PRESERVATION: \nKeep my original face 100% identical to the uploaded photo. Preserve my exact facial structure, eyes, nose, lips, jawline, beard, hairstyle, skin tone, and natural facial details. Do not change my identity or generate a different face. Face should be BIG, prominent, sharp, clearly visible and highly detailed. Make the face larger and more attractive in the composition while maintaining my real identity. No face distortion, no artificial beauty filter, no face swapping.\nPOSE & OUTFIT: \nA stylish, confident young man sitting on a luxurious white royal Chesterfield sofa. Wearing a premium white formal shirt, black trousers, white sneakers, black sunglasses and a stylish wristwatch. One leg crossed over the other, one hand adjusting sunglasses, relaxed royal attitude. A beautiful bouquet of red roses with black wrapping placed beside him.\nBACKGROUND & ENVIRONMENT: \nDramatic deep teal and dark blue cloudy sky, cinematic atmosphere, beautiful flying black birds in the sky, lush green grass beneath the sofa. A stunning outdoor fantasy landscape with professional studio-quality lighting.\nTEXT DESIGN: \nAt the top write: \n\"1/365 WELCOME\" \nBelow it, huge bold metallic white textured typography: \n\"2027\" \nUnderneath write: \n\"NEW BEGINNING\" \nUse elegant spacing, premium typography, clean alignment and realistic text.\nCAMERA & QUALITY: \nProfessional DSLR photography, 85mm portrait lens, sharp facial focus, realistic skin texture, cinematic color grading, HDR, ultra-detailed, 8K quality, premium advertising photography, natural body proportions, realistic shadows, luxury editorial poster design.\nCOMPOSITION: \nVertical 9:16 Instagram story poster. Keep the face large, clearly visible and in sharp focus. The subject should dominate the lower half of the poster. Keep enough negative space at the top for the 2027 typography.\nFINAL RESULT: \nA breathtaking, luxurious, professional New Year 2027 welcome poster with my exact original face and identity.\nNEGATIVE PROMPT: \nDifferent face, changed identity, small face, blurry face, distorted eyes, deformed hands, extra fingers, bad anatomy, artificial skin, cartoon, painting, low resolution, watermark, misspelled text, duplicate person, unrealistic body proportions.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；草地白沙发男性新年照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "草地白沙发男性新年照",
+      "copy_title": "单人男性+节庆+草地白沙发男性新年照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:34.171381+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 4457,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:34.171381+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 4457,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_62a6bdb4fa76e8574a0a00be_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:db16f4d66676c7d8059c28a4",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/2026-to-2027-split-portrait-ai-photo-editing-telugu-new-year-prompt",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Create a realistic split portrait using my photo. Left half: black & white with \"2026\" and \"Oopirinee Vadilesthuna..\" Right half: full colour with \"2027\" and \"Oohalloo Jeevisthuna..\". Add a torn-paper center split. Keep my face, outfit, pose and background unchanged. Cinematic, aesthetic, high-quality Instagram reel edit, 9:16 ratio.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；男性灰彩撕纸跨年双脸",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "男性灰彩撕纸跨年双脸",
+      "copy_title": "单人男性+节庆+男性灰彩撕纸跨年双脸+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:33.603221+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 4670,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:33.603221+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 4670,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_db16f4d66676c7d8059c28a4_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:dc4031c323ea107a45ad5537",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/new-year-2027-girl-garden-portrait-ai-photo-editing-prompt-realistic-dslr-look",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "A beautiful realistic DSLR portrait of a young Indian woman wearing a simple pastel sweater and blue jeans, standing in a garden on New Year 2027, natural open hair, gentle smile, soft winter sunlight, realistic skin texture, candid photography, 85mm lens, 4K. Preserve uploaded face identity. SB PROMPT HUB watermark.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；粉衣女性花园新年黑板",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "粉衣女性花园新年黑板",
+      "copy_title": "单人女性+节庆+粉衣女性花园新年黑板+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:33.299731+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7233,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:33.299731+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7233,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_dc4031c323ea107a45ad5537_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:84abddf8b3577449d921e698",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/new-year-2027-luxury-3d-typography-fashion-photoshoot-ultra-realistic-editorial-portrait",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "NEW YEAR 2027 – LUXURY 3D TYPOGRAPHY FASHION PHOTOSHOOT | ULTRA-REALISTIC EDITORIAL PORTRAIT Transform my uploaded original photograph into an ultra-realistic, premium fashion editorial studio photoshoot inspired by the reference image. 1. FACIAL IDENTITY – ABSOLUTE PRIORITY Use my uploaded original photograph as the ONLY facial identity reference. - Preserve my exact facial structure, eyes, nose, lips, jawline, beard and moustache. - Maintain my original hairstyle, skin tone and natural facial proportions. - Do not modify, beautify, reshape or replace my face. - Ensure my face looks naturally integrated into the final photograph. - Maintain realistic head-to-body proportions. 2. MAIN CONCEPT – NEW YEAR 2027 Create a stylish, modern New Year fashion photoshoot featuring me sitting casually on enormous 3D typography displaying: \\\\NEW YEAR 2027\\\\ - The words NEW YEAR should be created using massive, oversized, three-dimensional architectural typography. - Position the text prominently in the lower half of the composition. - Make the letters thick, elegant, sculptural and premium. - Include 2027 as a beautifully integrated 3D element. - I should be sitting casually on top of the oversized typography. - One leg should be bent naturally while the other hangs comfortably. - My posture should look confident, relaxed and fashionable. 3. OUTFIT & STYLING Dress me in a premium contemporary streetwear outfit: - Stylish mustard-yellow or camel-coloured jacket. - Black hoodie underneath. - Slim-fit black jogger trousers. - Premium black leather combat boots. - Modern fashionable accessories. - Natural, confident editorial expression. 4. PROPS & DETAILS - Include a takeaway coffee cup in one hand. - Natural relaxed hand positioning. - Realistic fabric textures and jacket detailing. - Premium fashion magazine styling. 5. BACKGROUND & ENVIRONMENT - Minimalist luxury photography studio. - Warm beige and soft taupe background. - Neutral beige studio flooring. - Large sculptural 3D typography in ivory and cream. - Soft natural studio shadows. - Elegant, uncluttered composition. 6. LIGHTING & PHOTOGRAPHY - Professional fashion editorial photography. - High-end DSLR camera quality. - Soft cinematic studio lighting. - Realistic skin texture. - Natural shadows and highlights. - Sharp facial details. - Premium luxury campaign aesthetics. - Full-body vertical portrait composition. 7. FINAL IMAGE QUALITY The final result must look like an actual professional New Year fashion campaign photograph, not an AI-generated illustration. Avoid: - Facial identity changes. - Artificial skin smoothing. - Distorted fingers or limbs. - Incorrect body proportions. - Misspelled typography. - Flat or unrealistic 3D letters. - Cartoon or painting effects. - Unnatural lighting. \\\\FINAL RESULT:\\\\ A sophisticated, luxury New Year 2027 editorial portrait with me confidently seated on enormous 3D typography spelling NEW YEAR 2027, creating a premium fashion-magazine-style celebration photograph.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黄夹克男性坐新年巨字",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "黄夹克男性坐新年巨字",
+      "copy_title": "单人男性+节庆+黄夹克男性坐新年巨字+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:32.875205+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9398,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:32.875205+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9398,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_84abddf8b3577449d921e698_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:974f6150d817c340408175bf",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/2027-happy-new-year",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "\"A young man with your face, wearing a dark turtleneck, holding glowing text that reads '2027' ' Happy New year' in his hands. The scene is dark, with the glowing text illuminating his face and hands. The style is a realistic photograph with dramatic, low-key lighting.\"",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黑衣男性掌托金色新年",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "黑衣男性掌托金色新年",
+      "copy_title": "单人男性+节庆+黑衣男性掌托金色新年+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:32.455282+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8788,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:32.455282+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8788,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_974f6150d817c340408175bf_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ba910a9fe452ad0482ede7fa",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/luxury-new-year-2027-king-portrait",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "PROMPT: ULTRA-REALISTIC LUXURY NEW YEAR 2027 KING PORTRAIT – EXACT REFERENCE RECREATION\nCreate an ultra-realistic, premium cinematic New Year 2027 poster using my uploaded photograph as the exact face and identity reference. Recreate the same seated royal pose, black leather throne, white angel wings, outfit, lighting, background and overall composition.\n1. FACE & IDENTITY – ABSOLUTE PRIORITY\nUse my uploaded photo as the only face reference. Preserve my exact facial identity, face shape, forehead, hairstyle, eyebrows, eyes, nose, lips, cheeks, jawline, beard, moustache and natural Indian skin tone. Maintain realistic skin pores and facial texture. No face swapping errors, no beautification, no artificial whitening or smoothing.\n2. POSE & BODY POSITION\nA stylish young Indian man sitting confidently on a magnificent oversized black royal leather throne.\n- Relaxed royal sitting posture. \n- One leg crossed naturally over the other. \n- Right hand raised toward the sunglasses, gently holding their frame. \n- Left hand resting naturally on the crossed leg. \n- Calm, confident and stylish facial expression. \n- Looking directly toward the camera. \n- Full-body portrait with both shoes visible.\n3. OUTFIT & ACCESSORIES\n- Premium white button-down shirt with top buttons casually open. \n- Sleeves rolled up to the elbows. \n- Black slim-fit formal trousers. \n- Clean white premium sneakers. \n- Stylish black rectangular sunglasses. \n- Elegant silver chain necklace. \n- Premium silver wristwatch. \n- Silver bracelet on the right wrist. \n- Natural fabric folds and realistic clothing texture.\n4. ROYAL THRONE\nA massive luxurious black leather king throne with:\n- Tall wingback design. \n- Intricate carved dark wooden frame. \n- Glossy black polished wooden details. \n- Deep black padded leather upholstery. \n- Decorative silver metallic nailhead studs. \n- Beautifully detailed curved armrests and carved legs. \n- Premium royal furniture aesthetic.\n5. GIANT WHITE ANGEL WINGS\nTwo enormous, realistic white feathered angel wings emerging symmetrically from behind the throne.\n- Beautiful layered white feathers. \n- Highly detailed individual feather textures. \n- Wings spread widely toward both sides. \n- Soft white highlights and subtle silver reflections. \n- Majestic fantasy atmosphere.\n6. NEW YEAR 2027 BACKGROUND & TEXT\nPure deep-black cinematic studio background.\nAt the top center, add beautifully designed, clearly readable typography:\n- Happy – elegant white handwritten cursive lettering. \n- New Year – large luxurious golden gradient calligraphy with a subtle red underline. \n- 2027 – extremely large metallic silver-white 3D numbers with gold bevel edges, realistic reflections, deep dimensional shadows and a soft golden glow.\nAdd two beautiful golden fireworks bursting in the upper left and upper right corners. Include tiny glowing golden sparks and subtle light particles around the typography.\n7. LIGHTING & PHOTOGRAPHY\nProfessional cinematic studio lighting, dramatic soft key light on the face, subtle golden rim lighting around the throne and wings, realistic shadows, high contrast, premium luxury poster color grading, sharp facial details and realistic skin texture.\n8. CAMERA & COMPOSITION\nVertical 9:16 aspect ratio, full-body seated portrait, subject perfectly centered, throne fully visible, both shoes inside the frame, balanced symmetrical composition, professional DSLR photography, 85mm portrait lens, ultra-detailed 8K photorealistic quality.\n9. NEGATIVE PROMPT\nNo face alteration, no different identity, no cartoon, no anime, no CGI appearance, no plastic skin, no excessive skin smoothing, no extra fingers, no missing fingers, no deformed hands, no extra limbs, no duplicate wings, no distorted throne, no incorrect crossed legs, no cropped shoes, no blurry face, no misspelled text, no incorrect year, no watermark, no unwanted logo.\nFINAL RESULT: A stunning, ultra-realistic luxury New Year 2027 king-style poster featuring me sitting confidently on a majestic black royal throne, surrounded by giant white angel wings, golden fireworks and premium 3D Happy New Year 2027 typography. Preserve my exact original face and identity.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白衣女性羽翼新年王座",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "白衣女性羽翼新年王座",
+      "copy_title": "单人女性+节庆+白衣女性羽翼新年王座+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:31.622809+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 6261,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:31.622809+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 6261,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ba910a9fe452ad0482ede7fa_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:2e1690dc79e4fdc87f905cab",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/festive-outdoor-new-year-2027-casual-fashion-portrait",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "COMPLETE IMAGE GENERATION PROMPT: \nIMPORTANT: I am providing my own personal reference photograph. Please recreate my photograph in exactly the same visual style, fashion, outfit, pose, camera angle, lighting, composition and background described in this prompt. \nUse my uploaded personal photograph as the ONLY source of my facial identity. \nPreserve my original face and identity with the highest possible accuracy. \nSTRICT FACE IDENTITY PRESERVATION: \nDo not change my facial identity. \nDo not modify my original face shape or facial structure. \nPreserve my exact eyes, nose, lips, eyebrows, ears and jawline. \nMaintain my original skin tone and natural skin texture. \nPreserve my original beard, moustache and hairstyle. \nDo not apply beauty filters or artificial facial enhancements. \nDo not make me look like another person. \nDo not generate a new or different face. \nIMPORTANT REFERENCE STYLE RULE: \nRecreate the exact visual styling of the original analyzed photograph using my own uploaded face and identity. Keep the background, location, clothing, accessories, pose, lighting, camera composition and other visual elements as close as possible to the original reference style. Do not replace, redesign or unnecessarily modify the original background or styling. The final result must look as if I personally participated in the original photoshoot. \nVISUAL SCENE & STYLING DESCRIPTION: \nA candid, medium-shot outdoor lifestyle fashion portrait of me standing upright in a relaxed, confident posture, facing forward with my head turned slightly to my left (viewer's right) and wearing a warm, natural, cheerful smile. I am wearing classic black wayfarer-style sunglasses. \nI am dressed in a crisp white long-sleeve crewneck cotton sweatshirt with ribbed collar, cuffs, and waistband, featuring realistic fabric folds and sleeves pushed slightly up near the wrists. Centered on the front chest of the sweatshirt is a vibrant graphic print of two clinking champagne flutes filled with golden bubbly champagne against an artistic watercolor splash of blue, gold, and yellow speckles. Directly beneath the glasses is bold black lettering reading \"HAPPY NEW\" on the first line, smaller bold black \"YEAR\" centered underneath, and large bold numbers \"2027\" below in a glossy metallic blue, white, and red-orange gradient with a thin blue outline. I am wearing dark black casual pants and a sleek matte black analog wristwatch with a black dial and black strap on my left wrist. Both of my hands are tucked casually into the front pockets of my black pants. \nThe setting is a bright outdoor daytime environment with lush green trees and foliage alongside the softly blurred exterior of a modern white and beige building in the background. Shot at eye level from the upper hips up, centered composition, captured on an 85mm portrait lens with a wide aperture creating a very shallow depth of field and smooth, creamy bokeh. Illuminated by soft, diffused natural daylight with even exposure, gentle highlights on the face and white fabric, natural shadows in the sleeve creases, clean bright color grading, crisp contrast, and true-to-life tones. \nCreate an ultra-realistic, premium-quality, professional 8K UHD fashion photograph with highly detailed textures, realistic lighting, natural skin details and professional photography quality. \nNEGATIVE PROMPT: \nNo face change, no identity change, no face swap, no facial reconstruction, no altered facial features, no different background, no different outfit, no unwanted pose changes, no artificial skin, no beauty filter, no cartoon effect, no unrealistic anatomy, no distorted hands, no extra fingers, no blurry face, no low-quality output, no misspelled text, no distorted typography.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；男性白卫衣印新年双杯",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "男性白卫衣印新年双杯",
+      "copy_title": "单人男性+节庆+男性白卫衣印新年双杯+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:43+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:30.875217+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 6656,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:30.875217+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 6656,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_2e1690dc79e4fdc87f905cab_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a5dae306313a4c9a60f39969",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/cinematic-goodbye-2026-welcome-2027-poster-is-ready-in-a-vertical-9-16-format-with-a-gold-and-black-new-year-theme",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "i、和2026/Welcome 2027 split poster of South Asian man in black zip hoodie, white tee, black cargo pants, white sneakers, walking forward with glowing golden energy line; dark snowy clock & bare tree left with \"Goodbye 2026\" checklist; sunset skyline & \nfireworks right with crown and \"Welcome 2027\" \nchecklist; \"New Year... New Chapter... New Me.\" and \n\"Happy New Year 2027! 0\", 8k--ar 9:16",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；男性穿越灰金跨年双景",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "男性穿越灰金跨年双景",
+      "copy_title": "单人男性+节庆+男性穿越灰金跨年双景+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:30.716400+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9618,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:30.716400+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9618,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a5dae306313a4c9a60f39969_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:b9f7cbd4757d7e244b6e4b1f",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/auracreation-happy-new-year-2027-cinematic-poster-is-ready-in-a-premium-black-and-gold-royal-style",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "> @dasaashu 🤍😎🤍✨🤍✨😎🤍 Prompt: A cinematic 9:16 vertical New Year poster featuring the woman from the provided face reference image with a 100% exact facial match and natural skin texture, seated comfortably in a grand, tufted black leather armchair against a solid deep black background. Her face, eyes, eyebrows, nose, lips, and gentle warm expression are clearly visible without sunglasses, with a small bindi and natural red lip tint.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黑金新年男性王座写真",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "黑金新年男性王座写真",
+      "copy_title": "单人男性+节庆+黑金新年男性王座写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:30.703624+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5851,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:30.703624+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5851,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_b9f7cbd4757d7e244b6e4b1f_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:2ca4604e8e8278a955b1e18d",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/luxury-new-year-editorial-poster-chatgpt-prompt",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Create an ultra-realistic luxury New Year 2027 editorial poster using the reference image as a composition guide. \nMain Character: \nA beautiful 22–25-year-old Indian woman with authentic Indian facial features, warm natural skin tone, expressive dark eyes, long flowing wavy black hair, a cute gentle smile and elegant feminine appearance. Create a completely NEW and unique face. Do not copy the reference model’s face. \nOutfit: Beautiful premium pink embroidered Indian salwar kameez with matching trousers and a flowing dupatta. Elegant traditional embroidery, delicate earrings, subtle makeup and natural beauty. \nPose: \nFull-body standing portrait, relaxed natural posture, both hands gently clasped together in front of her waist. Natural fingers, realistic anatomy, no exaggerated gestures. \nComposition: \nThree large black-and-white portraits of the same woman on the left side. \nTorn handmade paper collage effect. One colorful full-body portrait in the foreground. \nPremium beige textured paper background. \nSoft cinematic lighting and realistic shadows. \nTypography: \nReplace all birthday text with elegant New Year typography: \n“HAPPY NEW YEAR” \n“2027” — large metallic rose-gold 3D serif typography. \n“A NEW YEAR. A NEW CHAPTER.” \n“LET YOUR DREAMS BLOOM.” \nPixPrompt.in Branding: \nAdd a sophisticated small “PixPrompt.in” signature at the bottom. \nVisual Quality: Ultra-realistic photography, luxury fashion magazine aesthetic, sophisticated editorial layout, beautiful details, realistic skin texture, professional color grading, 9:16 vertical poster, 4K quality. \nImportant: No birthday text, no birthday cake, no old model face, no awkward hand gestures, no extra fingers, no watermark.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；粉衣女性新年四影海报",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "粉衣女性新年四影海报",
+      "copy_title": "单人女性+节庆+粉衣女性新年四影海报+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:29.813823+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 4989,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:29.813823+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 4989,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_2ca4604e8e8278a955b1e18d_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a160cffbbcb911e9e4f5a622",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/tranding-viral-happy-new-year-2027",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Prompt: Recreate this graphic by masking multiple outdoor portraits of yourself inside large 3D gold-extruded \"2027\" numbers, letting your head and shoulders pop slightly out of the top edges for a 3D effect. Layer everything over a dark, smoky background with glowing embers, script \"Happy New Year\" text at the top, and a small full-body hiker silhouette standing on a mountain peak at the bottom center. \nfyp trending viral Happynewyear 2027",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；新年数字内男性多重写真",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "新年数字内男性多重写真",
+      "copy_title": "单人男性+节庆+新年数字内男性多重写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:29.814451+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 6683,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:29.814451+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 6683,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a160cffbbcb911e9e4f5a622_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:6502cd7e209be35c8ba0204a",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/myphotoprompts-for-new-year-photo-prompt",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Hyper-realistic New Year beach celebration portrait, tall vertical portrait size, full photo details captured, same tall framing as uploaded photo, rest all fresh clean version. Same young girl, same slim oval face shape, same thick eyebrows, same straight nose, same soft pink lips with happy smile, same light warm fair skin tone with natural texture, no face change, no beautification, no filter. Black hair tied in messy high bun on top, few loose strands falling on face, natural shine.\nWearing light blue and white thin vertical striped shirt, collar shirt, open front, full sleeves rolled up to elbows, loose fit, soft cotton fabric with realistic thin stripes texture and folds. Wearing plain white round neck t-shirt inside. Wearing light blue cargo jeans, wide-leg baggy fit, side cargo pockets, faded wash, soft denim fabric with realistic folds. Wearing white sneakers, clean lace-up. Wearing silver frame sunglasses with dark lenses. Wearing thin bracelet on right wrist, silver watch on left wrist.\nPose full details, full body leaning shot, leaning on green trash bin, left elbow resting on bin lid, right hand raised up holding silver confetti popper blasting colorful confetti, legs crossed at ankles, head tilted slightly, looking at camera with joyful celebratory smile expression.\nProps and background full details, large shiny gold foil balloons \"2027\" floating in sky above, smaller shiny gold foil balloons \"2026\" stuffed inside open green wheeled trash bin with white trash icon, colorful confetti pieces flying in air and scattered on sand, sandy beach, calm sea behind, glowing orange sunset sun low on horizon on left, sun reflection on water, orange pink and blue cloudy sky, few blurred people on beach in far background, warm festive golden hour mood.\nSharp focus on face and striped shirt and gold balloons, crisp hair strands visible, realistic fabric texture of striped cotton shirt and denim jeans, realistic shiny metallic foil balloon texture and confetti sparkle, realistic green plastic bin texture, soft natural golden hour sunlight with gentle glow and shadows, fresh natural cinematic blue and gold color grading, professional outdoor New Year photoshoot quality, full image sharp from top to bottom, no crop, no blur edges. Add small clean copyright watermark text \"myphotoprompts.com\" in bottom right corner, white semi-transparent stylish font.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；女性扔旧年迎新年气球",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "女性扔旧年迎新年气球",
+      "copy_title": "单人女性+节庆+女性扔旧年迎新年气球+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:29.813141+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7712,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:29.813141+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7712,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_6502cd7e209be35c8ba0204a_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dhcghepka2I",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dhcghepka2I/",
+      "creator": "cinetale.duo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T03:53:58+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T03:53:58+00:00",
+      "caption": "Comment prompt ✨ \n#newyear2027 #BabyPhotography #BabyReels #newyear #prompt",
+      "description": "@cinetale.duo 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；奶油连体衣宝宝灯串跨年",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/cinetale.duo/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "节庆",
+      "image_description": "奶油连体衣宝宝灯串跨年",
+      "copy_title": "宝宝儿童+节庆+奶油连体衣宝宝灯串跨年+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T03:56:42+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:40:01.138676+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": 0,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:40:01.138676+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": 0,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dhcghepka2I_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:864ea1749a156dc37d9a14fd",
       "platform": "other",
