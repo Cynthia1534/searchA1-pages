@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T02:54:47+00:00",
+  "generated_at": "2026-12-28T01:25:44+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,3288 @@
     ]
   },
   "export_stats": {
-    "formal": 2995,
+    "formal": 3037,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2654,
+    "confirmed_duplicates_skipped": 2696,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:864ea1749a156dc37d9a14fd",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=6189",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create an ultra-realistic, adorable cinematic photograph of two little Indian siblings, a 2–3-year-old toddler brother and his 2–3-year-old sister, celebrating Bhai Dooj together.\r\n\r\nThe little brother is sitting comfortably on a beautiful traditional wooden chowki, wearing a charming ivory silk kurta-pajama with a tiny embroidered golden waistcoat. He has soft baby cheeks, naturally styled black hair and an innocent happy smile.\r\n\r\nHis adorable little sister is sitting beside him, wearing a gorgeous red and mustard-yellow traditional lehenga choli with delicate golden embroidery, tiny matching bangles, cute earrings and two little ponytails decorated with red ribbons.\r\n\r\nThe sister is lovingly applying a tiny red tilak on her brother's forehead with her little finger. The brother is looking at her with a sweet innocent smile. A beautifully decorated golden puja thali filled with roli, rice grains, tiny sweets, marigold petals and a glowing diya is placed in front of them.\r\n\r\nThe setting is a luxurious traditional Indian courtyard decorated with marigold flowers, brass diyas, colorful rangoli and warm festive lights.\r\n\r\nCapture their innocent sibling chemistry, adorable facial expressions and natural toddler gestures. Both children should look like real 2–3-year-old toddlers, with realistic baby proportions and soft chubby cheeks.\r\n\r\nProfessional DSLR photography, cinematic warm lighting, beautiful composition, shallow depth of field, realistic skin texture, vibrant festive colors, 8K ultra-photorealistic quality.\r\n\r\nPreserve the exact facial identity of both children from their respective reference images. Do not change their faces, hairstyles or skin tones.\r\n\r\nVertical 4:5 portrait, no cartoon, no artificial expressions, no extra fingers.\r\nFace same as reference image.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；节庆兄妹点额温馨互动",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "节庆兄妹点额温馨互动",
+      "copy_title": "亲子家庭+亲子家庭写真+节庆兄妹点额温馨互动+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:52+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:02:46.622863+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 6873,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:02:46.622863+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 6873,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_864ea1749a156dc37d9a14fd_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1bd57a14a247d978270ee7c7",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=6187",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create a breathtakingly cute, ultra-realistic photograph of two adorable Indian toddler siblings, a little brother and sister aged 2–3 years, celebrating Bhai Dooj in a beautiful flower garden.\r\n\r\nThe little brother is wearing a pastel mint-green kurta with a cream-colored Nehru jacket and tiny traditional mojari shoes. He is sitting on a small decorated garden bench, smiling sweetly at his sister.\r\n\r\nHis little sister is dressed in a beautiful pink floral lehenga with a delicate golden border, a matching dupatta, tiny pearl earrings and cute bangles. Her soft black hair is styled in two adorable braids with little floral clips.\r\n\r\nShe gently places a red tilak on her brother's forehead while holding a small traditional puja thali decorated with rose petals, sweets, rice and a tiny diya.\r\n\r\nThe brother holds a small gift box wrapped in golden paper, ready to give his sister. Both children are sharing a spontaneous, joyful moment, looking at each other with innocent smiles.\r\n\r\nSurround them with beautiful blooming flowers, green grass, pastel decorations, marigold garlands and dreamy golden sunlight.\r\n\r\nWide-medium full-body composition, natural toddler poses, genuine childhood expressions, beautiful Indian festive styling, professional cinematic photography, 85mm lens, soft natural light, detailed textures, realistic skin, 8K quality.\r\n\r\nExact face match with both uploaded reference photos. Maintain original facial features, hairstyle and skin tone. Children must look 2–3 years old, not older.\r\n\r\nVertical 4:5, photorealistic, no illustration, no face alteration.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；花园兄妹点额互赠礼物",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "花园兄妹点额互赠礼物",
+      "copy_title": "亲子家庭+亲子家庭写真+花园兄妹点额互赠礼物+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:52+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:02:43.217832+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9880,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:02:43.217832+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9880,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1bd57a14a247d978270ee7c7_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:78c379f2e085a1b6931fa436",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5407",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Divine newborn baby Krishna just born in the dark Mathura prison cell, lying on a soft white cloth, glowing with soft golden divine light, curly dark hair, peaceful face, tiny hands and feet, golden jewelry faintly visible. Mother Devaki looking at him with tears of love and fear, father Vasudeva standing protectively nearby, chains on their hands, dim oil lamp lighting the stone prison walls, mystical divine aura surrounding the baby, soft volumetric light, highly detailed, cinematic, spiritual atmosphere, 8k photorealistic.\r\nFace same as reference image. Ratio 4:5",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；父母烛光下守护摇篮婴儿",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父母烛光下守护摇篮婴儿",
+      "copy_title": "亲子家庭+亲子家庭写真+父母烛光下守护摇篮婴儿+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:52+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:02:42.945982+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5661,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:02:42.945982+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5661,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_78c379f2e085a1b6931fa436_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a636a282cf4efe2e5c3bce60",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5918",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Using the attached image as a strict visual reference, recreate the scene with @promptpixa absolute accuracy and zero creative deviation. Ultra-realistic professional maternity portrait of the exact faces in the picture, vertical 4:5. Young Indian mother holding her sleeping infant in a tender side-profile moment, gently kissing the baby's forehead, eyes closed. Mother in silver silk saree, matching blouse, low braided bun with white jasmine gajra, minimal gold jewelry, natural warm makeup.\r\nFace same as the reference image. Ratio 4:5",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；银纱丽母亲怀抱熟睡宝宝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "银纱丽母亲怀抱熟睡宝宝",
+      "copy_title": "亲子家庭+亲子家庭写真+银纱丽母亲怀抱熟睡宝宝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:52+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:02:39.182755+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 822,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:02:39.182755+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 822,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a636a282cf4efe2e5c3bce60_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ee703d62fd80c9fd34985bc0",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4500",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "A HEARTWARMING, CINEMATIC FULL-BODY SHOT\r\nOF A JOYFUL 9-MONTH-OLD BABY BOY TAKING HIS FIRST STEPS ON LUSH GREEN GRASS IN A SUN-DRENCHED PARK, SMILING BRIGHTLY. A LOVING FATHER IS CROUCHING BEHIND HIM, GENTLY HOLDING THE BABY'S TINY HANDS TO GUIDE HIM. THE BABY IS WEARING LIGHT BEIGE STRIPED OVERALLS OVER A WHITE T-SHIRT, AND THE FATHER IS IN A CASUAL BEIGE T-SHIRT AND DENIM SHORTS. GOLDEN HOUR SUNLIGHT FILTERS THROUGH THE LUSH GREEN TREES IN THE BACKGROUND, CREATING A BEAUTIFUL WARM GLOW AND A SOFT BOKEH EFFECT. SHOT ON A LEICA 50MM LENS, F/1.8, SHALLOW DEPTH OF FIELD, PROFESSIONAL LIGHTING, 8K RESOLUTION,\r\nPHOTOREALISTIC\r\nFace same as reference image Ratio 4 :5",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；父亲牵宝宝草地学步",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父亲牵宝宝草地学步",
+      "copy_title": "亲子家庭+亲子家庭写真+父亲牵宝宝草地学步+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:52+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:00:09.336416+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 3668,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:00:09.336416+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 3668,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ee703d62fd80c9fd34985bc0_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:080da02c327908add486579d",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5444",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "A STUDIO PORTRAIT OF AN INDIAN MOTHER AND HER BABY BOY DRESSED AS LORD KRISHNA IN A TRADITIONAL JANMASHTAMI SETUP.\r\nCHILD'S COSTUME: CUTE TODDLER WEARING A RICH RED AND GOLD SILK DHOTI, LAYERED WHITE PEARL NECKLACES, ARMLETS, AND A ORNATE GOLDEN CROWN (MUKUT) FEATURING A SMALL PEACOCK FEATHER, HOLDING A SMALL DECORATIVE FLUTE. MOTHER'S ATTIRE: ELEGANT RED SILK SAREE WITH GOLD BORDER WORK, CONTRASTING DEEP GREEN\r\nELBOW-LENGTH BLOUSE, TRADITIONAL TEMPLE\r\nJEWELRY SET, GREEN GLASS BANGLES, NOSE RING, AND MAANG TIKKA.\r\nBACKGROUND & STUDIO PROPS: WARM BROWN BACKGROUND DECORATED WITH VERTICAL YELLOW AND ORANGE MARIGOLD FLOWER GARLANDS, A TALL BRASS OIL LAMP (DIYA) ON THE LEFT, A SMALL PAINTED BUTTER POT WITH COTTON ON THE RIGHT, SOFT STUDIO LIGHTING, HIGH DETAIL, 8K RESOLUTION, CINEMATIC WARMTH.\r\nFace same as reference image. Ratio 4:5.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；红纱丽母亲抱节庆萌娃",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "红纱丽母亲抱节庆萌娃",
+      "copy_title": "亲子家庭+亲子家庭写真+红纱丽母亲抱节庆萌娃+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:00:08.852387+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 1862,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:00:08.852387+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 1862,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_080da02c327908add486579d_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1bff177f124cbfe6a034c2d5",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5367",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "YOUNG INDIAN MOTHER IN A MUSTARD-YELLOW COTTON SAREE WITH A THIN GOLD BORDER, SITTING CROSS-LEGGED DIRECTLY ON A JUTE/COTTON FLOOR MAT IN A HOME COURTYARD CORNER NEAR AN OPEN DOOR, SUNLIGHT ENTERING AT A LOW ANGLE FROM OUTSIDE. HER NEWBORN, DRESSED AS BABY KRISHNA WITH A JEWELLED GOLD CROWN, PEACOCK FEATHER, LAYERED PEARL NECKLACES AND A SMALL GOLD FLUTE PLACED NEAR HIS HAND, LIES ACROSS HER LAP WHILE SHE ADJUSTS HIS CROWN GENTLY WITH TWO FINGERS, EYES FOCUSED TENDERLY ON HIM. NATURAL DAYLIGHT ONLY, TRUE NEUTRAL COLOR BALANCE, NO ARTIFICIAL WARM/ORANGE GRADING, COLORS SLIGHTLY MUTED AND REALISTIC-RAW, UNCORRECTED EXPOSURE LOOK, MINOR NATURAL SHADOW UNDER THE DOORFRAME. BACKGROUND SHOWS A PLAIN WALL WITH A HANGING TULSI MALA, NO STUDIO PROPS. SLIGHT MOTION BLUR ON A LOOSE HAIR STRAND FOR REALISM, HYPERREALISTIC PHONE-SHOT PHOTOGRAPHY, VERTICAL 4:5 RATIO, HD ULTRA-REALISTIC PHOTOGRAPHY.\r\nFace same as reference image.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黄纱丽母亲为宝宝戴冠",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黄纱丽母亲为宝宝戴冠",
+      "copy_title": "亲子家庭+亲子家庭写真+黄纱丽母亲为宝宝戴冠+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:00:05.152170+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 2750,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:00:05.152170+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 2750,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1bff177f124cbfe6a034c2d5_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:d13b6a409f1cd2a6df54554a",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5393",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create an ultra-realistic cinematic 9:16 portrait of a beautiful Indian mother lovingly holding her laughing baby dressed as Bal Krishna, matching the reference composition and pose. Mother wears a rich mustard-gold embroidered saree with a golden veil, heavy traditional gold jewellery, maang tikka, nose ring, bangles and intricate mehndi. Baby wears a golden-yellow dhoti, Krishna jewellery, jeweled peacock-feather crown, Vaishnav tilak and holds a small flute.\r\nSet them in a dreamy Vrindavan-inspired garden with flowers, lush trees, a marble pavilion and swans in the background. Warm golden-hour sunlight, soft bokeh, natural skin texture, realistic hair and expressive faces. Photorealistic, detailed fabrics and jewellery, cinematic lighting, natural skin- no plastic or overly smooth skin.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；金纱丽母亲抱羽冠宝宝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "金纱丽母亲抱羽冠宝宝",
+      "copy_title": "亲子家庭+亲子家庭写真+金纱丽母亲抱羽冠宝宝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:00:01.007030+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 2766,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:00:01.007030+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 2766,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_d13b6a409f1cd2a6df54554a_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:dfd39767b1e48679a384c931",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5366",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "A YOUNG INDIAN MOTHER IN A SOFT CREAM SAREE WITH SUBTLE GOLD THREAD BORDER, SITTING ON A LOW WOODEN BED AGAINST PLAIN WHITE BEDSHEETS, HOLDING HER SLEEPING NEWBORN DRESSED AS BABY KRISHNA-SMALL GOLD MUKUT WITH A SINGLE PEACOCK FEATHER, SANDALWOOD TILAK, THIN PEARL NECKLACE, BLUE-GOLD DHOTI. SHE LOOKS DOWN AT HIM WITH A CALM, NATURAL HALF-SMILE, ONE HAND RESTING UNDER HIS HEAD. DIFFUSED EARLY-MORNING WINDOW LIGHT FALLS SOFTLY FROM THE LEFT, NATURAL SKIN TONES WITH ZERO WARM COLOR CAST, MUTED TRUE-TO-LIFE COLORS - LIKE AN UNEDITED RAW PHOTO STRAIGHT OFF A PHONE CAMERA, NO SATURATION BOOST, NO FILTER, SLIGHTLY FLAT REALISTIC CONTRAST. PLAIN CREAM WALL BACKGROUND, SMALL CLAY DIYA ON THE SIDE TABLE. CANDID UNPOSED FEEL, NATURAL FABRIC CREASES, HYPERREALISTIC PHONE-SHOT PHOTOGRAPHY, VERTICAL 4:6 RATIO, HD ULTRA-REALISTIC PHOTOGRAPHY, INDISTINGUISHABLE FROM A REAL UNEDITED PHOTOGRAPH. \r\nFace same as reference image.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；母亲窗边怀抱安睡宝宝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母亲窗边怀抱安睡宝宝",
+      "copy_title": "亲子家庭+亲子家庭写真+母亲窗边怀抱安睡宝宝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:00:00.476820+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 3246,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:00:00.476820+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 3246,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_dfd39767b1e48679a384c931_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9d8703334c8358d0de47850f",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5812",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "A CANDID PROFILE SHOT OF A YOUNG MOTHER HOLDING HER TODDLER OUTDOORS, FACING EACH OTHER WITH AFFECTIONATE EYE CONTACT. THE MOTHER HAS LONG, STRAIGHT BROWN HAIR AND WEARS A BRIGHT, VIBRANT ORANGE HOODED SWEATSHIRT AND A PLAIN BLACK BASEBALL CAP. THE TODDLER WEARS A MATCHING MUSTARD-YELLOW SWEATSHIRT, A SMALL BLACK BASEBALL CAP WITH A SIMPLE WHITE LINE DETAIL,.\r\nTHEY ARE POSITIONED IN FRONT OF A MODERN GLASS DOOR REFLECTING WARM, MOODY DAYLIGHT. WARM, SOFT GOLDEN-HOUR AMBIENT LIGHTING, MOODY COLOR GRADING WITH RICH CONTRAST, COZY AESTHETIC, SHOT ON A 85MM F/1.4 LENS, SHALLOW DEPTH OF FIELD WITH\r\nA SOFTLY BLURRED ARCHITECTURAL BACKGROUND, SUBTLE ANALOG FILM GRAIN, HIGHLY DETAILED\r\nFABRIC TEXTURES, PINTEREST-STYLE STREET FASHION AESTHETIC,\r\nFace same as reference image. Ratio 4:5.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；橙衣母婴鸭舌帽街拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "橙衣母婴鸭舌帽街拍",
+      "copy_title": "亲子家庭+亲子家庭写真+橙衣母婴鸭舌帽街拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T00:59:56.360662+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 3248,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T00:59:56.360662+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 3248,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9d8703334c8358d0de47850f_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:246657d6acf87d77fcc939bb",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5669",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "A professional, high-quality portrait of a mother and her baby, captured with a soft, warm, and timeless aesthetic. In the foreground, the mother is wearing a dark navy blue spaghetti-strap top, gently cradling her baby and tenderly kissing the baby's forehead. The baby is wearing a maroon long-sleeved outfit and a matching maroon headband. The mother is wearing a delicate gold charm bracelet.\r\nIn the background, there is a large, ethereal, semi-transparent 'ghost' overlay of the same mother and baby, showing them in a close-up profile view, gently touching foreheads. The lighting is soft and studio-lit with a solid beige, neutral background.\r\nFace same as reference image. Ratio 9:16",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；母婴双重曝光温柔鼻触",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母婴双重曝光温柔鼻触",
+      "copy_title": "亲子家庭+亲子家庭写真+母婴双重曝光温柔鼻触+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T00:59:56.321347+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 3647,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T00:59:56.321347+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 3647,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_246657d6acf87d77fcc939bb_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:779c54fcef8534dd05c3f700",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4264",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Use the uploaded reference photo as the exact identity foundation for the mother and child. Preserve their real facial features, proportions, eye shape, nose, lips, jawline, skin tone, and overall resemblance to the people in the reference as accurately as possible. Do not replace their faces with a typical Al-generated appearance, do not create a model-like face, and do not alter the child's age-specific features.\r\nAn artistic, cinematic ultra-close portrait of a mother and child, with their faces positioned extremely close together and partially overlapping, visually almost merging into a single shape. The child is a 3-year-old girl with natural, soft features appropriate for her age.\r\nThe composition is intentionally\r\nasymmetrical and slightly \"accidental,\" like a frame from a fashion film or a viral Pinterest editorial. One of the mother's eyes is in sharp focus, while the child looks slightly past the camera, creating a quiet emotional tension and a sense of visual silence.\r\nA very thin vertical beam of warm amber light passes through both faces\r\nsimultaneously, illuminating their eyes and portions of their skin. The rest of the frame is immersed in deep, soft cinematic shadows. The light resembles a movie projector beam or light coming through a slightly opened door.\r\nNatural cinematic skin with a soft, luxurious editorial texture and delicate film softness. The skin appears alive and natural while remaining visually clean and aesthetically refined. Soft controlled skin texture, subtle film softness, luxury editorial skin finish. No emphasis on facial peach fuzz, no hyper-detailed skin texture, no macro skin effect, and no excessive skin sharpness. Minimal makeup, natural lips, soft natural eyelashes, and a few loose strands of hair subtly highlighted by backlighting. The mother and child are wearing soft black matte knitwear or cashmere without any visible details or logos, almost dissolving into the darkness. The clothing appears expensive, calm and minimalist, without distracting from the light, emotions and faces. A completely black matte background. Light analog grain, subtle cinematic blur around the edges of the frame, delicate analog color grading, muted warm tones, luxury editorial color grading, and soft cinematic contrast. The atmosphere combines an expensive fashion editorial photoshoot with arthouse cinema. Viral Pinterest aesthetic, luxury melancholy, emotional silence. Shot on a Leica SL2 with a 90mm lens, shallow depth of field, cinematic color grading, analog texture, ultra-realistic, masterpiece quality, 8K --ar 4:5 high identity consistency, facial resemblance priority, low stylization Negative Prompt:\r\nNo facial peach fuzz, no upper-lip hair, no hyper-real skin texture, no excessive skin detailing, no macro skin effect, no skin sharpening, no unattractive skin details, no plastic Al face, no glossy plastic skin, no exaggerated realism.\r\nFace same as reference image",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；母子琥珀光影近景合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母子琥珀光影近景合影",
+      "copy_title": "亲子家庭+亲子家庭写真+母子琥珀光影近景合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T00:59:56.092636+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 3840,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T00:59:56.092636+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 3840,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_779c54fcef8534dd05c3f700_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:33520ce076da000c405b2569",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=3349",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Ultra-realistic romantic Kiss Day (Valentine's Week) couple portrait, intimate cozy indoor café or romantic lifestyle setting with warm golden ambient lighting, soft fairy lights, subtle Valentine décor, dreamy cinematic bokeh background. Photorealistic natural lighting, authentic candid photography feel (not Al-looking). Vertical composition 4:5 ratio.\r\nYoung couple in a romantic near-kiss or gentle forehead/cheek kiss pose, emotional connection.\r\nHappy visible. Same faces preserved exactly, same facial features, same full natural smiles, no face change, genuine happy expressions. Boy gently leaning toward girl for soft romantic kiss, girl smiling warmly with relaxed affectionate expression.\r\nBackground tastefully decorated with minimal roses, warm lights, romantic ambiance, optional elegant signage \"Happy Kiss Day\" subtly placed. Natural skin tones, realistic facial textures, DSLR 85mm portrait photography style, f/1.8 aperture, sharp focus on faces, creamy depth-of-field blur, realistic shadows, cinematic warm color grading, ultra-detailed textures, 8K clarity, professional Instagram aesthetic, authentic romantic lifestyle photography, emotional Valentine's Kiss Day mood, photorealistic composition with true-to-life lighting and expressions.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；绿衣情侣咖啡馆额吻",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "绿衣情侣咖啡馆额吻",
+      "copy_title": "情侣+情侣写真+绿衣情侣咖啡馆额吻+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-27T01:59:12.896360+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 12632,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-27T01:59:12.896360+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 12632,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_33520ce076da000c405b2569_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c6225fe5e48bbc227f5692d3",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=3348",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Ultra-realistic romantic Hug Day (Valentine's Week) couple portrait, warm cozy indoor café or romantic lifestyle setting, soft golden ambient lighting, subtle fairy lights, minimal Valentine décor creating intimate emotional atmosphere. Photorealistic natural lighting, authentic candid photography feel (not Al-generated look). Vertical composition 4:5 ratio.\r\nYoung couple in a warm loving hug pose, standing close together with emotional connection visible. Same faces preserved exactly, same facial features, same full natural smiles, no face change, genuine happy expressions. Boy gently hugging girl from side or front, girl smiling warmly while leaning into hug, natural candid romantic moment. Background subtly decorated for Valentine's Week with minimal roses, warm bokeh lights, optional elegant text \"Happy Hug Day\" placed aesthetically. Natural skin tones, realistic facial textures, DSLR 85mm portrait photography style, f/1.8 aperture, sharp focus on faces, creamy depth-of-field blur, realistic shadows, cinematic warm color grading, ultra-detailed textures, 8K clarity, professional Instagram aesthetic, authentic romantic lifestyle photography, emotional Hug Day mood, photorealistic composition with true-to-life lighting and expressions.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；针织情侣花束拥抱写真",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "针织情侣花束拥抱写真",
+      "copy_title": "情侣+情侣写真+针织情侣花束拥抱写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-27T01:59:12.715834+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 12718,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-27T01:59:12.715834+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 12718,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c6225fe5e48bbc227f5692d3_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e85dfa933f5da4eb9455d0e9",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2527",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Ultra-realistic 8K full-body portrait, using the uploaded faces 100% exactly, no changes. A 17-year-old boy and girl sit together on a wooden pier in the Maldives, legs playfully splashing the turquoise sea, sparkling sunlight reflections on the water for a lively dynamic effect.\r\nGirl: Bright, elegant chiffon colorful suit/salwar, long hair flowing down her back, black Prada sunglasses on her head, subtle makeup, bright red lips, red nails, looking directly at the camera with a soft romantic smile.\r\nBoy: Pastel green shirt, white pants, sitting close to the girl, relaxed and affectionate, looking at the camera.\r\nRomantic atmosphere: soft gentle wind, warm sunlight on faces, water glistening around legs.\r\nAdditional pose (romantic, camera-facing):\r\nThe girl leans gently on the boy's shoulder, both smiling softly toward the camera, their hands lightly intertwined, legs dangling over the edge of the pier, water sparkling below, creating a tender, intimate, yet playful romantic moment.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；浅海栈道情侣依偎写真",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "浅海栈道情侣依偎写真",
+      "copy_title": "情侣+情侣写真+浅海栈道情侣依偎写真+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-27T01:59:02.049582+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 13573,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-27T01:59:02.049582+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 13573,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e85dfa933f5da4eb9455d0e9_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9066c3497dda9713578b2d48",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=3273",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "\"Using Google Gemini Al Girlfriend Photo Editing Prompts, generate a hyper-realistic pre-wedding portrait featuring a woman in a deep purple chiffon saree with a sleeveless backless blouse. She wears pearl jewelry, her hair flowing gently in the wind, with the saree pallu moving elegantly to enhance motion. The man stands behind her, holding her tenderly in a romantic embrace, dressed in a purple shirt and white jeans. Every facial feature matches 100% with the reference images. A majestic waterfall forms the background, with misty droplets creating soft ambient lighting. Skin textures, fabric details, hair strands, and facial expressions are photorealistic. The cinematic\r\ncomposition, shallow depth-of-field, and romantic mood create a lifelike, dreamy, and visually breathtaking pre-wedding image.\"",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；紫纱丽情侣瀑布相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "紫纱丽情侣瀑布相拥",
+      "copy_title": "情侣+情侣写真+紫纱丽情侣瀑布相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-27T02:04:05.133826+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9556,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-27T02:04:05.133826+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9556,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9066c3497dda9713578b2d48_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:27f108d11ac8da21cf88b7b7",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5427",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "A hyper-realistic, 100% photorealistic mirror selfie of a young Indian couple sitting close together on a wooden bench indoors.\r\nBoy: The boy is seated on the right. His face and perfectly groomed short dark beard precisely match the reference image. He has a stylish medium-length dark hairstyle. He is wearing a white subtly embroidered kurta with matching white trousers, and brown leather criss-cross sandals. On his left wrist, he wears a dark-strapped watch, and on his right wrist, he wears silver bracelets. Boy's Pose & Hands: His legs are casually crossed, with his right ankle resting on his left thigh. His right hand is raised to his chest, holding a silver smartphone to take the mirror picture. His left hand is resting relaxed on his left knee.\r\nGirl: The girl is seated on the left, leaning affectionately towards the boy. Her face precisely matches the reference image. She has long, dark, beautiful flowing and wavy hair tumbling down her shoulders, with absolutely NO sindoor in her hair parting. She is wearing a matching elegant white chikankari embroidered kurta with white palazzo pants. She is accessorized with heavy silver oxidized bangles on her wrists, large silver dangler earrings, a delicate gold chain necklace, silver anklets, and silver embellished flat juttis. Girl's Pose & Hands: Her right arm is gently tucked behind the boy's back. Her left hand rests elegantly on her own left thigh.\r\nEnvironment & Background: They are in a brightly lit indoor space, like a premium dressing room or boutique. They are sitting on a wooden bench with a white seat cushion and a light blue patterned backrest. The floor has a distinct blue and white geometric semicircular tile pattern. The background wall is off-white with dark horizontal panel lines and a faint geometric circular line-art drawing near the top center. A white closed door is visible on the far right edge of the frame.\r\nLighting & Camera: Soft, bright, even indoor lighting with natural realistic skin textures and shadows. Full body shot framing, taken from a direct eye-level mirror selfie angle. Captured on a high-end smartphone camera, 8k resolution, ultra-detailed. -ar 4:5\r\nFace same as reference image.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白衣情侣镜面盘腿自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "白衣情侣镜面盘腿自拍",
+      "copy_title": "情侣+情侣写真+白衣情侣镜面盘腿自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-19T14:15:55.321565+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 10223,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-19T14:15:55.321565+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 10223,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_27f108d11ac8da21cf88b7b7_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:597d5212dc03258906186d36",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=1974",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create a realistic this picture\r\nA close-up face visible clearly shot of young, romantic Indian couple posing closely in the snow-covered mountains of Kashmir. The man with smile warmly, wearing a bright red puffer jacket, white baggy jeans sunglasses. The woman is wearing a vibrant, traditional flowing red transparent saree with sleevless blouse, matching bangles and subtle detailing. They are gazing intently at each other, holding hands. The background features steep, snow-dusted slopes with scattered pine trees under a cold, overcast sky. Professional photography, cinematic lighting, high detail, vibrant colors.\" Face 100% match as reference image",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；雪山红衣情侣相视微笑",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雪山红衣情侣相视微笑",
+      "copy_title": "情侣+情侣写真+雪山红衣情侣相视微笑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-19T14:15:53.218035+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 10413,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-19T14:15:53.218035+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 10413,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_597d5212dc03258906186d36_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:472df333d349747e4f60e6c4",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=5555",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "1980s couple leaning against a classic car, young Indian man with curly mullet and beard smiling, wearing light blue denim jacket over white “Sunset” palm tree graphic t-shirt and light wash jeans, young Indian woman with long wavy hair resting her chin on her hand, wearing colorful geometric patterned 80s blouse (purple, teal, yellow, pink), both looking at camera with bright smiles, soft outdoor daylight, vintage film look, warm tones, nostalgic 80s style.\r\nFace same as reference image. Ratio 4:5.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；牛仔情侣复古车头合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "牛仔情侣复古车头合影",
+      "copy_title": "情侣+情侣写真+牛仔情侣复古车头合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-19T14:15:51.079496+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 10586,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-19T14:15:51.079496+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 10586,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_472df333d349747e4f60e6c4_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:561d2a90c50217b59ad49e91",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=4888",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Ultra-photorealistic, hyper-realistic, cinematic 8K DSLR masterpiece, HDR, RAW photography, premium fashion portrait, realistic facial anatomy, physically accurate lighting, ultra-detailed embroidery, cinematic color grading, volumetric lighting, soft\r\nbokeh, award-winning composition.\r\nA realistic Indian couple against a soft cream studio background. The 23-year-old Indian man (5'11\", slim athletic physique) has voluminous messy dark wavy hair with clean taper fade sides, longer curls flowing toward the nape, short neatly trimmed beard and mustache, bright cheerful smile. He wears an open bright pink shirt over a plain white T-shirt with cream trousers, stretching both arms wide for a hug while looking towards the girl's eyes. He is wearing a black metallic wristwatch on his left hand.\r\nThe beautiful Indian girl wears a pastel sage green embroidered Anarkali suit with matching dupatta, silver oxidized jhumkas, elegant low bun, smiling lovingly while placing one hand on his chest in a playful gesture. Romantic chemistry, elegant lighting, highly detailed embroidery. At the top center, glossy purple-blue colorful 3D cursive text reads: \"Humko Bada Hi Kre Bekraaar....\"\r\nFace same as reference image Ratio 4:5.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；粉衬衫情侣轻盈旋转",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "粉衬衫情侣轻盈旋转",
+      "copy_title": "情侣+情侣写真+粉衬衫情侣轻盈旋转+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-19T14:15:50.726527+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 10713,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-19T14:15:50.726527+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 10713,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_561d2a90c50217b59ad49e91_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:8e99a54b2378af958ee0c6f4",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/plush-toy-shop-couple-mirror-selfie-ai-photo-prompt",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "A high-resolution, candid mirror selfie of a stylish young couple in a brightly lit, upscale toy boutique. The photo is framed by a large, ornate golden oval mirror. The man on the left has dark hair, wearing a black bomber jacket and a plush grey bunny ear headband. He has a playful, pouted expression. The woman on the right is laughing joyfully, holding a leopard- print smartphone; she wears a grey halter top, a pearl choker, and a plush orange fox ear headband. The background is filled with soft-focus shelves of colorful plush toys and elegant crystal chandeliers. Warm, cinematic indoor lighting, hyper- realistic textures, lifestyle photography style, 8k resolution. 100% my face same, I need this prompt picture, full length picture, man one hand in Korean love you sign,",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；猫耳情侣玩偶店镜面自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "猫耳情侣玩偶店镜面自拍",
+      "copy_title": "情侣+情侣写真+猫耳情侣玩偶店镜面自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T00:59:54.397283+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9282,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T00:59:54.397283+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9282,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_8e99a54b2378af958ee0c6f4_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:46628fe772d3df7481119da5",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/snow-mountain-heart-pose-couple-ai-photo-prompt",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "A high-resolution, professional lifestylephotograph of a stylish young couple posing playfully in a sunlit, snowy mountain landscape. The woman, in the foreground, is smiling warmly and making a small heart shape with her white-gloved hands. The man stands closely behind her, smiling broadly and using his hands to form a larger heart frame above their heads. The woman wears a luxurious beige faux-fur coat, a white knit beanie with a subtle grey logo, and has long dark hair. The man is dressed in a matte olive- green puffer jacket over a cream-colored hoodie, wearing black sunglasses and a white beanie. The background features a crisp, clear blue sky and soft-focus snow- covered slopes. Bright natural sunlight, hyper-realistic textures, vibrant colors, 8k resolution, cinematic winter aesthetic. 100% my face same, I need this prompt picture,",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；雪山情侣双手比爱心",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "雪山情侣双手比爱心",
+      "copy_title": "情侣+情侣写真+雪山情侣双手比爱心+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T00:59:53.529036+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 6405,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T00:59:53.529036+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 6405,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_46628fe772d3df7481119da5_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:6c3c931f26b67cb1dcb9e0f9",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/elegant-couple-on-grand-hotel-steps",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "COMPOSITION & IDENTITY: 9:16 vertical wide environmental shot, camera 6m away, low-angle 24mm flagship-smartphone perspective, couple occupying only 40% frame height, positioned lower-left, full bodies and shoes visible, towering architecture dominating upper frame. HARD IDENTITY LOCK: preserve exact male facial identity, hairstyle, facial hair, skin tone and both natural body builds completely, unobscured by naturally falling hair.\nSUBJECT & ENVIRONMENT: South Asian couple standing intimately on granite hotel steps. Man wearing white textured kurta and white trousers, black Chelsea boots and dark sunglasses, one hand in pocket, other arm around woman’s waist, looking toward her. Woman wearing powder-blue floor-length net Anarkali, silver floral embroidery, scalloped hem, sheer dupatta and caramel hair. Background: modern luxury hotel tower, reflective blue-grey facade, royal palms, leafy tree, tiered green hedges, curved granite retaining wall, patterned ramp, late-afternoon soft directional natural sunlight, realistic architectural reflections, balanced exposure, restrained HDR, clear deep-focus environment, natural shadows and realistic fabric details. COLOUR PALETTE: blue sky, blue-grey glass, powder blue, crisp white, granite grey and deep garden green, natural skin tones. Premium flagship-smartphone photography, soft open-shade daylight, natural perspective and authentic fabric textures.\nAVOID: Close-up, saturated subjects, portrait framing, cropped bodies, visible woman’s full face, altered identity, body sliming, distorted anatomy, extra fingers, artificial bokeh, blurred architecture, warped buildings, distorted palms, fake reflections, harsh flash, oversaturation, cinematic grading, HDR halos, excessive sharpening, garbled signage, text, watermarks and AI artifacts. — 9:16\nSimple clothes. Natural camera effects. Premium realism.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；浅蓝礼服情侣庭院相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "浅蓝礼服情侣庭院相依",
+      "copy_title": "情侣+情侣写真+浅蓝礼服情侣庭院相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-19T13:09:30.949597+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 4221,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-19T13:09:30.949597+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 4221,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_6c3c931f26b67cb1dcb9e0f9_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:cd658d26a57065252c22b881",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/create-an-ultra-realistic-cinematic-portrait-of-a-young-fictional-couple-sitting-together-under-a-transparent-umbrella-o",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create an ultra-realistic cinematic portrait of a young fictional couple sitting together under a transparent umbrella on a rainy evening. The boy wears a maroon hoodie and black jeans, while the girl wears a white sweater with red heart designs and red trousers. They look at each other with warm friendly smiles. Beautiful pink flowers, glowing garden lanterns, warm fairy lights, raindrops on the umbrella and wet reflective ground. Dreamy romantic atmosphere, professional 4K photography, 9:16 vertical composition.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；红衣情侣透明伞下相望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红衣情侣透明伞下相望",
+      "copy_title": "情侣+情侣写真+红衣情侣透明伞下相望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-19T13:09:34.766845+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8834,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-19T13:09:34.766845+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8834,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_cd658d26a57065252c22b881_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c92a67342f3b5b3a836ded02",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/golden-night-couple-selfie-ai-photo-prompt",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Ultra-Realistic Cinematic Romantic Couple Portrait — Intimate Low-Angle Close-Up\nCreate an ultra-realistic, cinematic photograph of a young Indian couple sharing a tender, romantic moment at night. The man is positioned on the right side of the frame, with thick, textured black hair styled in a modern side-swept haircut, naturally thick eyebrows, deep brown eyes, a neatly trimmed full beard and mustache, and realistic skin texture. He wears a soft, light-colored sweatshirt and gazes affectionately into the woman's eyes with a subtle, genuine smile. The woman is positioned on the left side of the frame, partially visible in an extreme close-up profile, with long, dark, slightly wavy hair, expressive eyes, long natural eyelashes, delicate facial features, and a gentle smile as she looks back at him.\nComposition: An intimate, low-angle close-up shot taken from slightly below their faces, creating a natural, immersive perspective. The man's face is the primary focal point, while the woman's face is partially cropped along the left edge. Their faces are close together, conveying warmth, affection, and emotional intimacy. The man's light-colored sleeve and shoulder softly fill the lower foreground, adding depth and a candid, spontaneous feeling.\nLighting and atmosphere: Warm golden cinematic lighting illuminating their faces, soft amber rim lighting highlighting individual strands of hair, gentle shadows defining facial contours, and a deep black nighttime background. Subtle, realistic highlights on the skin, natural skin pores, soft shadows, and a beautiful warm-versus-dark contrast.\nCamera and quality: Shot on a full-frame professional cinema camera with an 85mm portrait lens, wide aperture, shallow depth of field, sharp focus on the man's eyes and facial details, naturally softened foreground, realistic optical bokeh, cinematic color grading, warm brown and amber tones, subtle film grain, HDR, photorealistic details, and natural imperfections.\nStyle: Romantic Instagram aesthetic, candid couple photography, intimate emotional storytelling, luxury cinematic portrait, authentic expressions, realistic anatomy, natural proportions, and premium photography quality.\nAspect ratio: Vertical 9:16 composition.\nNegative prompt: Cartoon, anime, illustration, CGI, plastic skin, excessive beauty filters, artificial facial features, over-smoothed skin, distorted eyes, asymmetrical facial anatomy, extra fingers, blurry faces, oversaturated colors, harsh flash, exaggerated expressions, fake smiles, unnatural poses, text, captions, watermarks, logos, and artificial AI-generated appearance.\nIdentity preservation: If reference photos of the couple are provided, strictly preserve both individuals' original facial identities, facial structure, skin tones, hairstyles, and distinctive features. Do not replace or beautify their faces.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；暖光情侣微笑近景自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "暖光情侣微笑近景自拍",
+      "copy_title": "情侣+情侣写真+暖光情侣微笑近景自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T00:59:54.277424+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5692,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T00:59:54.277424+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5692,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c92a67342f3b5b3a836ded02_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c84607088a215539e7b16fe5",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/close-intimate-candid-portrait-of-a-joyful-couple",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Close intimate candid portrait of a joyful couple laughing together under dappled tropical foliage, warm golden-hour sunlight filtering through plumeria leaves and casting soft leaf-shaped shadows across their faces; tight medium-close framing, shallow depth of field with creamy bokeh and blurred white frangipani blossoms in the foreground, natural warm color palette with soft highlights and gentle contrast, filmic skin tones, minimal retouching, subtle film grain; woman with long dark wavy hair and embroidered cream blouse leaning in to whisper or kiss the man's cheek, hand resting on his chest showing an ornate vintage-style pearl ring, man with short curly hair and open-collar pale yellow linen shirt laughing with eyes closed, genuine emotion, soft directional backlight riming hair, soft fill from reflector to retain detail, cinematic 50mm portrait perspective, f/1.8, natural textures, cozy romantic mood, high-quality editorial look.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；花树情侣鼻尖奶油逗趣",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花树情侣鼻尖奶油逗趣",
+      "copy_title": "情侣+情侣写真+花树情侣鼻尖奶油逗趣+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T03:04:38.266072+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8332,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T03:04:38.266072+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8332,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c84607088a215539e7b16fe5_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:fe243daa9c27918303c76c76",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/warmth-of-love-winter-romance",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Use our uploaded face photos as the ONLY identity references. Preserve our exact faces, hairstyles, skin tones and natural facial features.\nCreate an ultra-realistic cinematic romantic couple portrait beside a glowing bonfire at night.\nBoy's outfit: Black knitted beanie, cream sweater vest, white shirt with rolled-up sleeves, loose-fit blue jeans, white sneakers and a black wristwatch.\nGirl's outfit: Mint-green winter jacket, cream T-shirt, black ripped jeans, white sneakers and sunglasses resting on her head.\nPose: Both crouching closely together beside the bonfire. The boy affectionately embraces the girl around her shoulders while smiling at her. The girl holds his arm, laughing naturally with her eyes closed.\nBackground: Dark outdoor surroundings, glowing orange flames, burning wood and softly blurred background lights.\nPhotography: Vertical 3:4 composition, warm firelight, candid romantic expressions, realistic skin texture, cinematic colour grading, sharp details, 8K UHD, no face changes, no watermark, no added text.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；情侣围炉取暖欢笑互动",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "情侣围炉取暖欢笑互动",
+      "copy_title": "情侣+情侣写真+情侣围炉取暖欢笑互动+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-21T03:04:15.634117+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7919,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-21T03:04:15.634117+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7919,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_fe243daa9c27918303c76c76_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:81c686c22a675792c1418f74",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/ultra-realistic-romantic-couple",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create an ultra-realistic romantic couple photograph using the uploaded reference photos. The man wears a fitted black shirt with black trousers. The woman wears an elegant maroon evening gown. Pose: standing close together, the man gently kissing her forehead while holding her hands. Beautiful garden background, warm fairy lights, cinematic romantic atmosphere, natural expressions, realistic anatomy, 4K DSLR photography, vertical 4:5.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；花廊情侣黑红礼服相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "花廊情侣黑红礼服相拥",
+      "copy_title": "情侣+情侣写真+花廊情侣黑红礼服相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:51+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-27T01:58:53.141103+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 6183,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-27T01:58:53.141103+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 6183,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_81c686c22a675792c1418f74_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:25cab7add282f8622047a239",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/cute-couple-shoelace-moment-ai-photo-prompt-at-night",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Use the uploaded reference photo as the ONE AND ONLY facial identity source. Create a realistic this picture A candid nighttime photograph of a young couple at an outdoor event space. A woman with long, dark wavy hair stands confidently with her hands on her hips, wearing a blue and white horizontally striped sweater and light wash flared jeans. She is looking down with a playful, amused smile at a young man. The man is kneeling on the ground, tying her shoelace; he wears an oversized black \ngraphic t shirt and white sneakers, looking directly at the camera with a cheeky smirk. The background features white-clothed market tables, green trees, and bright overhead street lights creating a warm, lively atmosphere.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；男友草地蹲身系鞋带",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "男友草地蹲身系鞋带",
+      "copy_title": "情侣+情侣写真+男友草地蹲身系鞋带+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-27T01:58:53.047280+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9359,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-27T01:58:53.047280+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9359,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_25cab7add282f8622047a239_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:5dcd1ce9e3ed69eed0b82668",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/emerald-dress-and-black-suit-couple-selfie-ai-photo-prompt",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Prompt:Create an ultra-photorealistic luxury couple mirror selfie, faithfully recreating the attached reference photograph in 8K UHD DSLR quality. Use the newly attached face reference photographs as the absolute and exclusive facial identity sources, preserving the man's and woman's exact facial identities, facial proportions, eyes, eyebrows, nose, lips, jawlines, skin tones and natural facial characteristics with zero identity drift. Do not retain the original couple's faces. The man stands slightly behind the woman on the left side of the frame, wearing a perfectly tailored black formal suit, crisp white dress shirt and slim black tie. Preserve his hairstyle and facial hair according to his face reference.He has a calm, confident expression, with one arm naturally wrapped around the woman's waist and aclassic silver wristwatch visible on his wrist. The woman stands in the foreground, leaning slightly back against him, wearing an elegant deep emerald-green satin strapless fitted dress featuring structured sweetheart-style detailing, subtle gathers and realistic satin folds. Her exceptionally long, straight, naturally dark hair flows over her shoulders and down her torso. She wears traditional gold jhumka earrings, delicate gold bracelets and elegant natural makeup with softly defined eyes and rosy-pink lips. Her right hand holds a yellow smartphone with a matching yellow case and three rear camera lenses vertically beside her face, accurately recreating the original phone position, wrist angle and finger placement. Her left arm rests naturally across her waist. Reproduce the exact original couple positioning, body alignment, head tilts, shoulder angles, expressions, hand placement and intimate mirror-selfie composition.The background features a luxurious minimalist interior with large cream-beige marble wall panels, subtle natural stone textures and a vertical dark-grey architectural panel on the left. Maintain the original camera perspective framing, lighting direction, soft indoor illumination, realistic shadows, natural skin tones and professional colour grading.Capture authentic skin pores, individual hair strands, detailed jewellery, realistic satin textures and anatomically accurate hands. Vertical 4:5 aspect ratio, original composition, medium-full upper-body framing, no unnecessary cropping, professional DSLR photography, ultra-photorealistic 8K UHD quality. STRICT INSTRUCTIONS:Change only the facial identities using the newly attached references. Preserve everything else from the original photograph as accurately as possible. No identity blending, face distortion, beautification, plastic skin, extra fingers, altered outfits, changed poses, different backgrounds, watermarks, text or artificial-looking details.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；墨绿礼服情侣镜面自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "墨绿礼服情侣镜面自拍",
+      "copy_title": "情侣+情侣写真+墨绿礼服情侣镜面自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-27T01:58:52.144292+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5858,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-27T01:58:52.144292+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5858,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_5dcd1ce9e3ed69eed0b82668_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ffe7a94f99071886463de411",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/golden-hour-couple-selfie-ai-photo-prompt-in-cream-ethnic-wear",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Close-up selfie of a young Indian couple in warm golden sunlight.Use both uploaded photos as exact facial identity references. Preserve both individuals' original faces, facial features, eye shape, nose, lips, jawline, skin tone, and natural proportions exactly. Do not beautify, modify, or replace their identities. The generated couple must look like the same two people in the reference photos.The girl is in the foreground, holding the camera slightly above eye level, capturing both faces at a slight tilt angle. She makes a soft pout expression, looking directly into the camera with expressive brown eyes. She has naturally glowing skin, subtle blush, glossy coral-pink lips, a small nose ring on her left nostril, and delicate cheek highlighter. Her hairstyle, length, and natural hair color should remain consistent with her reference photo. She wears a traditional gold maang tikka centered on her forehead, a heavily embroidered cream/beige ethnic salwar suit with intricate gold threadwork, and an elegant necklace featuring pearls and green gemstone accents.The boy is positioned slightly behind her, leaning his head close to hers from the left side, looking directly into the camera with a calm, slight smile. Preserve his exact hairstyle, beard, facial structure, and skin tone from his uploaded reference photo.Warm natural golden sunlight, realistic skin texture, authentic smartphone selfie photography, detailed ethnic jewelry, natural expressions, shallow depth of field, photorealistic, high-resolution iPhone photography.Important: Facial identity preservation is the highest priority. Change only clothing, accessories, lighting, background, and pose. Do not alter either person's face.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；金色礼服情侣双人自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "金色礼服情侣双人自拍",
+      "copy_title": "情侣+情侣写真+金色礼服情侣双人自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-27T01:58:51.228207+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8598,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-27T01:58:51.228207+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8598,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ffe7a94f99071886463de411_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ac9b9192ab2f4d8a04ad9eec",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/divine-mother-s-blessing-a-sacred-bond-of-love-and-devotion",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create an extraordinarily beautiful, ultra-photorealistic, spiritually emotional Indian devotional portrait featuring a divine young Indian woman dressed as Goddess Durga Maa, seated gracefully on a traditional royal temple swing, while a handsome young Indian man sits lovingly beside her feet, resting his head gently against her lap.\nThe scene must represent the sacred emotional bond between a divine mother and her devoted son, expressing unconditional love, divine protection, peace, devotion, and spiritual blessings.\nThe entire image should look like an expensive professional Indian mythological photoshoot combined with high-end cinematic photography, featuring realistic human faces, luxurious traditional clothing, authentic golden jewelry, beautiful temple decorations, warm glowing diyas, and a deeply emotional devotional atmosphere.\nMAIN FEMALE CHARACTER – GODDESS DURGA MAA:\nA stunningly beautiful young Indian woman, approximately 22–28 years old, with a graceful oval face, naturally glowing warm skin, large expressive dark brown eyes, perfectly shaped eyebrows, a delicate nose, soft pink lips, and a gentle, affectionate smile.\nShe has long, thick, luxurious black wavy hair flowing naturally over both shoulders and cascading down her back.\nHer expression is extremely peaceful, loving, compassionate, and motherly.\nShe looks directly toward the camera with a soft divine smile.\nA small round red bindi is placed precisely in the center of her forehead.\nShe wears a traditional golden Maharashtrian-style nose ring with delicate pearl decorations.\nDIVINE GOLDEN CROWN:\nA magnificent, intricately designed golden goddess crown rests on her head.\nThe crown features traditional Indian temple jewelry craftsmanship, detailed floral carvings, ornamental golden patterns, delicate pearl decorations, and small red gemstones.\nA beautiful golden maang tikka hangs from the center of the crown onto her forehead.\nThe crown must look authentic, luxurious, symmetrical, and highly detailed.\nTRADITIONAL RED-ORANGE SILK SAREE:\nShe wears a breathtaking traditional red-orange Banarasi silk saree with luxurious golden zari embroidery.\nThe saree features intricate floral brocade patterns, shimmering gold threads, and a broad ornamental golden border.\nThe pallu is draped elegantly over her left shoulder, revealing traditional golden patterns.\nThe fabric should display realistic silk shine, delicate woven details, natural folds, and rich texture.\nThe lower part of her saree flows gracefully across her lap and extends toward the bottom of the image.\nHer blouse features short sleeves with intricate golden woven designs.\nROYAL GOLD JEWELRY:\nShe wears multiple layers of elaborate traditional Indian gold necklaces.\nThe necklaces include a broad golden choker, intricate temple-style jewelry, long layered gold chains, ruby-studded pendants, and elaborate traditional ornamental designs.\nLarge golden jhumka earrings hang from her ears.\nHer wrists are adorned with multiple gold bangles and red traditional bangles.\nShe wears delicate gold rings on her fingers.\nA beautiful ornamental golden waist belt is wrapped around her waist.\nEvery jewelry piece must feature extremely detailed Indian craftsmanship and realistic metallic reflections.\nDIVINE TRISHUL – LEFT SIDE:\nIn her right hand, she holds a magnificent tall golden Trishul, the sacred trident associated with Goddess Durga.\nThe Trishul stands vertically beside her body on the left side of the composition.\nIts upper section features three sharp, elegantly curved golden prongs.\nThe central prong is long and pointed, while the two outer prongs curve gracefully outward.\nThe center of the Trishul features ornate golden carvings and a prominent red gemstone.\nThe golden shaft extends downward toward the lower part of the composition.\nHer hand gently but firmly holds the Trishul shaft.\nThe Trishul must be anatomically correct, perfectly shaped, highly detailed, and visually majestic.\nSECOND CHARACTER – DEVOTED YOUNG MAN:\nA handsome young Indian man, approximately 19–23 years old, with a clean-shaven face, fair-to-medium warm skin tone, youthful facial features, naturally expressive dark brown eyes, a straight nose, soft lips, and thick, voluminous black hair styled upward.\nHe wears a simple, elegant off-white cotton button-down shirt with the sleeves casually rolled up to his forearms.\nThe shirt has natural fabric folds, a slightly open collar, and realistic cotton texture.\nHe also wears casual light-blue denim jeans.\nA thin red-and-white sacred thread bracelet is tied around his wrist.\nHis facial expression is peaceful, affectionate, emotionally connected, and full of devotion.\nHe looks directly toward the camera with a subtle, innocent smile.\nEMOTIONAL MOTHER-SON POSE:\nThe young man sits on the floor in the lower-left foreground, close beside the divine woman's legs.\nHe leans his upper body gently toward her.\nHis head rests affectionately against her lap, near her right thigh.\nOne of his hands gently holds the fabric of her saree, while his other hand rests naturally near his knees.\nThe divine woman sits gracefully above him on the decorated temple swing.\nHer left hand rests softly near the young man's hand, creating a beautiful emotional connection.\nTheir physical interaction should feel completely natural, respectful, comforting, and emotionally authentic.\nThe image must clearly communicate the sacred relationship between a loving divine mother and her devoted son.\nROYAL TEMPLE SWING – JHULA:\nThe divine woman sits on a magnificent antique wooden temple swing.\nThe swing features richly carved dark wooden details, decorative golden elements, intricate traditional Indian patterns, and an elegant royal design.\nTwo thick vertical metal chains support the swing, positioned along the far-left and far-right sides of the composition.\nBoth chains are beautifully decorated with fresh flower garlands.\nThe swing seat is partially visible beneath the woman's saree.\nIts wooden edges feature detailed traditional floral carvings.\nFLORAL DECORATIONS:\nThe temple swing is surrounded by luxurious flower garlands arranged vertically on both sides.\nThe garlands contain bright orange marigolds, golden-yellow marigolds, soft pink roses, deep red roses, white chrysanthemums, and delicate cream-colored flowers.\nThe flowers must appear fresh, realistic, and densely arranged.\nThe floral chains create a beautiful symmetrical frame around the central characters.\nScattered flower petals decorate the temple floor.\nBACKGROUND – SACRED INDIAN TEMPLE:\nThe background features a magnificent traditional Hindu temple interior.\nAt the center of the distant background, a softly blurred golden idol of Goddess Durga is visible inside an ornate shrine.\nThe deity is illuminated by warm golden temple lights.\nAncient carved stone pillars, decorative temple arches, traditional brass ornaments, and sacred architectural details surround the shrine.\nNumerous small glowing oil lamps and diyas appear behind the characters, creating beautiful golden bokeh circles.\nThe temple interior is decorated with hanging marigold garlands, traditional festive flowers, and warm ceremonial lighting.\nThe background should be softly blurred to maintain maximum attention on the two main characters.\nLIGHTING & COLOR GRADING:\nUse luxurious warm golden cinematic lighting.\nSoft diffused light illuminates the woman's face, highlighting her gentle smile, jewelry, crown, and silk saree.\nWarm golden reflections sparkle across her necklaces, earrings, bangles, and Trishul.\nThe young man's face is illuminated with soft natural lighting, preserving realistic skin texture.\nThe background features warm amber highlights, glowing golden diyas, and beautifully blurred temple lights.\nDominant colors:\nRich vermilion red \nRoyal orange \nAntique metallic gold \nWarm amber \nIvory white \nNatural skin tones \nDeep brown temple wood \nThe overall lighting must feel divine, warm, peaceful, emotionally touching, and spiritually uplifting.\nCAMERA ANGLE & COMPOSITION:\nVertical cinematic portrait photography.\nEye-level camera angle with a slightly elevated perspective.\nThe divine woman occupies the center-right section of the composition.\nHer golden crown is positioned near the upper-center area.\nThe golden Trishul stands vertically along the left side of her upper body.\nThe young man occupies the lower-left foreground.\nHis head rests against the woman's lap, creating a beautiful diagonal emotional composition.\nThe flower-covered swing chains frame the entire image along both vertical edges.\nThe softly glowing temple shrine remains visible behind the woman's crown.\nMaintain perfect visual balance, realistic human proportions, natural interaction, and beautiful depth separation.\nFINAL IMAGE QUALITY:\nUltra-photorealistic, 8K UHD, hyper-detailed, professional DSLR photography, premium Indian devotional portrait, cinematic mythological photoshoot, realistic human skin pores, detailed facial features, natural black hair strands, authentic silk saree texture, intricate golden jewelry, realistic metallic reflections, beautiful temple bokeh, soft depth of field, professional color grading, high dynamic range, masterpiece quality.\n🚫 Negative Prompt \nLow quality, blurry image, cartoon, anime, illustration, painting, artificial faces, plastic skin, unrealistic skin smoothing, distorted facial features, asymmetrical eyes, incorrect anatomy, extra fingers, missing fingers, extra arms, extra legs, deformed hands, unnatural body posture, incorrect hand placement, floating jewelry, distorted crown, asymmetrical crown, incorrect Trishul shape, extra trident prongs, broken Trishul, unrealistic saree draping, poorly rendered silk fabric, blurry jewelry, duplicate characters, additional people, extra goddess arms, unwanted weapons, overly bright lighting, harsh shadows, dull colors, excessive saturation, poorly blended background, dist",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；神殿红纱丽情侣靠膝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "神殿红纱丽情侣靠膝",
+      "copy_title": "情侣+情侣写真+神殿红纱丽情侣靠膝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-26T02:29:14.372366+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 4151,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-26T02:29:14.372366+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 4151,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ac9b9192ab2f4d8a04ad9eec_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:3e5dc7dd0497e5d7c3755467",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-waltz-before-the-new-year",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create ONE vertical fashion editorial photograph, strictly 4:5 crop with safe margins. A young adult couple in a close romantic waltz in a crystal ballroom before midnight, she in a glamorous opaque midnight-blue gown with a tasteful plunging neckline and a little visible cleavage, he in a black suit, fireworks through tall windows, passionate chemistry. Premium ultra-photorealistic luxury fashion editorial, glamorous bold-but-safe styling, entirely opaque clothes, distinctive non-matching natural adult faces, grounded real-world materials, no collage, text, watermark, logos or skin smoothing. Preserve natural anatomy and subtle skin texture.\nSTRICT FACE IDENTITY LOCK — HIGHEST PRIORITY: Use the uploaded reference photograph as the sole identity source. Preserve the exact recognizable face, facial anatomy, face shape, eyes, eyebrows, nose, lips, cheeks, jawline, skin tone, age, hairline, natural asymmetry, and realistic facial proportions. No beautification, facial reshaping, slimming, artificial smoothing, aging, or identity alteration.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；礼服情侣烟花下共舞",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "礼服情侣烟花下共舞",
+      "copy_title": "情侣+情侣写真+礼服情侣烟花下共舞+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-25T02:58:51.617011+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 4531,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-25T02:58:51.617011+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 4531,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_3e5dc7dd0497e5d7c3755467_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:442937f358684e6a96d52666",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/romantic-winter-couple-photography-magical-snowfall-date-night-cozy-winter-fashion-and-dreamy",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create an ultra-realistic, breathtakingly romantic winter lifestyle photograph featuring a beautiful young couple enjoying a playful and intimate moment together in a snowy outdoor park during a magical winter evening.\nCapture a candid, joyful moment as the couple playfully throws snow at each other, laughing naturally and sharing a sweet romantic connection while heavy snowflakes fall all around them.\nFemale Model: A beautiful young Asian woman with long, naturally straight, silky black hair flowing loosely over her shoulders and down her back. She has delicate feminine facial features, smooth realistic skin, expressive dark eyes, and a gentle smile. Her eyes are slightly closed as she laughs during the playful snow fight. She wears a luxurious oversized ivory-white teddy coat made from thick, fluffy, plush fabric.\nMale Model: A handsome young man in his early 20s with naturally thick, slightly messy, textured light-brown hair, soft masculine facial features, a defined jawline, and a warm genuine smile. He wears a premium oversized black winter puffer jacket with a thick padded texture, high collar, and cozy hood.\nRomantic Interaction: The woman stands prominently in the foreground, extending her arm playfully toward the camera while smiling with her eyes gently closed. The man stands slightly behind her on the right side, leaning toward her with a big natural smile while throwing snow in her direction. Fresh snow flies dramatically through the air between them, with individual snowflakes visible across their hair, jackets, and surroundings.\nBackground: A picturesque snow-covered park at nighttime, surrounded by tall leafless trees covered in fresh white snow. Vintage black street lamps illuminate the snowy pathway with a warm golden glow. Distant park lights create beautiful soft bokeh against the dark winter sky.\nLighting & Atmosphere: Cinematic nighttime winter lighting, warm golden streetlamp illumination contrasting with cool snowy surroundings, realistic falling snow, soft shadows, natural skin tones, and a dreamy romantic atmosphere.\nPhotography Style: Professional candid lifestyle photography, Pinterest-inspired winter romance aesthetic, slightly wide-angle selfie-style perspective, natural handheld camera feeling, shallow depth of field, realistic motion, subtle film grain, detailed facial expressions, and premium fashion editorial quality.\nCamera Settings: Vertical 9:16 composition, 35mm wide-angle lens, close-up framing, female model in the foreground and male model slightly behind her, beautifully captured snow particles flying toward the camera.\nOverall Mood: Playful, romantic, cozy, youthful, spontaneous, magical, and heartwarming. The photograph should look like a genuine candid memory from a beautiful snowy winter date.\nNegative Prompt: Cartoon, anime, illustration, artificial faces, plastic skin, distorted hands, extra fingers, duplicated people, unnatural expressions, blurry faces, incorrect anatomy, unrealistic snow, oversaturated colors, harsh flash, low resolution, watermark, text, logo.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；情侣雪夜泼雪逗趣自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "情侣雪夜泼雪逗趣自拍",
+      "copy_title": "情侣+情侣写真+情侣雪夜泼雪逗趣自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-25T02:58:49.651623+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 9421,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-25T02:58:49.651623+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 9421,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_442937f358684e6a96d52666_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:44d0545ab73acc4d40155e22",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/a-realistic-indian-couple-dslr-photo",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "​A candid, heartwarming portrait of a young South Asian couple in their early 20s sitting closely together outdoors on a stone bench in a scenic lakeside park. \n​The young woman on the left has long, wavy dark hair, a joyful genuine smile, and is wearing a cozy bright red knit sweater, a cream-white fringed woolen muffler/scarf wrapped around her neck, black jeans, and red sneakers. She is leaning lovingly against the young man, resting her hand on his chest. \n​The young man on the right has short styled dark hair, a slight stubble beard, and a calm, gentle expression looking directly at the camera. He has his arm affectionately around her shoulders. He wears an unbuttoned-collar black and white plaid flannel shirt over a subtle chain, black pants, a chunky black wristwatch, and white sneakers. \n​They are sitting on a natural stone ledge/bench in a park setting. To the left is a lush green bush blooming with vibrant magenta and pink dahlia/zinnia flowers. In the background is a calm lake and misty green hills with soft natural daylight. \n​Overlayed in artistic, romantic typography in the upper-right corner is hand-lettered calligraphy text: \"Together Always\" (or \"My World, My Love\") in flowing black cursive script with \"Always\" (or \"Love\") in vibrant red script, accompanied by small drawn red and black heart doodles and subtle whimsical underline strokes. \n​Natural candid outdoor photography, warm affectionate atmosphere, shallow depth of field, sharp focus on the couple, vibrant natural colors, shot on a 50mm portrait lens.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；红围巾情侣花园相依",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "红围巾情侣花园相依",
+      "copy_title": "情侣+情侣写真+红围巾情侣花园相依+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-25T02:58:49.458675+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8116,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-25T02:58:49.458675+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8116,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_44d0545ab73acc4d40155e22_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0dcf96eb201fe820d7df459d",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/cute-3-panel-monochrome-couple-portrait",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Create an ultra-realistic, photorealistic black-and-white cinematic couple portrait presented as a three-panel vertical photo collage, featuring the same couple in three different intimate, playful poses. The overall aesthetic should resemble a premium vintage-inspired studio photobooth photoshoot.\nSubjects & Identity: A couple standing very close together, maintaining consistent facial identities, hairstyles, facial features, and natural proportions across all three panels. Preserve both subjects' exact facial identities using the provided reference images, with no identity changes.\nMan's Appearance: Wearing a plain black oversized hoodie with the hood resting naturally behind his neck. Natural hair with a subtle silver chain necklace, and a distinctive tattoo visible on the side of his neck.\nWoman's Appearance: Wearing a plain black hoodie with natural hair, softly voluminous with a slightly tousled texture. Beautiful natural facial features, and glossy lips. Her nails are painted glossy black.\nThree-Panel Composition & Poses:\nTop Panel: A tight, intimate close-up of the couple standing cheek-to-cheek. The woman is positioned slightly in front, looking directly into the camera with her lips playfully puckered into a kiss expression. The man stands closely beside her, his face leaning toward hers, looking directly at the camera with a calm, slightly happy expression. Both faces are clearly visible.\nMiddle Panel: The man gently kisses the woman's right cheek while she faces the camera with a playful expression, covering her mouth with one hand in a shy, surprised gesture. Her glossy black-painted fingernails are clearly visible. The man's eyes are softly closed as he kisses her cheek.\nBottom Panel: The woman gently kisses the man's right cheek. The man smiles warmly at the camera with a happy, relaxed expression. Her expression is loving and, creating a natural, intimate romantic moment.\nComposition & Layout: Three separate wide horizontal photographs arranged vertically, one directly beneath another, filling the entire portrait canvas. Each panel captures a different moment of the couple's affectionate interaction. Maintain consistent positioning, lighting, camera distance, and visual appearance across all three photographs. Clean, straight horizontal divisions between panels with no gaps, decorative borders, or frames.\nBackground: Minimal, plain, seamless light-gray to off-white studio backdrop, evenly illuminated without distractions.\nLighting & Photography: Soft, diffused frontal studio lighting with gentle shadows, beautifully revealing natural facial details, realistic skin texture, individual hair strands, and subtle expressions. Professional close-up portrait photography, eye-level camera angle, sharp facial focus, natural depth, and balanced exposure.\nVisual Style & Quality: Rich monochrome black-and-white photography, elegant grayscale tonal range, deep blacks, luminous highlights, beautifully preserved skin details, subtle cinematic contrast, authentic candid couple photography, intimate romantic atmosphere, ultra-realistic details, professional editorial photography, 8K quality, aspect ratio 2:3.\nNegative Prompt: No color, no additional people, no different outfits between panels, no inconsistent facial identities, no duplicated faces, no distorted facial features, no unnatural expressions, no blurry faces, no text, no logos, no watermark, no decorative frames, and no unnecessary background objects.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黑白情侣亲昵三连拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白情侣亲昵三连拍",
+      "copy_title": "情侣+情侣写真+黑白情侣亲昵三连拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-25T02:58:49.438601+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8945,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-25T02:58:49.438601+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8945,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0dcf96eb201fe820d7df459d_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:6409966355f1ce5c51d25ce9",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/hidden-love-aesthetic-couple-selfie",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Use my uploaded photo and my girlfriend's uploaded photo as the ONLY identity references. Preserve our exact faces, hairstyles, skin tones and natural facial features.\nCreate an ultra-realistic romantic close-up couple selfie inside a minimal bedroom.\nBoy's outfit: White oversized linen shirt with an open collar, backward white baseball cap and a thin silver chain.\nGirl's appearance: Long, straight black hair, natural makeup and expressive eyes.\nPose: The boy stands in the foreground with half of his face visible on the left side of the frame. The girl stands closely behind him, playfully hiding her nose and mouth behind his shoulder while looking directly into the camera.\nBackground: Minimal beige walls, dark wooden door and soft natural indoor daylight.\nPhotography: Vertical 9:16 composition, intimate close-up selfie, soft warm colour grading, realistic skin texture, romantic candid atmosphere, sharp facial details, 8K UHD, no face changes, no emojis, no text, no watermark.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白衫情侣遮脸双人自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "白衫情侣遮脸双人自拍",
+      "copy_title": "情侣+情侣写真+白衫情侣遮脸双人自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-19T13:09:32.970173+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 8524,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-19T13:09:32.970173+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 8524,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_6409966355f1ce5c51d25ce9_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhdMXjXOEDg",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhdMXjXOEDg/",
+      "creator": "promptfyai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Some love stories don't need colours… their beauty shines in every shade of black and white. 🖤🤍✨\n\nPrompt Code: P-63239762 \n\n#lovestory❤️ #couplegoals💑 #blackandwhitephotography #monochromelove #vintagevibes #indiancouple #traditionallook #coupleportrait #forevertogether #purelove #timelessromance #loveineveryframe #romanticportrait #togetherforever #instagramcouple #cinematicphotography #desicouple #beautifulmoments #soulmates #couplephotography",
+      "description": "@promptfyai 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黑白情侣贴肩温情自拍",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/promptfyai/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "黑白情侣贴肩温情自拍",
+      "copy_title": "情侣+情侣写真+黑白情侣贴肩温情自拍+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:05:14.747312+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": 35,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:05:14.747312+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": 35,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhdMXjXOEDg_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhZgClNJaFZ",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhZgClNJaFZ/",
+      "creator": "prompt.deck",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Capture the warm glow of love as you share this enchanting moment under twinkling fairy lights. Dressed in elegant maroon, let your personalities shine bright amidst the dreamy bokeh backdrop. ✨❤️\nWant to recreate this look? Download the Prompt Deck app and get the exact prompt.\n📲 App link in bio.\n\n#PromptDeck #WeddingVibes #NightPortrait #LoveInFocus #SareeStyle\n[elegant wedding portrait, fairy lights photo, maroon saree look, couple in bandhgala, nighttime wedding photography, bokeh background magic, romantic couple pose, indian wedding fashion, saree and bandhgala, warm wedding glow, affectionate couple shot, wedding celebration moments]",
+      "description": "@prompt.deck 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；酒红情侣花环灯光依偎",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/prompt.deck/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "酒红情侣花环灯光依偎",
+      "copy_title": "情侣+情侣写真+酒红情侣花环灯光依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:05:14.677762+00:00",
+        "likes": 241,
+        "likes_display": null,
+        "comments": 7,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:05:14.677762+00:00",
+          "likes": 241,
+          "likes_display": null,
+          "comments": 7,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhZgClNJaFZ_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DharjhTJRmC",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DharjhTJRmC/",
+      "creator": "prompt.deck",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Embrace the magic of a moonlit night, where love glows softly beneath the silver beams. Capture your essence wrapped in elegance and serenity, surrounded by the twinkling fireflies and a tranquil sky. ✨🌙\nWant to recreate this look? Download the Prompt Deck app and get the exact prompt.\n📲 App link in bio.\n\n#PromptDeck #MidnightRomance #SareeStyle #CoupleGoals #DreamyWallpaper\n[moonlight couple, midnight blue aesthetic, saree inspiration, soft illumination photos, firefly night scene, photorealistic couple, dreamy night wallpaper, romantic couple pose, chiffon saree style, intimate couple capture, navy blue outfit, peaceful love moment]",
+      "description": "@prompt.deck 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；蓝纱丽情侣月夜萤火",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/prompt.deck/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "蓝纱丽情侣月夜萤火",
+      "copy_title": "情侣+情侣写真+蓝纱丽情侣月夜萤火+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:05:13.625645+00:00",
+        "likes": 549,
+        "likes_display": null,
+        "comments": 36,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:05:13.625645+00:00",
+          "likes": 549,
+          "likes_display": null,
+          "comments": 36,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DharjhTJRmC_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:Dhc7xPpJVIY",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/Dhc7xPpJVIY/",
+      "creator": "prompt.deck",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "Capture the thrill of adventure with a stunning sunset backdrop and the spirit of the open road. This look radiates confidence and style, making you feel like the hero of your own story. 🏍️✨\nWant to recreate this look? Download the Prompt Deck app and get the exact prompt.\n📲 App link in bio.\n\n#PromptDeck #Motorcycle #Adventure #BikerLife #SunsetVibes\n[motorcycle adventure, biker portrait, sunset photography, confident couple, photorealistic image, adventure couple photo, charcoal leather jacket, biker style, sunset couple shoot, motorcycle lifestyle, outdoor portrait, solo adventure portrait]",
+      "description": "@prompt.deck 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；皮衣情侣骑摩托迎夕阳",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/prompt.deck/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "皮衣情侣骑摩托迎夕阳",
+      "copy_title": "情侣+情侣写真+皮衣情侣骑摩托迎夕阳+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:05:13.627165+00:00",
+        "likes": 54,
+        "likes_display": null,
+        "comments": 6,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:05:13.627165+00:00",
+          "likes": 54,
+          "likes_display": null,
+          "comments": 6,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_Dhc7xPpJVIY_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram:DhcJ3pAjxk3",
+      "platform": "instagram",
+      "post_url": "https://www.instagram.com/p/DhcJ3pAjxk3/",
+      "creator": "minushankar3117",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-28T01:21:14+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-28T01:21:14+00:00",
+      "caption": "A TINY PROPOSAL, A BIG LOVE ❤️💍A whole love story… in the palm of your hand! 🥹❤️💍\n\nOne knee, one ring, two hearts and a lifetime of promises! ✨ A tiny proposal with BIG emotions! 🫶❤️\n\nWould you say YES to this magical proposal? 🥰💍\n\n❤️ SAVE • SHARE • FOLLOW ❤️\n\n#MiniHandPhotography #MiniatureLove #MiniatureCouple #AIPhotoEditing #AIPhotography AICoupleEdit RomanticProposal RingProposal MiniatureProposal CoupleGoals LoveStory SurrealPhotography CreativePhotoEditing FaceLockAI AIPhotoArt PhotoManipulation ViralPhotoEdit TrendingReels InstagramReels TamilReels LoveReels CoupleReels ExplorePage InstaTrending AICreativity\n\nMini hand romantic proposal photo, miniature couple AI photo editing, tiny man proposing to woman, creative AI couple photography, realistic face lock AI editing, romantic ring proposal edit, miniature love story, surreal couple photo manipulation, AI photo editing ideas, viral romantic AI photo, miniature couple photoshoot, creative proposal photography, realistic AI photo manipulation, unique couple photo concept, trending AI photo edits.",
+      "description": "@minushankar3117 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；情侣巨手握手求婚拼贴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.instagram.com/minushankar3117/",
+      "alternate_sources": [],
+      "discovery_origin": "user_provided_profile",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "情侣写真",
+      "image_description": "情侣巨手握手求婚拼贴",
+      "copy_title": "情侣+情侣写真+情侣巨手握手求婚拼贴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "情侣写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-28T01:23:50+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T01:05:13.627273+00:00",
+        "likes": 271,
+        "likes_display": null,
+        "comments": 238,
+        "views": null,
+        "shares": null,
+        "source": "instagram_public_original_and_embed"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T01:05:13.627273+00:00",
+          "likes": 271,
+          "likes_display": null,
+          "comments": 238,
+          "views": null,
+          "shares": null,
+          "source": "instagram_public_original_and_embed"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/instagram_DhcJ3pAjxk3_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:9a26d9e8b781855946001290",
       "platform": "other",
