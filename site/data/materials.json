@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T07:58:49+00:00",
+  "generated_at": "2026-12-29T12:43:31+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,1566 @@
     ]
   },
   "export_stats": {
-    "formal": 3156,
+    "formal": 3178,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2815,
+    "confirmed_duplicates_skipped": 2837,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:f6c51636eb52ee67ec90d784",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/Q8LQCxvLpeUPEI21MApX",
+      "creator": "Darien13it",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"Surreal masterpiece, an Indian father with very short salt and pepper hair and salt and pepper moustache and beard, and he's Indian son, the...\", \"description\": \"\", \"prompts\": [\"prompts are hidden for this creation\"], \"textPrompts\": null, \"tags\": null}",
+      "description": "@Darien13it 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；父子云钟前合掌对望",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父子云钟前合掌对望",
+      "copy_title": "亲子家庭+亲子家庭写真+父子云钟前合掌对望+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T12:22:17.899211+00:00",
+        "likes": 2,
+        "likes_display": null,
+        "comments": null,
+        "views": 24,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T12:22:17.899211+00:00",
+          "likes": 2,
+          "likes_display": null,
+          "comments": null,
+          "views": 24,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f6c51636eb52ee67ec90d784_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1f41851088edc36e32eb4f9b",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/XHc78PRtAGuzBNuL0x1y",
+      "creator": "Darien13it",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"Surreal masterpiece, an Indian father with very short salt and pepper hair and salt and pepper moustache and beard, and he's Indian son, the...\", \"description\": \"\", \"prompts\": [\"prompts are hidden for this creation\"], \"textPrompts\": null, \"tags\": null}",
+      "description": "@Darien13it 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；父子云端共转金色齿轮",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父子云端共转金色齿轮",
+      "copy_title": "亲子家庭+亲子家庭写真+父子云端共转金色齿轮+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T12:22:03.705194+00:00",
+        "likes": 6,
+        "likes_display": null,
+        "comments": null,
+        "views": 27,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T12:22:03.705194+00:00",
+          "likes": 6,
+          "likes_display": null,
+          "comments": null,
+          "views": 27,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1f41851088edc36e32eb4f9b_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1b53e0d46309a647d41f9f59",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/gB3flfFH9PT8S1wdw4YY",
+      "creator": "Darien13it",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"Photorealistic full body photo.\\nA meadow with pink and white flowers. Mother, father, daughter and son.  a beautiful and fascinating South I...\", \"description\": \"\", \"prompts\": [\"prompts are hidden for this creation\"], \"textPrompts\": null, \"tags\": null}",
+      "description": "@Darien13it 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；花田四口粉蓝礼服合照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "花田四口粉蓝礼服合照",
+      "copy_title": "亲子家庭+亲子家庭写真+花田四口粉蓝礼服合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T12:19:37.606186+00:00",
+        "likes": 1,
+        "likes_display": null,
+        "comments": null,
+        "views": 21,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T12:19:37.606186+00:00",
+          "likes": 1,
+          "likes_display": null,
+          "comments": null,
+          "views": 21,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1b53e0d46309a647d41f9f59_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:76d6277d34997af7a22e8d10",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/vUGmZkr3LJUkGSBrzzA7",
+      "creator": "Saronthai",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"3 Generations\", \"description\": \"\", \"prompts\": [\"prompts are hidden for this creation\"], \"textPrompts\": null, \"tags\": [\"mother\", \"daughter\", \"grandma\", \"generations\", \"parents\"]}",
+      "description": "@Saronthai 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；铜铃花廊母女祖孙三代",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "铜铃花廊母女祖孙三代",
+      "copy_title": "亲子家庭+亲子家庭写真+铜铃花廊母女祖孙三代+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T12:10:06.153989+00:00",
+        "likes": 1,
+        "likes_display": null,
+        "comments": null,
+        "views": 34,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T12:10:06.153989+00:00",
+          "likes": 1,
+          "likes_display": null,
+          "comments": null,
+          "views": 34,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_76d6277d34997af7a22e8d10_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f539813ec0f5dbf727346fe8",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/wUYVKmUbwqwewmwoZ55h",
+      "creator": "TONY1960",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"A happy Indian family of four posing against a plain white wall. The mother wears a traditional mustard-yellow saree with gold jewelry. The ...\", \"description\": \"\", \"prompts\": [\"A happy Indian family of four posing against a plain white wall. The mother wears a traditional mustard-yellow saree with gold jewelry. The father wears a light blue shirt with beige trousers and has a smile. The daughter, dressed in a pink and green saree with gold jewelry, has a wedding garland around her neck. The son wears a white t-shirt and blue jeans, standing next to his sister with a cheerful expression. They all stand close together, smiling warmly at the camera.\\\" Would you like any modifications to the prmpt? less \"], \"textPrompts\": null, \"tags\": null}",
+      "description": "@TONY1960 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白墙前父母成年子女合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "白墙前父母成年子女合影",
+      "copy_title": "亲子家庭+亲子家庭写真+白墙前父母成年子女合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T12:09:50.900444+00:00",
+        "likes": 2,
+        "likes_display": null,
+        "comments": null,
+        "views": 30,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T12:09:50.900444+00:00",
+          "likes": 2,
+          "likes_display": null,
+          "comments": null,
+          "views": 30,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f539813ec0f5dbf727346fe8_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:758cbd651ee399413d29321c",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/1pS4Ln6VhZIBdn23mHEG",
+      "creator": "Robins1973",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"Mother and daughter on Diwali\", \"description\": \"A beautiful Indian mother and her young daughter hanging a string of glowing fairy lights across the balcony of a traditional home during Diwali evening.\", \"prompts\": [\"A beautiful Indian mother and her young daughter hanging a string of glowing fairy lights across the balcony of a traditional home during Diwali evening. The mother smiles as she guides her daughter's hands, both dressed in vibrant silk saris and salwar kameez in saffron, magenta, and emerald. Terracotta diyas flicker along the railing, casting golden reflections on their faces. Warm, intimate atmosphere, soft bokeh of distant city lights, cinematic documentary photography, rich color and tender emotion.\\n, , elegant painting by glory, grimme, dani, poetic, subtle brush strokes, smooth details, an epic masterpiece painting, high definition, 16k, high fantasy, hdr, vibrant, surrealism\"], \"textPrompts\": null, \"tags\": null}",
+      "description": "@Robins1973 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；母女阳台悬挂节庆灯串",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母女阳台悬挂节庆灯串",
+      "copy_title": "亲子家庭+亲子家庭写真+母女阳台悬挂节庆灯串+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:03+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T12:06:51.626496+00:00",
+        "likes": 6,
+        "likes_display": null,
+        "comments": 4,
+        "views": 26,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T12:06:51.626496+00:00",
+          "likes": 6,
+          "likes_display": null,
+          "comments": 4,
+          "views": 26,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_758cbd651ee399413d29321c_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1d5c9e9e848df45cf1955890",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/SmFitTerDbHphlZYbugt",
+      "creator": "Nani_creations",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"Mother and Daughter doing puja in the indian home, traditional clothes Cinematic film still\", \"description\": null, \"prompts\": [\"Mother and Daughter doing puja in the indian home, traditional clothes Cinematic film still, shot on v-raptor XL, film grain, vignette, color graded, post-processed, cinematic lighting, 35mm film, live-action, best quality, atmospheric, a masterpiece, epic, stunning, dramatic\"], \"textPrompts\": null, \"tags\": null}",
+      "description": "@Nani_creations 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；母女灯下捧谷物祈福",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母女灯下捧谷物祈福",
+      "copy_title": "亲子家庭+亲子家庭写真+母女灯下捧谷物祈福+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T12:06:34.296391+00:00",
+        "likes": 9,
+        "likes_display": null,
+        "comments": 2,
+        "views": 32,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T12:06:34.296391+00:00",
+          "likes": 9,
+          "likes_display": null,
+          "comments": 2,
+          "views": 32,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1d5c9e9e848df45cf1955890_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:307bbb6add9407f573f68d71",
+      "platform": "other",
+      "post_url": "https://pixabay.com/illustrations/ai-generated-family-dipawali-poeple-8261849",
+      "creator": "socialsudo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"@context\": \"https://schema.org\", \"@type\": \"ImageObject\", \"acquireLicensePage\": \"https://pixabay.com/illustrations/ai-generated-family-dipawali-poeple-8261849/\", \"author\": {\"@type\": \"Person\", \"description\": \"Donate at https://www.paypal.me/socialsudo\", \"image\": \"https://cdn.pixabay.com/user/2019/05/16/09-32-10-712_96x96.jpg\", \"interactionStatistic\": {\"@type\": \"InteractionCounter\", \"interactionType\": \"https://schema.org/FollowAction\", \"userInteractionCount\": 273}, \"name\": \"socialsudo\", \"url\": \"https://pixabay.com/users/socialsudo-9680172/\"}, \"commentCount\": 0, \"contentUrl\": \"https://cdn.pixabay.com/photo/2023/09/19/06/00/ai-generated-8261849_1280.jpg\", \"datePublished\": \"2023-09-20T22:50:04.569Z\", \"description\": \"Family celebrating Diwali outdoors with glowing sparklers.\", \"encodingFormat\": \"image/jpeg\", \"headline\": \"Family celebrating Diwali with sparklers photo\", \"interactionStatistic\": [{\"@type\": \"InteractionCounter\", \"interactionType\": \"https://schema.org/ViewAction\", \"userInteractionCount\": 750}, {\"@type\": \"InteractionCounter\", \"interactionType\": \"https://schema.org/DownloadAction\", \"userInteractionCount\": 461}, {\"@type\": \"InteractionCounter\", \"interactionType\": \"https://schema.org/LikeAction\", \"userInteractionCount\": 2}, {\"@type\": \"InteractionCounter\", \"interactionType\": \"https://schema.org/BookmarkAction\", \"userInteractionCount\": 2}], \"isAccessibleForFree\": true, \"isFamilyFriendly\": true, \"keywords\": \"Ai Generated, Family, Dipawali, Poeple, Festival, Lights, Indoors, Lifestyle, Deepawali, Asian, Worship, Culture, People, Indian, Hindu, Diwali, Bright, Hand, Puja, Decorative, Colorful, Home, Rangoli, Pooja, Oil, Dark, Religion, Glowing, Female\", \"license\": \"https://pixabay.com/service/license-summary/\", \"name\": \"Family celebrating Diwali with sparklers photo\", \"representativeOfPage\": true, \"thumbnailUrl\": \"https://cdn.pixabay.com/photo/2023/09/19/06/00/ai-generated-8261849_960_720.jpg\", \"uploadDate\": \"2023-09-20T22:50:04.569Z\", \"height\": 6640, \"width\": 4480}",
+      "description": "@socialsudo 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；印度四口灯下共燃烟花",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pixabay.com/users/socialsudo-9680172/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "印度四口灯下共燃烟花",
+      "copy_title": "亲子家庭+亲子家庭写真+印度四口灯下共燃烟花+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T08:38:20.530690+00:00",
+        "likes": 2,
+        "likes_display": null,
+        "comments": 0,
+        "views": 750,
+        "shares": null,
+        "source": "pixabay_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T08:38:20.530690+00:00",
+          "likes": 2,
+          "likes_display": null,
+          "comments": 0,
+          "views": 750,
+          "shares": null,
+          "source": "pixabay_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_307bbb6add9407f573f68d71_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a9e6587937bbf2b11ec9b818",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/v3WuHdwWcT1TJf2Lqbm3",
+      "creator": "jflesdeux",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"Mother and daughter\", \"description\": null, \"prompts\": [\"A realistic portrait of two smiling and dancing young Indian ladies, wearing colourful traditional Indian sari.\", \"Close-up portrait, color portrait, Linkedin profile picture, professional portrait photography by Martin Schoeller, by Mark Mann, by Steve McCurry, bokeh, studio lighting, canon lens, shot on dslr, 64 megapixels, sharp focus\"], \"textPrompts\": null, \"tags\": null}",
+      "description": "@jflesdeux 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；彩色纱丽母女贴肩微笑",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "彩色纱丽母女贴肩微笑",
+      "copy_title": "亲子家庭+亲子家庭写真+彩色纱丽母女贴肩微笑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T08:28:30.573615+00:00",
+        "likes": 12,
+        "likes_display": null,
+        "comments": 2,
+        "views": 54,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T08:28:30.573615+00:00",
+          "likes": 12,
+          "likes_display": null,
+          "comments": 2,
+          "views": 54,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a9e6587937bbf2b11ec9b818_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:2d27edbdcd6131b8723b66e3",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/egYw6JK5JaPa5aXpACS4",
+      "creator": null,
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"The daughter is now grown up, wearing modern clothes, holding a smartphone, ignoring her mother. The mother stands behind her, sad and silen...\", \"description\": \"\", \"prompts\": [\"The daughter is now grown up, wearing modern clothes, holding a smartphone, ignoring her mother. The mother stands behind her, sad and silent. Same house, but emotional distance is visible. Indian image\"], \"textPrompts\": null, \"tags\": null}",
+      "description": "@未知账号 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；母女背靠背手机疏离",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母女背靠背手机疏离",
+      "copy_title": "亲子家庭+亲子家庭写真+母女背靠背手机疏离+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T08:28:28.260848+00:00",
+        "likes": 30,
+        "likes_display": null,
+        "comments": 1,
+        "views": 101,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T08:28:28.260848+00:00",
+          "likes": 30,
+          "likes_display": null,
+          "comments": 1,
+          "views": 101,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_2d27edbdcd6131b8723b66e3_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:5a4b2e4a2267ec4de7df8650",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/0C4lz9FYf81LXDBGyxN4",
+      "creator": "Kukku2050",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"A Mother's Kitchen – The Taste of Love and Tradition\", \"description\": \"Fresh chapatis, a glowing village chulha and three happy children. A mother's love is often served in the simplest ways, one warm homemade meal at a time. ❤️🫓\", \"prompts\": [\"prompts are hidden for this creation\"], \"textPrompts\": null, \"tags\": [\"indian-village\", \"mother-s-love\", \"village-kitchen\", \"family-moments\", \"traditional-food\"]}",
+      "description": "@Kukku2050 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；母亲土灶烙饼三宝围坐",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母亲土灶烙饼三宝围坐",
+      "copy_title": "亲子家庭+亲子家庭写真+母亲土灶烙饼三宝围坐+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T08:28:27.181431+00:00",
+        "likes": 3,
+        "likes_display": null,
+        "comments": null,
+        "views": 12,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T08:28:27.181431+00:00",
+          "likes": 3,
+          "likes_display": null,
+          "comments": null,
+          "views": 12,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_5a4b2e4a2267ec4de7df8650_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:72d86b58fa0b62fc9599643a",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/OPnIrqH17NLcr5ufUHjo",
+      "creator": "Kukku2050",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"A Mother's Arms, A Child's Forever Home\", \"description\": \"Her embrace is his safest place, her smile is his happiness and her love is his first home. A bond that lasts forever.\", \"prompts\": [\"prompts are hidden for this creation\"], \"textPrompts\": null, \"tags\": [\"indian-mother-love\", \"mother-son-bond\", \"maternal-love\", \"family-portrait\", \"forever-together\"]}",
+      "description": "@Kukku2050 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；金边白衣母子庭院相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "金边白衣母子庭院相拥",
+      "copy_title": "亲子家庭+亲子家庭写真+金边白衣母子庭院相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T08:28:23.628016+00:00",
+        "likes": 8,
+        "likes_display": null,
+        "comments": null,
+        "views": 29,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T08:28:23.628016+00:00",
+          "likes": 8,
+          "likes_display": null,
+          "comments": null,
+          "views": 29,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_72d86b58fa0b62fc9599643a_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4157dd8314407c3f1fb44ba2",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/Khn3zIl9aefSRvSsAL6e",
+      "creator": "Sid4rever",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "{\"title\": \"“A warm and loving outdoor family scene in front of a colorful balloon and toy shop. The mother is a beautiful Indian woman with curly dark ...\", \"description\": \"\", \"prompts\": [\"“A warm and loving outdoor family scene in front of a colorful balloon and toy shop. The mother is a beautiful Indian woman with curly dark hair, wearing a deep wine red sheer nighty and black-rimmed glasses, holding her adorable one-year-old daughter in her lap. The baby is a chubby Indian toddler with soft, curly dark hair, wearing a pastel pink frock, smiling sweetly and looking up at her parents. The father, an Indian man with a warm smile and natural features, stands close, gently leaning in to kiss the toddler’s forehead. The scene is full of love, playful emotions, and intimate family bonding, with vibrant colors and natural daylight. The background softly shows colorful balloons and a toy shop, creating a joyful and cozy atmosphere.”\", \"Cinematic film still, shot on v-raptor XL, film grain, vignette, color graded, post-processed, cinematic lighting, 35mm film, live-action, best quality, atmospheric, a masterpiece, epic, stunning, dramatic\"], \"textPrompts\": null, \"tags\": null}",
+      "description": "@Sid4rever 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；气球店前三口温柔依偎",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "气球店前三口温柔依偎",
+      "copy_title": "亲子家庭+亲子家庭写真+气球店前三口温柔依偎+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-29T08:25:41.236128+00:00",
+        "likes": 17,
+        "likes_display": null,
+        "comments": 3,
+        "views": 85,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-29T08:25:41.236128+00:00",
+          "likes": 17,
+          "likes_display": null,
+          "comments": 3,
+          "views": 85,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4157dd8314407c3f1fb44ba2_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:5adb2748b80b6c13415df859",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/happy-indian-family-diwali-sparklers-ai-photo-prompt",
+      "creator": "promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "Happy Indian Family Diwali Sparklers AI Photo Prompt HOME ABOUT US PRIVACY POLICY CONTACT US TERMS AND CONDITIONS AI POLICY DISCLAIMER GALLARY BLOG QUOTES INSTAGRAM BIO'S CHATGPT PHOTO COMMANDS PROMPT LIBRARIES → MENU SEARCH → AI POLICY HOME LIBRARIES ABOUT US CONTACT US PRIVACY POLICY TERMS & CONDITIONS GET PROMPTS → MENU SEARCH → Home → About us → Privacy Policy → Contact us → Terms and Conditions → Ai Policy → Disclaimer → Gallary → Blog → Quotes → Instagram Bio's → ChatGPT Photo Commands → Prompt Libraries → LOGIN CREATE ACCOUNT Family Prompts Happy Indian Famil… Happy Indian Family Diwali Sparklers AI Photo Prompt Bring holiday cheer to your designs with this family Diwali prompt. Copy & paste the prompt directly to create joyful night portraits with sparklers and diyas. Shared by @PromptBird • November 2, 2026 PROMPT Optimized for Gemini Save An ultra-realistic, high-resolution candid photograph capturing a warm, joyful Indian family of four—a mother, father, and their two young children (the daughter on the left, approximately 7–8 years old, and the slightly taller son on the right, approximately 8–9 years old, inspired by image_5.png)—celebrating Diwali together at night on their brick-paved home patio. The father, on the left, is a man in his mid-30s with short, neatly styled dark hair and a warm, affectionate smile. He wears a rich maroon traditional festive kurta with subtle, intricate golden embroidery on the collar. He is crouched closely and supportively behind his daughter, with one arm gently resting near her shoulder as they watch the sparkler. The mother, on the right, is a woman in her early to mid-30s with a graceful, joyful expression and a warm smile showing her teeth. She wears a rich festive silk saree in deep emerald green and gold, intricately patterned with traditional zari work, with a matching border. Her dark hair is styled back and adorned with a garland of fresh white jasmine flowers (gajra). She wear traditional gold jewelry, including earrings, a necklace, and bangles. She is crouched closely beside her son, leaning in warmly as she holds a hand sparkler near his to help him enjoy the fireworks. The young girl (image_2.png) has a softly rounded face, warm medium-brown skin, large expressive dark-brown eyes, and a joyful, delighted smile. She wear a festive traditional lehenga consisting of a short-sleeved deep purple blouse with golden embroidery and a flowing mustard-yellow skirt with natural folds. She is bending down naturally, holding a sparkling hand sparkler (fuljhadi) in her right hand, her hand gently supported by her father's guidance. Her brother (image_3.png) is crouched beside her on the right, with a happy, focused expression as he watches the sparklers. He has a softly rounded face, warm medium-brown skin, and short, thick, natural black wavy hair swept across his forehead. He wears a traditional festive orange-gold jacket with rich gold and bronze embroidery over a cream-colored long-sleeved kurta, paired with cream-gold trousers and traditional brown mojari shoes. He holds his own glowing hand sparkler, extending it slightly forward as his mother watches. Both sparklers throw off dazzling, natural golden-warm sparks that illuminate all four faces from below, creating a flickering amber-golden glow with realistic highlights, reflections, and shadows on their faces and rich traditional attire. On the brick ground in front of them, a small, spinning ground chakra (ground spinner) is sparking, leaving gentle glowing traces, alongside empty festive cracker packaging and traditional clay diyas. A small fountain cracker (anar) glows gently a safe distance behind them on the patio. The background features a softly blurred (bokeh) Indian home veranda decorated with hanging paper lanterns (kandils), vertical strings of warm golden fairy lights, and glowing door lights. A few indistinct figures can be seen in the distant background, with the soft, dark night filling out the surroundings. Capture the shot in a vertical 9:16 portrait orientation at an eye-level perspective, using a portrait-lens (such as 85mm) to create a beautiful shallow depth of field. The focus is sharp on the family, with soft natural motion blur on the flying sparks and gentle, atmospheric smoke catching the golden illumination. The color grading is rich and warm, highlighting maroon, emerald green, gold, deep purple, and orange tones with natural low-light grain and soft shadows, completely avoiding harsh artificial flash. Show full prompt Copy 60 0 Share MODEL OR TOOL Gemini TAGS # Family Prompts # Festival Prompts # Kids Diwali Prompts Prompt details ✨ Best for Gemini 📝 Length About 572 words # Prompt code #p307 📷 Uses your own photo Yes How to use this prompt in Gemini Tap Copy to copy the full Happy Indian Family Diwali Sparklers AI Photo Prompt. Open Gemini and start a new chat. Upload the photo you want to transform. Paste the prompt and send it. Not quite right? Ask it to change one detail at a time. Tip Use detailed scene anchors like \"family of four crouching together\", \"children holding glowing sparklers\", and \"spinning ground chakkra on brick floor\" to keep everyone connected naturally in the frame. If any of the four faces appear blurred or mismatched under dynamic sparkler light, switch the tool between ChatGPT and Gemini or re-generate 2 to 3 times. Provide sharp, front-facing reference portraits with neutral indoor lighting for each family member so the AI maps individual smiles and ethnic details cleanly. More prompts like this Explore More More Libraries Like This Explore similar AI photo prompt collections and discover more ideas. Boys Diwali Prompts Kids Prompts Bathukamma Prompts Couple Prompts View All Libraries Instagram Bios & Captions Explore related Instagram bio categories and caption styles to find more ideas for your profile. 2 Line Instagram Bios for Girls Attitude Insta Bio for Girl Gen Z Instagram Bios for Girls Instagram Bio For Girls Instagram Bios For Boys Browse Bios & Captions Latest Quotes Explore recent quote collections and copy-ready quotes for different moods, occasions, and moments. Gujarati Love Shayari ❤️ Telugu Betrayal Quotes Love Lines in English Love Quotes in English Browse All Quotes Blog Read helpful articles, practical tutorials, creative ideas, and useful guides from Prompt Bird. Birthday Wishes for Sister: 200+ Heartfelt & Funny, Sweet Happy Birthday Wishes for Brother: 150+ Heartfelt Ideas VELOCITY SLOWMO CapCut Template 🔥 | Free Slow Motion Reel Best AI Tools for Video Creation in 2026: Top Picks Browse Blog AI Tools Commands Discover useful commands and shortcuts for working with popular AI tools. ChatGPT Photo Commands View All AI Tools Explore More More Libraries Like This Explore similar AI photo prompt collections and discover more ideas. Boys Diwali Prompts Kids Prompts Bathukamma Prompts Couple Prompts View All Libraries Instagram Bios & Captions Explore related Instagram bio categories and caption styles to find more ideas for your profile. 2 Line Instagram Bios for Girls Attitude Insta Bio for Girl Gen Z Instagram Bios for Girls Instagram Bio For Girls Instagram Bios For Boys Browse Bios & Captions Latest Quotes Explore recent quote collections and copy-ready quotes for different moods, occasions, and moments. Gujarati Love Shayari ❤️ Telugu Betrayal Quotes Love Lines in English Love Quotes in English Browse All Quotes Blog Read helpful articles, practical tutorials, creative ideas, and useful guides from Prompt Bird. Birthday Wishes for Sister: 200+ Heartfelt & Funny, Sweet Happy Birthday Wishes for Brother: 150+ Heartfelt Ideas VELOCITY SLOWMO CapCut Template 🔥 | Free Slow Motion Reel Best AI Tools for Video Creation in 2026: Top Picks Browse Blog AI Tools Commands Discover useful commands and shortcuts for working with popular AI tools. ChatGPT Photo Commands View All AI Tools × × Share Your Feedback Submit Feedback Prompt Bird Prompt Bird is a free copy-paste library: AI photo editing prompts for Gemini and ChatGPT, AI tool shortcut codes, quotes in multiple languages, Instagram bio ideas, and editing templates and tutorials on our blog. FOLLOW US ON SOCIAL MEDIA EXPLORE HOME LIBRARIES GALLERY BLOG QUOTES INSTAGRAM BIO'S Ai SLASH COMMAND'S QUICK LINKS ABOUT CONTACT AI POLICY PRIVACY TERMS PROMPTS UPDATED DAILY DEC 29 2026 JOIN THE NEST 🪹 GET NEW PROMPTS IN YOUR INBOX No spam. Only fresh AI photo prompts every week. Website SUBSCRIBE → © 2026 PROMPT BIRD / ALL RIGHTS RESERVED",
+      "description": "@promptbird 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；四口之家灯下仙女棒",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "四口之家灯下仙女棒",
+      "copy_title": "亲子家庭+亲子家庭写真+四口之家灯下仙女棒+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_5adb2748b80b6c13415df859_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:086e5aeeb3103ad1aba420e4",
+      "platform": "other",
+      "post_url": "https://promptbird.in/prompt/traditional-indian-family-photo-prompt-for-4-members-copy-paste",
+      "creator": "promptbird",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "Traditional Indian Family Photo Prompt for 4 Members | Copy & Paste HOME ABOUT US PRIVACY POLICY CONTACT US TERMS AND CONDITIONS AI POLICY DISCLAIMER GALLARY BLOG QUOTES INSTAGRAM BIO'S CHATGPT PHOTO COMMANDS PROMPT LIBRARIES → MENU SEARCH → AI POLICY HOME LIBRARIES ABOUT US CONTACT US PRIVACY POLICY TERMS & CONDITIONS GET PROMPTS → MENU SEARCH → Home → About us → Privacy Policy → Contact us → Terms and Conditions → Ai Policy → Disclaimer → Gallary → Blog → Quotes → Instagram Bio's → ChatGPT Photo Commands → Prompt Libraries → LOGIN CREATE ACCOUNT Family Prompts Traditional Indian… Traditional Indian Family Photo Prompt for 4 Members | Copy & Paste Create a beautiful traditional Indian family portrait with this AI photo prompt for four members. Copy & Paste to generate a realistic studio family photo with elegant ethnic outfits. Shared by @PromptBird • December 13, 2026 PROMPT Optimized for ChatGPT Save Create an ultra-realistic, premium-quality Traditional Indian Family Studio Portrait – Four Member Family Photography, using my uploaded reference photograph(s) exclusively for the facial identities of the corresponding family members. 1. SUBJECT IDENTIFICATION, AGE & GENDER Recreate a beautiful Indian family consisting of exactly FOUR family members: Person 1 – Father - Category: Adult Man. - Approximate visual age: 30–35 years. - Gender: Male. Person 2 – Mother - Category: Adult Woman. - Approximate visual age: 25–30 years. - Gender: Female. Person 3 – Elder Daughter - Category: Little Girl. - Approximate visual age: 5–7 years. - Gender: Female. Person 4 – Younger Daughter - Category: Baby Girl / Toddler. - Approximate visual age: 1–2 years. - Gender: Female. All four individuals must have age-appropriate facial features, natural body proportions, and realistic appearances. Do not change the age category of any family member. 2. FACIAL IDENTITY PRESERVATION — HIGHEST PRIORITY Use the uploaded reference photograph(s) exclusively for facial identity. Preserve the individual facial characteristics of each corresponding family member: - Original face shape. - Eyes and eyebrows. - Nose structure. - Lips and mouth shape. - Cheeks and jawline. - Natural skin tone. - All recognizable facial characteristics. Each family member must remain individually recognizable. STRICT RULE: PRESERVE ONLY FACIAL IDENTITY. Do NOT copy the original reference photograph(s): - Hairstyles or haircuts. - Clothing. - Jewelry or accessories. - Body positioning. - Hand positioning. - Facial expressions. - Background or environment. Recreate all hairstyles, clothing, jewelry, poses, expressions, and studio styling according to the design described below. Do not mix the facial identities of different family members. 3. CANVAS AND COMPOSITION - Vertical portrait photography. - Aspect ratio 2:3. - Resolution 1080 × 1620 pixels or higher. - Professional Indian family studio photography. - Full family group portrait. - Four family members only. - Balanced, symmetrical composition. - Premium professional photography finish. Recreate the original reference image's framing, subject placement, proportions, and family arrangement as closely as possible. 4. BACKGROUND — PROFESSIONAL STUDIO Create a beautiful dark blue-grey studio background. - Smooth charcoal-blue gradient. - Subtle lighter illumination behind the family. - Darker corners. - Soft professional studio lighting. - Clean, uncluttered background. - Gentle depth and natural shadows. No furniture, unnecessary decorations, or additional objects. 5. FATHER — BACK ROW Position the father standing directly behind the mother and children, slightly toward the left. Outfit: - Light sky-blue formal shirt. - Full sleeves. - Front button closure. - Neatly pressed fabric. - Collar naturally open at the neck. - No tie. Hairstyle and grooming: - Short, naturally textured black hair. - Neatly maintained beard and moustache. - Clean, natural appearance. Pose: - Standing upright behind the family. - Looking directly at the camera. - Gentle natural smile. - One arm extending around the mother's shoulder. - Other hand gently resting around the elder daughter's shoulder. His posture should communicate warmth, protection, and family affection. 6. MOTHER — CENTER Position the mother seated in the center foreground. Outfit: - Beautiful traditional turquoise-blue Indian saree. - Matching turquoise blouse. - Elegant gold and silver decorative saree border. - Delicate traditional embroidery. - Light transparent pallu draped naturally over one shoulder. - Beautiful traditional Indian fabric texture. Jewelry: - Traditional gold earrings. - Delicate gold necklace. - Traditional bangles. - Small black bindi. - Subtle traditional Indian styling. Hairstyle: - Long, dark black hair. - Neatly pulled back and styled. - Natural hair texture. - Small traditional vermilion detail at the hair parting. Pose: - Seated comfortably in the center. - Facing the camera. - Beautiful gentle smile. - Holding the younger baby girl securely on her lap. - Both arms naturally supporting the baby. The mother should be the central visual anchor of the family portrait. 7. ELDER DAUGHTER — LEFT SIDE Position the elder daughter in front of the father, slightly toward the left side of the mother. Age: 5–7 years old. Outfit: - Beautiful bright magenta-pink traditional Indian ethnic dress. - Short-sleeved blouse. - Decorative pink and silver embroidery. - Golden-yellow long flared skirt. - Traditional embroidered borders. - Beautiful festive children's outfit. Accessories: - Small traditional earrings. - Gold necklace. - Delicate bangles. - Small decorative hair accessories. Hairstyle: - Dark black hair. - Medium-length hairstyle. - Soft natural fringe across the forehead. - Hair neatly styled around the face. Pose: - Standing close to her mother. - Body facing slightly toward the camera. - Looking directly at the camera. - Gentle happy smile. - One hand naturally resting near her skirt. - Other hand gently positioned on the mother's lap or close to the baby. Maintain natural proportions appropriate for a 5–7-year-old girl. 8. BABY GIRL — CENTER FOREGROUND Position the younger baby girl on the mother's lap, directly in the center foreground. Age: 1–2 years old. Outfit: - Bright yellow traditional baby girl dress. - Beautiful golden-yellow bodice. - Short decorative sleeves with golden fabric. - Pink and magenta waistband. - Full yellow skirt with subtle golden detailing. - Premium festive Indian baby clothing. Accessories: - Small gold necklace. - Delicate baby bangles. - Tiny traditional earrings. - Small decorative bindi. Hairstyle: - Dark, naturally soft baby hair. - Cute, slightly wavy hairstyle. - Natural baby hair volume. Pose and expression: - Sitting securely on the mother's lap. - Facing the camera. - Looking directly toward the camera. - Beautiful wide, joyful smile. - Mouth slightly open in an adorable happy expression. - Both hands gently brought together near the chest. - Natural toddler posture. Her expression should look innocent, cheerful, and spontaneous. 9. FAMILY INTERACTION AND POSITIONING Recreate the exact family arrangement: - Father standing behind everyone. - Mother seated in the center. - Elder daughter positioned on the left. - Baby daughter seated on the mother's lap in the center foreground. The father should gently embrace the family from behind. The mother should securely hold the baby. The elder daughter should stand close to her mother and younger sister. All four family members should be positioned close together, creating a warm, affectionate family portrait. Ensure natural hand placement and realistic interaction. 10. LIGHTING AND PHOTOGRAPHIC QUALITY - Professional softbox studio lighting. - Soft frontal illumination. - Natural skin tones. - Realistic facial textures. - Detailed hair strands. - Accurate traditional clothing textures. - Beautiful jewelry reflections. - Soft shadows. - Balanced exposure. - Professional portrait retouching. - High-resolution photography. - Premium DSLR studio portrait quality. Avoid excessive skin smoothing or artificial facial changes. 11. FINAL OUTPUT REQUIREMENTS Recreate the supplied family photograph as closely as possible. Preserve: - Exactly four family members. - Father standing behind the family. - Mother seated in the center. - Elder daughter on the left. - Baby daughter on the mother's lap. - Sky-blue shirt for father. - Turquoise-blue saree for mother. - Pink and yellow traditional outfit for elder daughter. - Yellow traditional dress for baby daughter. - Dark blue-grey studio background. - Warm family expressions. - Original family composition and camera framing. Do not add extra people, text, logos, watermarks, borders, or unnecessary decorations. Do not change any family member's facial identity. FINAL GOAL Create an ultra-realistic, premium-quality traditional Indian four-member family studio portrait that closely replicates the supplied design. Use my uploaded reference photograph(s) ONLY for the corresponding family members' facial identities. Recreate all hairstyles, clothing, jewelry, poses, body positioning, expressions, lighting, and background according to the supplied family portrait design. The final photograph should look like a professionally captured Indian family studio portrait, with natural expressions, realistic anatomy, accurate facial identities, and beautiful traditional styling. Show full prompt Copy 29 0 Share MODEL OR TOOL ChatGPT TAGS # Family Prompts Prompt details ✨ Best for ChatGPT 📝 Length About 1225 words # Prompt code #p614 📷 Uses your own photo Yes How to use this prompt in ChatGPT Tap Copy to copy the full Traditional Indian Family Photo Prompt for 4 Members | Copy & Paste prompt. Open ChatGPT and start a new chat. Upload the photo you want to transform. Paste the prompt and send it. Not quite right? Ask it to change one detail at a time. Tip 💡 Tips for Better Results Upload clear reference photos: Use sharp, well-lit photographs of the father, mother, and both daughters to help the AI recognize their individual facial features. Match each identity correctly: Clearly identify which reference photo belongs to each family member to avoid mixing faces. Choose front-facing photos: Images showing the face clearly, without heavy shadows or obstructions, can improve identity consistency. Maintain age accuracy: Make sure the elder daughter looks around 5–7 years old and the younger daughter looks around 1–2 years old. Check family positioning: Review the generated image to ensure the father is standing behind the family, the mother is seated in the center, and both daughters are positioned correctly. Focus on natural expressions: Gentle smiles and relaxed facial expressions help create a more authentic family photograph. Use a compatible AI image generator: Choose an image-generation tool that supports multiple reference images and high-resolution portrait creation. Generate multiple variations: If the first result has incorrect hand placement, clothing details, or facial resemblance, try generating another version. More prompts like this Explore More More Libraries Like This Explore similar AI photo prompt collections and discover more ideas. Kids Diwali Prompts Festival Prompts Trending Prompts 📈 Black & White Prompts View All Libraries Instagram Bios & Captions Explore related Instagram bio categories and caption styles to find more ideas for your profile. 2 Line Instagram Bios for Girls Attitude Insta Bio for Girl Gen Z Instagram Bios for Girls Instagram Bio For Girls Instagram Bios For Boys Browse Bios & Captions Latest Quotes Explore recent quote collections and copy-ready quotes for different moods, occasions, and moments. Gujarati Love Shayari ❤️ Telugu Betrayal Quotes Love Lines in English Love Quotes in English Browse All Quotes Blog Read helpful articles, practical tutorials, creative ideas, and useful guides from Prompt Bird. Birthday Wishes for Sister: 200+ Heartfelt & Funny, Sweet Happy Birthday Wishes for Brother: 150+ Heartfelt Ideas VELOCITY SLOWMO CapCut Template 🔥 | Free Slow Motion Reel Best AI Tools for Video Creation in 2026: Top Picks Browse Blog AI Tools Commands Discover useful commands and shortcuts for working with popular AI tools. ChatGPT Photo Commands View All AI Tools Explore More More Libraries Like This Explore similar AI photo prompt collections and discover more ideas. Kids Diwali Prompts Festival Prompts Trending Prompts 📈 Black & White Prompts View All Libraries Instagram Bios & Captions Explore related Instagram bio categories and caption styles to find more ideas for your profile. 2 Line Instagram Bios for Girls Attitude Insta Bio for Girl Gen Z Instagram Bios for Girls Instagram Bio For Girls Instagram Bios For Boys Browse Bios & Captions Latest Quotes Explore recent quote collections and copy-ready quotes for different moods, occasions, and moments. Gujarati Love Shayari ❤️ Telugu Betrayal Quotes Love Lines in English Love Quotes in English Browse All Quotes Blog Read helpful articles, practical tutorials, creative ideas, and useful guides from Prompt Bird. Birthday Wishes for Sister: 200+ Heartfelt & Funny, Sweet Happy Birthday Wishes for Brother: 150+ Heartfelt Ideas VELOCITY SLOWMO CapCut Template 🔥 | Free Slow Motion Reel Best AI Tools for Video Creation in 2026: Top Picks Browse Blog AI Tools Commands Discover useful commands and shortcuts for working with popular AI tools. ChatGPT Photo Commands View All AI Tools × × Share Your Feedback Submit Feedback Prompt Bird Prompt Bird is a free copy-paste library: AI photo editing prompts for Gemini and ChatGPT, AI tool shortcut codes, quotes in multiple languages, Instagram bio ideas, and editing templates and tutorials on our blog. FOLLOW US ON SOCIAL MEDIA EXPLORE HOME LIBRARIES GALLERY BLOG QUOTES INSTAGRAM BIO'S Ai SLASH COMMAND'S QUICK LINKS ABOUT CONTACT AI POLICY PRIVACY TERMS PROMPTS UPDATED DAILY DEC 29 2026 JOIN THE NEST 🪹 GET NEW PROMPTS IN YOUR INBOX No spam. Only fresh AI photo prompts every week. Website SUBSCRIBE → © 2026 PROMPT BIRD / ALL RIGHTS RESERVED",
+      "description": "@promptbird 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；蓝纱丽父母与黄裙双宝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptbird.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "蓝纱丽父母与黄裙双宝",
+      "copy_title": "亲子家庭+亲子家庭写真+蓝纱丽父母与黄裙双宝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_086e5aeeb3103ad1aba420e4_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:04f7536da433d63423b50922",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/family/mother-and-son-portrait",
+      "creator": "PickyPrompts",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "Mother and Son Emotional Family AI Portrait Prompt Home Categories General Business Guides Blog Contact Home â€º General â€º Family â€º Mother and Son Portrait Mother and Son Portrait About this style Create a heartwarming mother and son portrait with traditional outfits, natural expressions and beautiful warm studio lighting. AI image prompt INPUT CHECK\n1. Upload a clear group photo showing all 2 faces, or one face photo per person in this order: mother seated front left; adult son behind right. \nCheck existing inputs first. Ask only for missing required details. If roles in a group photo are ambiguous, ask which person goes in which position. Never request a design reference. Replace each text field with the supplied value before rendering. \n\nRENDER\nPhoto assignment in upload order: mother seated front left; adult son behind right. Render each face only from its own assigned source. Preserve the differences in eye shape, interocular spacing, eyebrows, nose bridge, cheeks, mouth, age, jaw, hairline and facial hair. Never borrow or average a feature across the two positions. Keep natural expressions, match head/neck lighting, preserve realistic anatomy and use only the accessories named in the design. No tiara, crown, added head ornament, credits or watermark.\n\nSquare warm studio photograph against near-black cocoa with soft amber center. Mother’s head at x35 y43, son’s at x53 y31. Mother seated wearing plum sari, red blouse, gold-edged navy border, bangles and small bindi. Adult son in mustard collared shirt with sleeves rolled, leaning close, hand on her far shoulder and opposite hand gently embracing upper arm. Both look at camera, hands low and relaxed. Frame hair to lap. Warm broad key from upper right, retain age lines and gentle shadows. No typography.\n\nVerify every face against its assigned photo, title spelling, hand ownership, count and crop. Return the finished artwork. Tips for best result Use a clear, high-quality photo and use good lighting Match Your Face Angle With the Chosen Image Use a suitable AI image model/version Category: General â€º Family Tags: MotherAndSon, MotherLove, FamilyPortrait, FamilyPhoto, AIPrompt Related prompts Matching Maroon Outfit Family Portrait Elegant Traditional Family Studio Portrait Traditional Mother and Daughters Temple Portrait Beautiful Father and Daughter Sunset Portrait Emotional Black and White Family Portrait Blue Outfit Family Vacation Photoshoot About FAQ How to Use Privacy Policy Terms and Conditions",
+      "description": "@PickyPrompts 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；芥黄衫成年儿子拥母亲",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "芥黄衫成年儿子拥母亲",
+      "copy_title": "亲子家庭+亲子家庭写真+芥黄衫成年儿子拥母亲+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_04f7536da433d63423b50922_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1a01f0c362887cab5ac6c0c4",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/family/royal-three-generations-family-portrait",
+      "creator": "PickyPrompts",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "Grandfather Father Son Family Portrait AI Photo Prompt Home Categories General Business Guides Blog Contact Home â€º General â€º Family â€º Royal Three Generations Family Portrait Royal Three Generations Family Portrait About this style Create a royal three-generation family portrait featuring grandfather, father and son in elegant black suits with a luxurious garden setting. AI image prompt Three generations\n\nINPUT CHECK\n1. Upload one group photo or three photos in grandfather, father, grandson order. You may also type Random.\n\nAsk only for missing inputs. For Random, create fresh fictional South Indian faces. Use an uploaded face only when explicitly assigned, preserving facial proportions and apparent age. Keep clothing modest, skin texture realistic and expressions natural.\n\nRENDER\nVertical 4:5 garden portrait. Three distinct South Indian men from one family. A dignified silver-haired grandfather sits centered in a dark green tufted leather armchair, black suit, white shirt, royal-blue tie and hands on armrests. Middle-aged father standing behind chair at viewer left in a black shirt and suit, one hand in pocket. Adult grandson stands on right wearing black double-breasted suit and black turtleneck, hands folded. Subtle family resemblance with three different faces and realistic age detail. White estate steps and stone balustrades, defocused green trees. Formal balanced framing, soft outdoor light. Tips for best result Use a clear, high-quality photo and use good lighting Match Your Face Angle With the Chosen Image Use a suitable AI image model/version Category: General â€º Family Tags: FamilyPortrait, ThreeGenerations, GrandfatherFatherSon, AIPhotoPrompt, PickyPrompts Related prompts Matching Maroon Outfit Family Portrait Elegant Traditional Family Studio Portrait Traditional Mother and Daughters Temple Portrait Beautiful Father and Daughter Sunset Portrait Emotional Black and White Family Portrait Blue Outfit Family Vacation Photoshoot About FAQ How to Use Privacy Policy Terms and Conditions",
+      "description": "@PickyPrompts 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黑西装祖孙三代花园照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黑西装祖孙三代花园照",
+      "copy_title": "亲子家庭+亲子家庭写真+黑西装祖孙三代花园照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1a01f0c362887cab5ac6c0c4_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:27c7277e5bbc8958d34ac1db",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/family/royal-south-indian-family-portrait",
+      "creator": "PickyPrompts",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "Royal South Indian Family Portrait AI Prompt Home Categories General Business Guides Blog Contact Home â€º General â€º Family â€º Royal South Indian Family Portrait Royal South Indian Family Portrait About this style Create an elegant South Indian family portrait with traditional silk sarees, gold jewellery and a royal wooden background. AI image prompt INPUT CHECK\nUse clear face photos for middle-aged parents and two adult daughters. A group photo showing all faces clearly is sufficient. Use existing answers. Ask only for missing inputs in a short numbered list. A random sample request satisfies photo inputs. Proceed immediately when ready.\n\nCOMPOSITION\nVertical 3:4 festive Indian family photo, two rows in a warm wood-paneled living room with lamp on right. Seated mother lower left in cream gold floral brocade sari, red blouse and bangles, hands folded. Father seated right in cream kurta, silk shawl and dhoti with crossed legs. Two adult daughters stand close behind in distinct gold silk saris with red borders, embroidered blouses, antique necklaces, jhumkas and red flowers in low buns. Left daughter rests hands on mother's shoulders. Friendly smiles, golden ambient light balanced with soft frontal fill. No text.\n\nIDENTITY AND FINISH\nPreserve each uploaded face, age, complexion, hairline, natural asymmetry and smile. Adapt gaze to the scene. In sample mode create entirely original Indian faces with no celebrity likeness. Give adults the distinctive beauty of a film portrait through expressive eyes, graceful features, flattering light and natural grooming. Keep children age-appropriate. Retain skin texture and realistic proportions. Check head count, fingers, contact shadows and any lettering. No extra words, handles, logos or watermarks. Return one finished image. Tips for best result Use a clear, high-quality photo and use good lighting Match Your Face Angle With the Chosen Image Use a suitable AI image model/version Category: General â€º Family Tags: TraditionalFamily, IndianFamilyPortrait, SilkSaree, ChatGPTPrompts, AIPhotoPrompts, FamilyPhotography Related prompts Matching Maroon Outfit Family Portrait Elegant Traditional Family Studio Portrait Traditional Mother and Daughters Temple Portrait Beautiful Father and Daughter Sunset Portrait Emotional Black and White Family Portrait Blue Outfit Family Vacation Photoshoot About FAQ How to Use Privacy Policy Terms and Conditions",
+      "description": "@PickyPrompts 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；南印度父母成年双女合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "南印度父母成年双女合影",
+      "copy_title": "亲子家庭+亲子家庭写真+南印度父母成年双女合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_27c7277e5bbc8958d34ac1db_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:fd9608e1b420bea8e8dac5bf",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/family/blue-outfit-family-vacation-photoshoot",
+      "creator": "PickyPrompts",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "Blue Outfit Family Vacation AI Photo Prompt Home Categories General Business Guides Blog Contact Home â€º General â€º Family â€º Blue Outfit Family Vacation Photoshoot Blue Outfit Family Vacation Photoshoot About this style Create a stunning family vacation portrait with coordinated blue outfits, white buildings and colourful pink flowers. AI image prompt INPUT CHECK\nUse clear face photos for mother, father, toddler daughter and school-age son. A group photo showing all faces clearly is sufficient. Use existing answers. Ask only for missing inputs in a short numbered list. A random sample request satisfies photo inputs. Proceed immediately when ready.\n\nCOMPOSITION\nVertical 2:3 sunlit full-length travel portrait of four on Mediterranean cobblestone lane. Left mother in white blue floral halter maxi dress holds little daughter on hip wearing powder blue tiered eyelet dress, small bow and white sandals. Right father in light blue linen shirt, white shorts and beige slip-ons rests hand on son's shoulder. Boy front center wears matching blue shirt and shorts, hand in pocket, white sneakers. All smiling. Include all shoes. Limestone walls, blue doors, terracotta pots, vivid pink bougainvillea arching overhead. Soft open shade, airy whites. No text.\n\nIDENTITY AND FINISH\nPreserve each uploaded face, age, complexion, hairline, natural asymmetry and smile. Adapt gaze to the scene. In sample mode create entirely original Indian faces with no celebrity likeness. Give adults the distinctive beauty of a film portrait through expressive eyes, graceful features, flattering light and natural grooming. Keep children age-appropriate. Retain skin texture and realistic proportions. Check head count, fingers, contact shadows and any lettering. No extra words, handles, logos or watermarks. Return one finished image. Tips for best result Use a clear, high-quality photo and use good lighting Match Your Face Angle With the Chosen Image Use a suitable AI image model/version Category: General â€º Family Tags: FamilyVacation, FamilyPhotoshoot, TravelPhotography, ChatGPTPrompts, AIPhotoPrompts, VacationPortrait Related prompts Matching Maroon Outfit Family Portrait Elegant Traditional Family Studio Portrait Traditional Mother and Daughters Temple Portrait Beautiful Father and Daughter Sunset Portrait Emotional Black and White Family Portrait Happy Family Moments Photo Collage About FAQ How to Use Privacy Policy Terms and Conditions",
+      "description": "@PickyPrompts 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；蓝衣四口花巷旅行合照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "蓝衣四口花巷旅行合照",
+      "copy_title": "亲子家庭+亲子家庭写真+蓝衣四口花巷旅行合照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_fd9608e1b420bea8e8dac5bf_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:50d2d4c9bbe2c3fe54e8b88f",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/family/father-daughter-sunset-portrait",
+      "creator": "PickyPrompts",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "Father and Daughter Sunset AI Photo Prompt Home Categories General Business Guides Blog Contact Home â€º General â€º Family â€º Beautiful Father and Daughter Sunset Portrait Beautiful Father and Daughter Sunset Portrait About this style Create a heartwarming father and daughter portrait with traditional outfits, golden sunset lighting and beautiful natural scenery. AI image prompt INPUT CHECK\nUse clear face photos for father and little daughter. A group photo showing all faces clearly is sufficient. Use existing answers. Ask only for missing inputs in a short numbered list. A random sample request satisfies photo inputs. Proceed immediately when ready.\n\nCOMPOSITION\nVertical 2:3 candid sunset meadow photograph. Father on right with wavy hair and neat beard in rolled sleeve dark plum shirt and black watch, looking affectionately down at little daughter supported securely on his forearms at left. She smiles directly at camera with twin hair buns and tiny black bindi, royal blue silk pavadai with ornate rose gold borders, holding a small bunch of tall feathery grass extending toward left edge. Crop father at hips, leave upper quarter airy peach sky. Amber backlight outlining hair, softly lit faces, hazy grasses and distant trees. No lettering.\n\nIDENTITY AND FINISH\nPreserve each uploaded face, age, complexion, hairline, natural asymmetry and smile. Adapt gaze to the scene. In sample mode create entirely original Indian faces with no celebrity likeness. Give adults the distinctive beauty of a film portrait through expressive eyes, graceful features, flattering light and natural grooming. Keep children age-appropriate. Retain skin texture and realistic proportions. Check head count, fingers, contact shadows and any lettering. No extra words, handles, logos or watermarks. Return one finished image. Tips for best result Use a clear, high-quality photo and use good lighting Match Your Face Angle With the Chosen Image Use a suitable AI image model/version Category: General â€º Family Tags: FatherDaughter, DaddyAndDaughter, SunsetPortrait, ChatGPTPrompts, AIPhotoPrompts, FamilyLove Related prompts Matching Maroon Outfit Family Portrait Elegant Traditional Family Studio Portrait Traditional Mother and Daughters Temple Portrait Emotional Black and White Family Portrait Blue Outfit Family Vacation Photoshoot Happy Family Moments Photo Collage About FAQ How to Use Privacy Policy Terms and Conditions",
+      "description": "@PickyPrompts 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；父女芦草落日温柔相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "父女芦草落日温柔相拥",
+      "copy_title": "亲子家庭+亲子家庭写真+父女芦草落日温柔相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_50d2d4c9bbe2c3fe54e8b88f_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:0eb761ba38007f9e994c5a33",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/family/elegant-traditional-family-studio-portrait",
+      "creator": "PickyPrompts",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "Elegant Traditional Indian Family AI Photo Prompt Home Categories General Business Guides Blog Contact Home â€º General â€º Family â€º Elegant Traditional Family Studio Portrait Elegant Traditional Family Studio Portrait About this style Create a premium traditional Indian family portrait with silk sarees, white dhotis, elegant floral decorations and a luxurious studio setting. AI image prompt INPUT CHECK\nUse clear face photos for older mother and father, younger adult woman and man. A group photo showing all faces clearly is sufficient. Use existing answers. Ask only for missing inputs in a short numbered list. A random sample request satisfies photo inputs. Proceed immediately when ready.\n\nCOMPOSITION\n2:3 vertical formal South Indian family photo, four smiling toward camera in two tiers. Older woman seated left on white sofa, peach silk sari pooling on carpet, hands folded. Older silver-haired moustached man seated right with legs crossed, ivory shirt, white dhoti and shawl with gold stripes, black shoes visible. Behind sofa young woman left in burgundy and gold sari with layered necklaces, young man right in white shirt and gold edged shawl. Hands naturally on sofa back. Gold rectangular frame with asymmetric blush roses, baby's breath and trailing eucalyptus against white paneled wall. Soft even light. No text.\n\nIDENTITY AND FINISH\nPreserve each uploaded face, age, complexion, hairline, natural asymmetry and smile. Adapt gaze to the scene. In sample mode create entirely original Indian faces with no celebrity likeness. Give adults the distinctive beauty of a film portrait through expressive eyes, graceful features, flattering light and natural grooming. Keep children age-appropriate. Retain skin texture and realistic proportions. Check head count, fingers, contact shadows and any lettering. No extra words, handles, logos or watermarks. Return one finished image. Tips for best result Use a clear, high-quality photo and use good lighting Match Your Face Angle With the Chosen Image Use a suitable AI image model/version Category: General â€º Family Tags: TraditionalFamilyPortrait, IndianFamily, FamilyPhotoshoot, ChatGPTPrompts, AIPhotoPrompts, StudioPortrait Related prompts Matching Maroon Outfit Family Portrait Traditional Mother and Daughters Temple Portrait Beautiful Father and Daughter Sunset Portrait Emotional Black and White Family Portrait Blue Outfit Family Vacation Photoshoot Happy Family Moments Photo Collage About FAQ How to Use Privacy Policy Terms and Conditions",
+      "description": "@PickyPrompts 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；南印度父母与成年子女",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "南印度父母与成年子女",
+      "copy_title": "亲子家庭+亲子家庭写真+南印度父母与成年子女+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_0eb761ba38007f9e994c5a33_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:bf1cc09afa71a019c8987ed9",
+      "platform": "other",
+      "post_url": "https://pickyprompts.in/prompt/general/family/matching-maroon-outfit-family-portrait",
+      "creator": "PickyPrompts",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T12:40:11+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T12:40:11+00:00",
+      "caption": "Matching Maroon Family Portrait ChatGPT Prompt Home Categories General Business Guides Blog Contact Home â€º General â€º Family â€º Matching Maroon Outfit Family Portrait Matching Maroon Outfit Family Portrait About this style Create a heartwarming family portrait with matching maroon outfits, natural smiles, a dark studio background and professional lighting. AI image prompt INPUT CHECK\nUse clear face photos for father, mother and infant. A group photo showing all faces clearly is sufficient. Use existing answers. Ask only for missing inputs in a short numbered list. A random sample request satisfies photo inputs. Proceed immediately when ready.\n\nCOMPOSITION\nVertical 2:3 waist-up studio photograph of three in coordinated wine tones. Tall father on left in burgundy band collar shirt with rolled sleeves, mother right in ribbed wine dress with delicate gold pendant, small bindi and watch. Both smile toward lens and together support centered infant sitting on their hands in maroon sweater and black trousers, bare feet crossed, eyes bright, lips parted. Closely grouped heads, dark mottled slate background, large left softbox, gentle catchlights. No text.\n\nIDENTITY AND FINISH\nPreserve each uploaded face, age, complexion, hairline, natural asymmetry and smile. Adapt gaze to the scene. In sample mode create entirely original Indian faces with no celebrity likeness. Give adults the distinctive beauty of a film portrait through expressive eyes, graceful features, flattering light and natural grooming. Keep children age-appropriate. Retain skin texture and realistic proportions. Check head count, fingers, contact shadows and any lettering. No extra words, handles, logos or watermarks. Return one finished image. Tips for best result Use a clear, high-quality photo and use good lighting Match Your Face Angle With the Chosen Image Use a suitable AI image model/version Category: General â€º Family Tags: FamilyPortrait, MatchingOutfits, BabyFamilyPortrait, ChatGPTPrompts, AIPhotoPrompts, FamilyPhotography Related prompts Elegant Traditional Family Studio Portrait Traditional Mother and Daughters Temple Portrait Beautiful Father and Daughter Sunset Portrait Emotional Black and White Family Portrait Blue Outfit Family Vacation Photoshoot Happy Family Moments Photo Collage About FAQ How to Use Privacy Policy Terms and Conditions",
+      "description": "@PickyPrompts 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；酒红同装父母抱婴合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://pickyprompts.in/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "酒红同装父母抱婴合影",
+      "copy_title": "亲子家庭+亲子家庭写真+酒红同装父母抱婴合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T12:42:02+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": null,
+      "metric_snapshots": [],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_bf1cc09afa71a019c8987ed9_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:a74e97084330724df9be464b",
       "platform": "other",
