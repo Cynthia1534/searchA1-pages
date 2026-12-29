@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T03:58:48+00:00",
+  "generated_at": "2026-12-29T01:22:31+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,1884 @@
     ]
   },
   "export_stats": {
-    "formal": 3067,
+    "formal": 3091,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2726,
+    "confirmed_duplicates_skipped": 2750,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:dab536e0ce1969e48024ecff",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2561",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Young Gujarati boys on terrace wearing short kurtas and jeans, engaging in kite-cutting battle, shouting “Kai Po Che!”, sky packed with patangs, intense sunlight, fast wind effect, realistic facial expressions, high-energy Uttarayan celebration, cinematic action shot.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；彩衣少年屋顶斗风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "节庆",
+      "image_description": "彩衣少年屋顶斗风筝",
+      "copy_title": "宝宝儿童+节庆+彩衣少年屋顶斗风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:59:08.883257+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 6009,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:59:08.883257+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 6009,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_dab536e0ce1969e48024ecff_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ad8bf4615646cff3fd632ee0",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2595",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Ultra-realistic, 8k, a direct close-up zoom face visible. side angle shot. Make these two are sitting facing away from each other, leaning against each other's backs, holding kites in hand, a sunny rooftop with soft-charming smile face looking into camera. Many colorful kites are soft-focus in the sky and two soft-focus kites foreground down corner.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；背靠背情侣共握彩鸢",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "背靠背情侣共握彩鸢",
+      "copy_title": "情侣+节庆+背靠背情侣共握彩鸢+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:59:06.147892+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7069,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:59:06.147892+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7069,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ad8bf4615646cff3fd632ee0_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:2b210a1d9a4d6637d3451df6",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2598",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "[14:51, 1/9/2026] Kashish: This expertly composed cinematic landscape frame captures a figure in a precisely calculated moment of high-stakes tension, photographed from a direct eye-level angle using professional film equipment with dramatic lighting that creates strong chiaroscuro effects throughout the ancient temple interior. The subject maintains an intensely focused, cautious posture while leaning forward with both hands carefully positioned to execute what appears to be a critical artifact exchange, their body language conveying meticulous precision and barely contained nervous energy as they concentrate on the delicate task at hand. The iconic adventurer styling features a weathered brown leather fedora with authentic aging and creases that cast dramatic shadows across the face, paired with a rugged brown leather jacket showing realistic wear patterns and rich patina that suggests countless expeditions, while earth-toned clothing completes the classic explorer aesthetic. The atmospheric environment consists of ancient stone architecture with intricate carved details and weathered surfaces covered in natural vines and moss, creating an authentically aged temple or cave setting illuminated by mysterious ambient lighting that suggests hidden chambers and archaeological significance. The central golden idol serves as both a crucial prop and visual focal point, its highly reflective metallic surface catching and amplifying the warm lighting while positioned on a stone pedestal that emphasizes its ceremonial importance and creates narrative tension around the impending switch. The rich color palette emphasizes warm earth tones of chocolate brown, burnished gold, and aged amber, contrasted against the cool gray stones and deep shadows that create atmospheric depth and enhance the mysterious, underground ambiance. Dramatic spotlighting creates selective illumination that highlights the subject's determined facial expression and the gleaming artifact while allowing the background to fall into moody shadows, using controlled depth of field to maintain sharp focus on the critical action while softly blurring peripheral cave details. The overall mood radiates adventurous suspense with classic 1980s action-adventure film aesthetics, captured in standard 16:9 cinematic aspect ratio that makes this frame perfect for movie stills, adventure-themed promotional materials, or iconic treasure-hunting sequences designed to convey maximum excitement and archaeological mystique.\r\n[15:49, 1/9/2026] Kashish: Recreate from scratch a surreal urban street scene where the subject is standing on a sidewalk in front of a mid-century stone building, holding multiple balloon strings that lift oversized versions of their own\r\nhead. Scene:\r\nA daytime city street with neutral stone architecture behind the subject. The building has vertical rectangular windows with black metal frames, a smooth pale-gray façade, and a hedge of dense green bushes at waist height behind the subject. The sidewalk is made of pale concrete tiles with geometric patterns and a thin curb. Soft midday sun from the upper left casts mild, realistic shadows.\r\nSubject:\r\nThe person stands relaxed, facing the camera, holding several white balloon strings in their right hand. At the ends of the strings float four oversized balloon heads, each one an enlarged version of the subject's own face, each expressing a slightly different playful facial expression (smirking, pouting, tongue out, etc.). The balloon heads must remain large, glossy, and cartoonishly inflated but still resembling the\r\nsubject.\r\nOutfit:\r\n- Oversized baggy black half zip sweater\r\n- oversized loose fit black pants - Air jordan 1\r\n- black sunglasses exactly as in the reference photo\r\n- Minimal accessories unless needed for realism\r\nLighting:\r\nNatural sunlight with crisp highlights, soft shadows on the subject, and reflective sheen on the balloon heads. Maintain consistent direction of light across all elements.\r\nComposition:\r\nMid-shot/full-body street photograph, taken from a standing eye-level position. Slightly wide lens perspective. Subject centered, balloons occupying the upper half of the frame, building and bushes as background.\r\nCamera Technicals (surgical):\r\n- Camera: Fujifilm X100V\r\n- Lens: 23mm f/2 fixed\r\n- Effective Full-Frame Equivalent Focal Length: 35mm\r\n- Aperture: f/4 (good sharpness, slight background separation)\r\n-Shutter: 1/500s\r\n- ISO: 160\r\n-White Balance: 5300K (daylight)\r\n- Distance to subject: 2 meters\r\n- Camera height: 1.55 meters, straight-on angle\r\n- Focus: Single-point AF on subject's face\r\nMood & Style:\r\nHyper-realistic but playful. Clean colors. Slight cinematic contrast. Balloon heads must be smooth, polished, high detail, and float naturally with real physics\r\n[15:52, 1/9/2026] Kashish: Ultra-realistic, 8k, a direct close-up zoom face visible. side angle shot. Make these two are sitting facing away from each other, leaning against each other's backs, holding kites in hand, a sunny rooftop with soft-charming smile face looking into camera. Many colorful kites are soft-focus in the sky and two soft-focus kites foreground down corner.\r\n[15:55, 1/9/2026] Kashish: Cinematic festival-style portrait of a young couple flying a colorful kite together under a bright blue sky. They stand on a rooftop with a warm sunset glow, their hair slightly wind-blown, romantic moment. The scene blends cultural charm with a modern sports-day vibe, captured in an ultra-realistic 4K look. Both partners have the same facial features as your original reference: the boy wearing a white shirt and black jeans, sunglasses and the girl wearing a flowing pastel 3 outfit that moves naturally with the wind. Colorful kites fill the sky in the background for an energetic festival atmosphere.\r\n[16:00, 1/9/2026] Kashish: *Ultra-realistic 8K Makar Sankranti couple scene with EXACT faces from uploaded images.\r\nThe couple stands close together, facing the camera. The woman leans slightly into her boyfriend's chest, both smiling warmly. She wears an Indo-Western fusion gown / maxi dress made of rich Banarasi brocade or jacquard silk, deep maroon with golden\r\nfloral and paisley motifs, sleeveless sweetheart neckline, fitted bodice, and flared box-pleated skirt. She accessorizes with golden drop earrings and a delicate gold chain, holding a colorful kite.\r\nThe boyfriend stands behind her, one arm gently around her waist, the other holding a colorful firki. He wears a white\r\nkurta pajama with deep red bandhani dupatta and a black smartwatch.\r\nBoth look directly at the camera with soft, romantic expressions. Background filled with flying kites, golden sunlight, and festive decorations - joyful, vibrant, and perfect for Makar Sankranti.\"*\r\n[16:13, 1/9/2026] Kashish: A young Indian couple flying a beautiful blue kite with a golden heart design on a sunny day. The man, wearing a\r\ncream-colored embroidered kurta and glasses, is smiling as he controls the kite string. Behind him, a woman in a bright yellow and pink traditional outfit with intricate patterns stands happily holding the spool of thread. The sky is clear and filled with many colorful kites flying high, creating a festive and joyful atmosphere. The background shows urban rooftops and soft daylight, capturing the essence of an Indian kite\r\nfestival with vibrant colors, cultural \r\ncharm, and cheerful expressions.\"100% same face. Fly in the sky kite",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；暖阳情侣高放蓝风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "暖阳情侣高放蓝风筝",
+      "copy_title": "情侣+节庆+暖阳情侣高放蓝风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:59:05.950349+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7154,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:59:05.950349+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7154,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_2b210a1d9a4d6637d3451df6_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:65fe1381bb8a4bbc08da5939",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2573",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Artistic silhouette shot of a man flying a large yellow kite during sunset, sky glowing in deep orange-pink gradient, soft rim-light outlining his figure, wearing a dark navy-blue kurta with subtle golden threadwork, gentle breeze creating natural motion in the outfit, calm rooftop scene with soft shadows, cinematic festival photography style with warm tones and high dynamic range.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；落日侧影男子放黄鸢",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "落日侧影男子放黄鸢",
+      "copy_title": "单人男性+节庆+落日侧影男子放黄鸢+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:59:05.296036+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7467,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:59:05.296036+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7467,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_65fe1381bb8a4bbc08da5939_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a629a1aa23951ea90b326939",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2551",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Marathi woman in traditional green Nauvari saree, wearing nath, gajra, and green glass bangles, holding a plate of tilgul sweets, standing on a rooftop decorated with marigold toran and orange saffron flags. Background shows people actively flying kites, colorful patangs soaring in the bright blue sky, manja strings visible, dynamic motion of kites in the air. Golden sunlight illuminating her face, warm Indian skin tone, natural wind effect on saree pallu and hair, festive cultural expression, ultra-detailed textures, realistic Indian environment, cinematic HDR Sankranti portrait with strong Uttarayan atmosphere.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；绿纱丽女子甜点彩鸢",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "绿纱丽女子甜点彩鸢",
+      "copy_title": "单人女性+节庆+绿纱丽女子甜点彩鸢+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:59:02.184310+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 1631,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:59:02.184310+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 1631,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a629a1aa23951ea90b326939_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9cbcbc68c9cc253c9d875af0",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2559",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Close-up of a little Indian boy wearing a bright orange kurta and white dhoti, holding a small colorful kite, rooftop decorated with marigold flowers, vivid blue sky filled with flying kites, playful smile, sunlight reflecting on cheeks, soft wind effect on hair, ultra-realistic skin texture, DSLR clarity, festive and joyful Sankranti atmosphere.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；橙衣男孩捧迷你彩鸢",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "宝宝儿童",
+      "theme_tag": "节庆",
+      "image_description": "橙衣男孩捧迷你彩鸢",
+      "copy_title": "宝宝儿童+节庆+橙衣男孩捧迷你彩鸢+图片+原",
+      "tags": {
+        "audience_tags": [
+          "宝宝儿童"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:59:01.537322+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 1693,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:59:01.537322+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 1693,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9cbcbc68c9cc253c9d875af0_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f49fc20ca2c9833f2f6affc1",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2557",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Indian couple on rooftop during Makar Sankranti, woman in pastel pink lehenga with floral embroidery, man in mint-green kurta, both holding a big colorful kite together, soft golden hour sunlight, warm breeze creating natural motion in outfits and hair, vibrant kites scattered in the sky, romantic candid moment, realistic Indian skin tones, cinematic close-up, ultra-detailed fabric textures, rooftop festival decorations in background, dreamy festive atmosphere.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；柔光情侣共捧彩风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "柔光情侣共捧彩风筝",
+      "copy_title": "情侣+节庆+柔光情侣共捧彩风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:58:58.322692+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 2335,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:58:58.322692+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 2335,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f49fc20ca2c9833f2f6affc1_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:97fdadb76d031ea1caa83778",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2553",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "A young Indian man wearing a navy-blue kurta with white pajama, standing on rooftop, holding a bright orange kite and manja spool, Makar Sankranti celebration vibe, vibrant sky filled with kites, sunlight flare behind him, soft shadows on face, realistic skin texture, wind gently moving his hair, festive candid smile, rooftop surroundings with plants and skyline, DSLR depth of field, ultra-realistic festival portrait.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；蓝衣男子夕阳橙风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "蓝衣男子夕阳橙风筝",
+      "copy_title": "单人男性+节庆+蓝衣男子夕阳橙风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:58:57.649769+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 2697,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:58:57.649769+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 2697,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_97fdadb76d031ea1caa83778_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:c022bb544991398ab073a9a7",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/the-sky-belongs-to-her",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Cinematic fashion \nScene: The woman stands on a historic sandstone rooftop, holding a kite string as her turquoise pallu streams dramatically across the frame. \nLighting: Low golden sunlight, luminous fabric highlights, soft atmospheric haze. \nMood: Confident, graceful, celebratory. \nPalette: Peacock teal, antique gold, vermilion, powder blue. \nComposition: Full-body portrait with the flowing pallu sweeping diagonally toward the lower-right corner and kites filling the open sky.\nREFERENCE IDENTITY LOCK — ABSOLUTE PRIORITY: Use the uploaded/reference photograph as the only source of facial identity. Preserve the exact recognizable identity, face shape, eyes, eyebrows, nose, lips, jawline, cheeks, skin tone, hairline, natural asymmetry, age, and realistic proportions. Do not beautify, reshape, slim, smooth, idealize, age, de-age, or otherwise alter the face. Do not replace the person with a different model or introduce identity drift. Maintain faithful likeness even under dramatic industrial lighting.\nCreate an ultra-photorealistic luxury Indian fashion editorial featuring the adult woman from the uploaded reference image. Use the uploaded image as the sole facial identity reference, preserving her exact facial features, skin tone, eye shape, nose, lips, and natural proportions. Dress her in an exquisitely detailed turquoise silk saree with antique-gold woven borders, vivid pink brocade accents, matching blouse, traditional gold jewelry, and red-and-gold bangles. She stands on a historic Rajasthani sandstone rooftop, holding a kite string while her long pallu streams dramatically in the wind. Colorful diamond-shaped kites float across an expansive powder-blue sky. Warm late-afternoon sunlight, realistic silk texture, natural skin pores, intricate architectural detail, cinematic depth, sophisticated editorial color grading. Full-body vertical 4:5 composition, believable anatomy, realistic wind physics, premium fashion-magazine photography. No face alteration, no artificial skin, no illustration, no extra fingers, no text or watermark.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；宫殿露台彩纱放风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "宫殿露台彩纱放风筝",
+      "copy_title": "单人女性+节庆+宫殿露台彩纱放风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:58:55.119258+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 4705,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:58:55.119258+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 4705,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_c022bb544991398ab073a9a7_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1131a5a54a8fdb899bc0031e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/the-rooftop-kite-festival-color-in-motion",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "CINEMATIC INDIAN FASHION · 9:16 \nScene: A rooftop above a dense historic Indian neighborhood, with colorful kites drifting across the sky. \nStyle: Energetic fashion film still. \nLighting: Soft late-afternoon sun and luminous sky. \nMood: Joyful, windswept, nostalgic. \nColors: Vermilion, turquoise, mustard, sky blue, ivory. \nComposition: Full-length vertical portrait with kite strings and the saree pallu forming diagonal lines.\nSTRICT FACE IDENTITY PRESERVATION: Maintain the exact recognizable face, facial anatomy, face shape, eyes, eyebrows, nose, lips, cheeks, jawline, skin tone, hairline, age, natural asymmetry, and realistic proportions. No beautification, facial reshaping, artificial skin smoothing, slimming, aging, or identity alteration.\nCreate an ultra-realistic 9:16 cinematic Indian fashion portrait using the uploaded/reference person as the ONLY face and identity reference. Maintain the exact face shape, features, skin tone, hairline, age, natural asymmetry and realistic proportions. No beautification, facial alteration or identity drift.\nPlace the subject on a historic Indian rooftop during a kite festival. Dress her in a contemporary turquoise-and-vermilion saree with a light, flowing pallu and elegant minimal jewelry. Colorful kites float at different distances across the sky, with rooftops softly layered in the background.\nCapture a natural gust of wind lifting the fabric and moving a few strands of hair. Use soft afternoon sunlight, believable shadows, realistic kite strings and gentle atmospheric depth. Compose the full figure vertically with diagonal movement from the saree and kites.\nPremium Indian fashion photography, lifelike fabric physics, natural skin texture and cinematic color grading. Keep all strings and flying fabric clear of the face.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；古城屋顶风起绿纱丽",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "古城屋顶风起绿纱丽",
+      "copy_title": "单人女性+节庆+古城屋顶风起绿纱丽+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:58:54.906747+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7578,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:58:54.906747+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7578,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1131a5a54a8fdb899bc0031e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:700aa19dc52751ebd2c0553e",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/rooftop-kite-flying-couple-photo-romantic-winter-photo-prompt-ideas-2026",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Use my two uploaded photos as face references — first is the woman, second is the man. A candid romantic couple portrait on an old Jaipur rooftop on a bright winter afternoon, flying kites. The young woman stands in front, head tilted up, laughing openly with eyes crinkled as she holds a kite string up toward the sky; she wears a rust-orange velvet-silk kurta with delicate cream chikankari embroidery, a cream floral-print dupatta draped over one arm, silver jhumkas and a small bindi, long dark wavy hair blowing loose in the breeze. Behind her left shoulder the young man with fair, light warm-peach skin, black wavy wolf-cut hair with a soft fringe and light stubble stands holding a purple manjha charkhi spool in both hands, watching her with a shy, affectionate half-smile; he wears a cream cable-knit sweater over a white tee and beige chinos. Colourful kites float in a clear blue sky, a dusty-pink haveli with a domed chhatri is softly blurred behind them. Warm golden winter sunlight, soft natural skin texture, 28mm lens at eye level, shallow depth of field, joyful nostalgic mood, real-photo look, no text, no logos, vertical 4:5.",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；斋浦尔情侣笑放风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "斋浦尔情侣笑放风筝",
+      "copy_title": "情侣+节庆+斋浦尔情侣笑放风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:58:53.644967+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5047,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:58:53.644967+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5047,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_700aa19dc52751ebd2c0553e_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:93f626c813fda4475831579b",
+      "platform": "other",
+      "post_url": "https://editmk.com/prompt/rooftop-kite-festival-portrait-yellow-kurta",
+      "creator": "Mayank Kapoor",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "{\"subject\": \"A young man with wavy black hair, thin moustache and small goatee, flying a kite on a sunny rooftop during a kite festival\", \"clothing\": \"Bright yellow kurta\", \"pose\": \"Holding the kite string spool with both hands, looking up with a joyful smile toward the camera\", \"environment\": \"Rooftop with dozens of colourful kites filling a clear blue sky, marigold pots and city rooftops behind him\", \"photography\": \"Cinematic portrait, vertical 9:16, shallow depth of field, warm sunlight on the brightly lit face, natural skin texture\", \"visual_style\": \"Photorealistic, cinematic, joyful and festive, high detail\", \"negative_prompt\": \"dark face, shadowed face, face hidden, blurry, low resolution, distorted face, cartoon\"}",
+      "description": "@Mayank Kapoor 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黄衣男子仰望满天鸢",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://editmk.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "黄衣男子仰望满天鸢",
+      "copy_title": "单人男性+节庆+黄衣男子仰望满天鸢+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T23:58:53.644452+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 4426,
+        "shares": null,
+        "source": "editmk_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T23:58:53.644452+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 4426,
+          "shares": null,
+          "source": "editmk_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_93f626c813fda4475831579b_0.webp",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:12839591626ae141f297871f",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2547",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Close-up portrait of an Indian woman in a mustard-yellow silk saree with silver border, holding a plate of tilgul sweets, rooftop setting during Makar Sankranti, colorful kites flying in the bright blue sky, soft golden sunlight hitting her face, natural wind movement in hair, traditional red-green bangles visible, realistic Indian wheatish skin tone, warm festive smile, sunlight reflecting on sweets, ultra-realistic textures, DSLR lens clarity, cultural warmth, cinematic HDR photography.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黄灰纱丽捧芝麻糖",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "黄灰纱丽捧芝麻糖",
+      "copy_title": "单人女性+节庆+黄灰纱丽捧芝麻糖+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:23+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:36:07.115785+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5008,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:36:07.115785+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5008,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_12839591626ae141f297871f_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:94bf5cd8b900fee3de7b455e",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2550",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Stylish Indian woman wearing a pastel blue Indo-western long jacket with intricate mirror work, standing on a modern city rooftop with glass railing, holding a premium geometric designer kite in one hand, glossy festive makeup, soft wind moving her hair naturally, golden sun flare behind creating a cinematic glow, ultra-realistic Indian skin tone, luxury festive portrait.\r\nIn the background, multiple colorful kites flying high across the bright blue city sky, dynamic kite strings visible, rooftop silhouettes, vibrant Uttarayan atmosphere, soft HDR lighting, high-detail textures, complete Makar Sankranti festive mood.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；金光蓝裙持银风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "金光蓝裙持银风筝",
+      "copy_title": "单人女性+节庆+金光蓝裙持银风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:36:06.539279+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5027,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:36:06.539279+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5027,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_94bf5cd8b900fee3de7b455e_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:6afba1464ff808fe812c8734",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2546",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Close-up portrait of young Indian woman holding kite spool (manjha), Makar Sankranti festive background, Good lighting, bright smile, 100% face same, highly detailed skin texture, cinematic HDR tone, ultra-realistic 8K banner design",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；奶油衣女子彩线轴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "奶油衣女子彩线轴",
+      "copy_title": "单人女性+节庆+奶油衣女子彩线轴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:36:05.648681+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5442,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:36:05.648681+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5442,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_6afba1464ff808fe812c8734_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ef5d1b62f2df5d8e60c4164b",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2544",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Beautiful Indian woman smiling with colorful kites in the background, wearing an orange saree, 100% face match photo reality, Makar Sankranti festival theme with sugarcane and tilgul sweets, cinematic composition, soft background blur, high-quality festival banner artwork, 8K quality",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；橙纱丽甘蔗芝麻糖",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "橙纱丽甘蔗芝麻糖",
+      "copy_title": "单人女性+节庆+橙纱丽甘蔗芝麻糖+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:36:02.704764+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5612,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:36:02.704764+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5612,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ef5d1b62f2df5d8e60c4164b_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:f5835850c205ce8568fd3db6",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2566",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Ultra-stylish Indian woman in an emerald-green chiffon saree with sparkling silver-sequin embroidery, wearing crystal earrings and soft wavy hair, holding a glossy metallic geometric designer kite, rooftop decorated with warm fairy lights and marigold torans, golden-hour sun flare creating soft rim-light on her silhouette, clean blue-to-orange sky gradient, ultra-smooth skin texture, high-fashion magazine-style Sankranti 2026 portrait with cinematic depth.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；落日绿纱丽镜面风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "落日绿纱丽镜面风筝",
+      "copy_title": "单人女性+节庆+落日绿纱丽镜面风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:36:01.923419+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5658,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:36:01.923419+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5658,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_f5835850c205ce8568fd3db6_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:3bdf580f391cd845fa7ee0f8",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2554",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Young Indian man in simple white kurta and lungi, standing on a mud-house rooftop, holding a bright blue kite and manja spool, rural village setting, background filled with children and villagers actively flying kites in the sky, multiple colorful kites soaring high above open fields and mud huts, sunlight reflecting softly on mud walls, warm earthy tones, natural wind effect in clothes, realistic Indian skin texture, vibrant festive atmosphere, authentic rural Makar Sankranti celebration, ultra-detailed DSLR depth and clarity.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白衣男子屋顶蓝风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人男性",
+      "theme_tag": "节庆",
+      "image_description": "白衣男子屋顶蓝风筝",
+      "copy_title": "单人男性+节庆+白衣男子屋顶蓝风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人男性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:55.573493+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 5863,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:55.573493+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 5863,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_3bdf580f391cd845fa7ee0f8_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:1216fc9aa0c449291bdf0f5a",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2569",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Indian woman in a white–gold traditional saree with deep maroon border, holding a brass plate filled with sesame sweets, standing on a rooftop under a bright blue sky filled with colorful kites, soft warm golden lighting on face, silky saree texture with gentle natural wind movement, calm and graceful festive expression, sharp cinematic portrait framing with ultra-realistic details",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白红纱丽捧节庆甜点",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "白红纱丽捧节庆甜点",
+      "copy_title": "单人女性+节庆+白红纱丽捧节庆甜点+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:55.374730+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 6068,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:55.374730+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 6068,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_1216fc9aa0c449291bdf0f5a_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:107b353b3c3a6fe8a4122b9c",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2562",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Close-up portrait of an elegant Indian woman wearing a rich turquoise-blue silk saree with intricate golden zari border, pallu flowing naturally in the wind, soft glossy texture visible. She holds a vibrant pink patang (kite) with reflective paper detailing, sunlight catching its edges. Rooftop decorated with bright marigold toran, hanging tassels swaying gently, subtle festive props around. Background filled with hundreds of colorful kites in the clear blue Sankranti sky, smooth bokeh blur for depth. Warm golden-hour sunlight falls on her face, creating soft highlights on cheeks and nose, realistic skin texture, natural wind movement in hair with a few loose strands glowing in the sun. Ultra-realistic Indian skin tone, DSLR lens clarity, cinematic HDR lighting, cultural warmth in expression, rich festive atmosphere, high dynamic range, photo-real portrait with fine details and perfect color grading.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；花串前粉风筝倩影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "花串前粉风筝倩影",
+      "copy_title": "单人女性+节庆+花串前粉风筝倩影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:51.641495+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7277,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:51.641495+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7277,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_107b353b3c3a6fe8a4122b9c_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9a546028c16ecd991da0da0b",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2568",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Midnight Blue Modern Theme\r\nModern Indian woman wearing a midnight-blue chiffon saree with silver mirror-work borders, paired with contemporary silver jewelry, holding a futuristic chrome-finish designer kite, rooftop decorated with fairy lights and minimalistic décor, cool-toned golden-hour light creating a dreamy glow, pastel sky gradient, hyper-realistic smooth skin texture, premium fashion-shoot style Sankranti portrait with cinematic HDR look.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；暮色蓝纱丽银风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "暮色蓝纱丽银风筝",
+      "copy_title": "单人女性+节庆+暮色蓝纱丽银风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:51.112547+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7695,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:51.112547+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7695,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9a546028c16ecd991da0da0b_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9514461da9b6db5c014b557f",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2599",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Ultra-realistic BK Makar Sankranti couple scene with EXACT faces from uploaded images\r\nThe woman stands slightly in front, leaning gently against her boyfriend's shoulder, smiling at the camera. She wears an Indo Western fusion gown/maxi dress made of rich Banarasi brocade or jacquard silk, with a natural sheen and slightly stiff texture giving the skirt a beautiful flared shape\r\nColor & Pattern: Deep maroon or wine red with intricate golden floral and paisley motifs all over, giving a zari-like appearance. Top/Bodice: Sleeveless, sweetheart neckline or deep U-shaped, fitted to her body.\r\nSkirt/Lower Part: Box pleats creating a voluminous, flared look. Accessories: Golden drop earrings and a delicate gold chain around her neck. She holds a colorful kite\r\nThe handsome boyfriend stands behind her, holding her waist tenderly, wearing a white kurta-pajama with a deep red bandhani dupatta and a black smartwatch, holding a colorful firki. Both look directly at the camera with warm, romantic expressions. Background shows flying kites, golden sunlight, and festive decorations-vibrant, joyful, and perfect for Makar Sankranti",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；花串廊下情侣捧风筝",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "花串廊下情侣捧风筝",
+      "copy_title": "情侣+节庆+花串廊下情侣捧风筝+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:47.824518+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 7844,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:47.824518+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 7844,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9514461da9b6db5c014b557f_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:31b7e0ae81778905c9e67a9e",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2597",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Ultra-realistic 8K Makar Sankranti couple scene with EXACT faces from uploaded images.\r\nThe couple stands close together, facing the camera. The woman leans slightly into her boyfriend's chest, both smiling warmly. She wears an Indo-Western fusion gown / maxi dress made of rich Banarasi brocade or jacquard silk, deep maroon with golden\r\nfloral and paisley motifs, sleeveless sweetheart neckline, fitted bodice, and flared box-pleated skirt. She accessorizes with golden drop earrings and a delicate gold chain, holding a colorful kite.\r\nThe boyfriend stands behind her, one arm gently around her waist, the other holding a colorful firki. He wears a white\r\nkurta pajama with deep red bandhani dupatta and a black smartwatch.\r\nBoth look directly at the camera with soft, romantic expressions. Background filled with flying kites, golden sunlight, and festive decorations - joyful, vibrant, and perfect for Makar Sankranti.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；酒红情侣彩鸢节合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "情侣",
+      "theme_tag": "节庆",
+      "image_description": "酒红情侣彩鸢节合影",
+      "copy_title": "情侣+节庆+酒红情侣彩鸢节合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "情侣"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:39.998663+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 10006,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:39.998663+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 10006,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_31b7e0ae81778905c9e67a9e_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a1d1553632476b00babf9112",
+      "platform": "other",
+      "post_url": "https://promptoox.com/prompt.php?id=2564",
+      "creator": "Promptoox",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-29T01:17:35+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-29T01:17:35+00:00",
+      "caption": "Marathi woman dressed in a mustard-yellow Nauvari saree with deep maroon border, wearing traditional chandrakor bindi, gold Kolhapuri jewelry set, jasmine gajra, and red–green glass bangles.\r\nShe holds a copper thali filled with tilgul ladoos arranged neatly with flowers.\r\nBackground shows a vibrant rooftop with saffron flags, torans, blue sky full of patangs, and soft sunlight casting warm, cinematic reflections on the metal thali.\r\nRealistic textures, cultural elegance, festive warmth, ultra-sharp DSLR Sankranti atmosphere.",
+      "description": "@Promptoox 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；芥黄纱丽捧芝麻甜点",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://promptoox.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "单人女性",
+      "theme_tag": "节庆",
+      "image_description": "芥黄纱丽捧芝麻甜点",
+      "copy_title": "单人女性+节庆+芥黄纱丽捧芝麻甜点+图片+原",
+      "tags": {
+        "audience_tags": [
+          "单人女性"
+        ],
+        "theme_tags": [
+          "节庆"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-29T01:20:22+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-28T03:35:35.887372+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": 11001,
+        "shares": null,
+        "source": "promptoox_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-28T03:35:35.887372+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": 11001,
+          "shares": null,
+          "source": "promptoox_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a1d1553632476b00babf9112_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:34faa92579225896f44a9eff",
       "platform": "other",
