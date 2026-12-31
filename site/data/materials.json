@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T14:31:52+00:00",
+  "generated_at": "2026-12-31T15:30:20+00:00",
   "scope": "Public snapshot: distinct formal posts and candidates; verification is informational",
   "taxonomy": {
     "audience_tags": [
@@ -25,12 +25,1572 @@
     ]
   },
   "export_stats": {
-    "formal": 3328,
+    "formal": 3348,
     "candidates": 130,
-    "confirmed_duplicates_skipped": 2987,
+    "confirmed_duplicates_skipped": 3007,
     "suspected_duplicates_included": 1
   },
   "materials": [
+    {
+      "id": "other:01c272cef8155c4a7fc79ff5",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/woman-hugging-woman-yellow-sari_400516535.htm",
+      "creator": "falgunidhaly",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/woman-hugging-woman-yellow-sari_400516535.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/woman-hugging-woman-yellow-sari_984237-87816.jpg\", \"name\": \"a woman hugging a woman in a yellow sari\", \"description\": \"a woman hugging a woman in a yellow sari\", \"datePublished\": \"2024-12-06T08:17:13\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 417, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/woman-hugging-woman-yellow-sari_400516535.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/woman-hugging-woman-yellow-sari_984237-87816.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/falgunidhaly#person\", \"name\": \"falgunidhaly\", \"url\": \"https://www.magnific.com/author/falgunidhaly\"}, \"creditText\": \"AI-generated image created by falgunidhaly, available on Freepik\", \"copyrightNotice\": \"falgunidhaly\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": null, \"primary_resource_tags\": [\"desk\", \"business\", \"window\", \"family\", \"indoors\", \"people\", \"office\", \"technology\", \"working\", \"day\", \"manager\", \"laptop\", \"computer\", \"communication\", \"horizontal\", \"occupation\", \"concepts\", \"sitting\", \"leadership\", \"women\", \"adult\", \"suit\", \"cute\", \"intelligence\", \"childhood\", \"photography\", \"females\", \"child\", \"mother\", \"boys\", \"candy\", \"standing\", \"front view\", \"humor\", \"looking at camera\", \"ceo\", \"business person\", \"two people\", \"copy space\", \"2015\", \"wireless technology\", \"businesswear\", \"white collar worker\", \"professional occupation\", \"chinese ethnicity\", \"asian and indian ethnicities\", \"45 years\", \"child prodigy\", \"concepts amp topics\"]}",
+      "description": "@falgunidhaly 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；绿纱丽母女灯下拥抱",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "绿纱丽母女灯下拥抱",
+      "copy_title": "亲子家庭+亲子家庭写真+绿纱丽母女灯下拥抱+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T15:03:13.460585+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T15:03:13.460585+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_01c272cef8155c4a7fc79ff5_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:5e6eeb29683002d2b5daa155",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_221762500.htm",
+      "creator": "Flowo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_221762500.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_926199-3959810.jpg\", \"name\": \"portrait of indian asian young family of four sitting on white flour against white background look\", \"description\": \"portrait of indian asian young family of four sitting on white flour against white background look\", \"datePublished\": \"2024-06-12T05:30:24\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 352, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_221762500.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_926199-3959810.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/flowo#person\", \"name\": \"Flowo\", \"url\": \"https://www.magnific.com/author/flowo\"}, \"creditText\": \"AI-generated image created by Flowo, available on Freepik\", \"copyrightNotice\": \"Flowo\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": \"Portrait of indian asian young family of four sitting on white flour against white background, looking at camera\", \"primary_resource_tags\": [\"parenting\", \"daughter\", \"family love\", \"family together\", \"family fun\", \"family\", \"family portrait\", \"family happy\", \"asian family\"]}",
+      "description": "@Flowo 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；格衫粉衫四口相伴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "格衫粉衫四口相伴",
+      "copy_title": "亲子家庭+亲子家庭写真+格衫粉衫四口相伴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T15:02:47.113434+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T15:02:47.113434+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_5e6eeb29683002d2b5daa155_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:fce390bf0f111d24f5c6b861",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_234718315.htm",
+      "creator": "Flowo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_234718315.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_926199-4050150.jpg\", \"name\": \"portrait of indian asian young family of four sitting on white flour against white background look\", \"description\": \"portrait of indian asian young family of four sitting on white flour against white background look\", \"datePublished\": \"2024-06-28T09:24:17\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 352, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_234718315.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_926199-4050150.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/flowo#person\", \"name\": \"Flowo\", \"url\": \"https://www.magnific.com/author/flowo\"}, \"creditText\": \"AI-generated image created by Flowo, available on Freepik\", \"copyrightNotice\": \"Flowo\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": \"A stunning portrait of an Indian Asian family of four, consisting of a couple and their two children, sitting closely together on a white floor. They are dressed in traditional Indian clothing, each wearing a bright and vibrant color. The family is smiling warmly at the camera, exuding happiness and love. The fully white background draws attention to the family and their connection, creating a cheerful and heartwarming atmosphere.\", \"primary_resource_tags\": [\"daughter\", \"parents\", \"family fun\", \"family\", \"family portrait\", \"family happy\", \"asian family\"]}",
+      "description": "@Flowo 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；黄红礼服四口合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "黄红礼服四口合影",
+      "copy_title": "亲子家庭+亲子家庭写真+黄红礼服四口合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T15:02:45.030673+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T15:02:45.030673+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_fce390bf0f111d24f5c6b861_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:892da11b461967606e477938",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/indian-family-looking-happy-studio-background_222771602.htm",
+      "creator": "fotoarhiv0001",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/indian-family-looking-happy-studio-background_222771602.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/indian-family-looking-happy-studio-background_868783-53513.jpg\", \"name\": \"an indian family looking happy on a studio background\", \"description\": \"an indian family looking happy on a studio background\", \"datePublished\": \"2024-06-12T20:20:23\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 417, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/indian-family-looking-happy-studio-background_222771602.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/indian-family-looking-happy-studio-background_868783-53513.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/fotoarhiv0001#person\", \"name\": \"fotoarhiv0001\", \"url\": \"https://www.magnific.com/author/fotoarhiv0001\"}, \"creditText\": \"AI-generated image created by fotoarhiv0001, available on Freepik\", \"copyrightNotice\": \"fotoarhiv0001\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": null, \"primary_resource_tags\": [\"face\", \"indian\", \"portrait\", \"look\", \"happy person\", \"emotions\", \"person\", \"family portrait\", \"happy\", \"emotion face\", \"background happy\", \"concept\", \"family\", \"family happy\", \"gesture\", \"studio\", \"copy space\", \"bg\", \"1\"]}",
+      "description": "@fotoarhiv0001 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；金红童装四口合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "金红童装四口合影",
+      "copy_title": "亲子家庭+亲子家庭写真+金红童装四口合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T15:02:42.824143+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T15:02:42.824143+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_892da11b461967606e477938_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9c74ebf2f9a79bb2ed83b00d",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_221762320.htm",
+      "creator": "Flowo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_221762320.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_926199-3959780.jpg\", \"name\": \"portrait of indian asian young family of four sitting on white flour against white background look\", \"description\": \"portrait of indian asian young family of four sitting on white flour against white background look\", \"datePublished\": \"2024-06-12T05:30:14\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 352, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_221762320.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_926199-3959780.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/flowo#person\", \"name\": \"Flowo\", \"url\": \"https://www.magnific.com/author/flowo\"}, \"creditText\": \"AI-generated image created by Flowo, available on Freepik\", \"copyrightNotice\": \"Flowo\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": \"Portrait of indian asian young family of four sitting on white flour against white background, looking at camera\", \"primary_resource_tags\": [\"parenting\", \"daughter\", \"family love\", \"family together\", \"family fun\", \"family\", \"family portrait\", \"family happy\", \"asian family\"]}",
+      "description": "@Flowo 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白底四口蓝粉童装照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "白底四口蓝粉童装照",
+      "copy_title": "亲子家庭+亲子家庭写真+白底四口蓝粉童装照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:28+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T15:02:40.647607+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T15:02:40.647607+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9c74ebf2f9a79bb2ed83b00d_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:af60002387b6c6d7a162e8db",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/indian-asian-family-sitting-sofa-couch-white-background_234194747.htm",
+      "creator": "Flowo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/indian-asian-family-sitting-sofa-couch-white-background_234194747.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/indian-asian-family-sitting-sofa-couch-white-background_926199-4039600.jpg\", \"name\": \"indian asian family sitting on sofa or couch over white background\", \"description\": \"indian asian family sitting on sofa or couch over white background\", \"datePublished\": \"2024-06-27T15:14:12\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 352, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/indian-asian-family-sitting-sofa-couch-white-background_234194747.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/indian-asian-family-sitting-sofa-couch-white-background_926199-4039600.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/flowo#person\", \"name\": \"Flowo\", \"url\": \"https://www.magnific.com/author/flowo\"}, \"creditText\": \"AI-generated image created by Flowo, available on Freepik\", \"copyrightNotice\": \"Flowo\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": \"Indian asian family sitting on sofa or couch over white background\", \"primary_resource_tags\": [\"father son\", \"father\", \"family\", \"family portrait\", \"family happy\", \"son\", \"asian family\", \"family love\", \"daughter\", \"grandfather\"]}",
+      "description": "@Flowo 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；沙发三口格衫童装照",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "沙发三口格衫童装照",
+      "copy_title": "亲子家庭+亲子家庭写真+沙发三口格衫童装照+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T15:02:29.769070+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T15:02:29.769070+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_af60002387b6c6d7a162e8db_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:d349381a39c851ebcd16ada0",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_234715592.htm",
+      "creator": "Flowo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_234715592.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_926199-4050068.jpg\", \"name\": \"portrait of indian asian young family of four sitting on white flour against white background look\", \"description\": \"portrait of indian asian young family of four sitting on white flour against white background look\", \"datePublished\": \"2024-06-28T09:23:11\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 352, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_234715592.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/portrait-indian-asian-young-family-four-sitting-white-flour-against-white-background-look_926199-4050068.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/flowo#person\", \"name\": \"Flowo\", \"url\": \"https://www.magnific.com/author/flowo\"}, \"creditText\": \"AI-generated image created by Flowo, available on Freepik\", \"copyrightNotice\": \"Flowo\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": \"Portrait of indian asian young family of four sitting on white flour against white background, looking at camera\", \"primary_resource_tags\": [\"daughter\", \"parents\", \"family fun\", \"family\", \"family portrait\", \"family happy\", \"asian family\"]}",
+      "description": "@Flowo 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；白底四口休闲合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "白底四口休闲合影",
+      "copy_title": "亲子家庭+亲子家庭写真+白底四口休闲合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T15:02:19.519536+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T15:02:19.519536+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_d349381a39c851ebcd16ada0_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9d27f1a5f212506abfbe6b9c",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/photoshoot-indian-family-winter-attire_350953259.htm",
+      "creator": "Flowo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/photoshoot-indian-family-winter-attire_350953259.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/photoshoot-indian-family-winter-attire_926199-4296779.jpg\", \"name\": \"photoshoot indian family in winter attire\", \"description\": \"photoshoot indian family in winter attire\", \"datePublished\": \"2024-09-16T04:10:01\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 351, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/photoshoot-indian-family-winter-attire_350953259.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/photoshoot-indian-family-winter-attire_926199-4296779.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/flowo#person\", \"name\": \"Flowo\", \"url\": \"https://www.magnific.com/author/flowo\"}, \"creditText\": \"AI-generated image created by Flowo, available on Freepik\", \"copyrightNotice\": \"Flowo\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": \"Photoshoot indian family in winter attire\", \"primary_resource_tags\": [\"india\", \"family\", \"indian\", \"father\", \"kids\", \"parenting\", \"adoption\", \"family portrait\", \"indian parents\"]}",
+      "description": "@Flowo 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；针织帽宝宝冬日全家",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "针织帽宝宝冬日全家",
+      "copy_title": "亲子家庭+亲子家庭写真+针织帽宝宝冬日全家+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T15:02:13.431675+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T15:02:13.431675+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9d27f1a5f212506abfbe6b9c_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e166c069c74dbef7d0243286",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/heartwarm-moment-family-love_307317404.htm",
+      "creator": "alexanderchaykin",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/heartwarm-moment-family-love_307317404.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/heartwarm-moment-family-love_1254878-66202.jpg\", \"name\": \"a heartwarm moment of family love\", \"description\": \"a heartwarm moment of family love\", \"datePublished\": \"2024-08-25T02:30:33\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 472, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/heartwarm-moment-family-love_307317404.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/heartwarm-moment-family-love_1254878-66202.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/alexanderchaykin#person\", \"name\": \"alexanderchaykin\", \"url\": \"https://www.magnific.com/author/alexanderchaykin\"}, \"creditText\": \"AI-generated image created by alexanderchaykin, available on Freepik\", \"copyrightNotice\": \"alexanderchaykin\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": null, \"primary_resource_tags\": [\"family_love\", \"cultural_expression\", \"family_life\", \"happy_moments\", \"festive_attire\", \"womens_day\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"joyful_celebration\", \"loving_moments\", \"emotional_moment\", \"emotional_moment\", \"mother_daughter\", \"indian_traditions\", \"personal_bonding\", \"warm_relationships\", \"generation_love\", \"emotional_connections\", \"traditional_ceremony\", \"heartwarming_relations\"]}",
+      "description": "@alexanderchaykin 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；红金纱丽母女贴颊",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "红金纱丽母女贴颊",
+      "copy_title": "亲子家庭+亲子家庭写真+红金纱丽母女贴颊+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:57:33.593646+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:57:33.593646+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e166c069c74dbef7d0243286_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:4c64d4d36c9401e68b9670ef",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/mother-daughter-sharing-special-moment-with-jewelry_418668327.htm",
+      "creator": "The Graphiic Hub",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/mother-daughter-sharing-special-moment-with-jewelry_418668327.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/mother-daughter-sharing-special-moment-with-jewelry_812725-1512.jpg\", \"name\": \"mother and daughter sharing a special moment with jewelry\", \"description\": \"mother and daughter sharing a special moment with jewelry\", \"datePublished\": \"2025-06-11T12:34:02\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 417, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/mother-daughter-sharing-special-moment-with-jewelry_418668327.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/mother-daughter-sharing-special-moment-with-jewelry_812725-1512.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/thegraphiichub#person\", \"name\": \"The Graphiic Hub\", \"url\": \"https://www.magnific.com/author/thegraphiichub\"}, \"creditText\": \"AI-generated image created by The Graphiic Hub, available on Freepik\", \"copyrightNotice\": \"The Graphiic Hub\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": null, \"primary_resource_tags\": [\"lifestyle\", \"family\", \"elegance\", \"asian\", \"indoor\", \"woman\", \"mirror\", \"love\", \"beauty\", \"portrait\", \"jewelry\", \"care\", \"indian\", \"happy\", \"bonding\", \"smiling\", \"clothing\", \"brunette\", \"necklace\", \"realistic\", \"cards\", \"togetherness\", \"affection\", \"relationship\", \"facial expression\", \"skin care\", \"domestic life\", \"mother and daughter\", \"everyday moment\"]}",
+      "description": "@The Graphiic Hub 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；项链暖光母女合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "项链暖光母女合影",
+      "copy_title": "亲子家庭+亲子家庭写真+项链暖光母女合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:57:31.024654+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:57:31.024654+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_4c64d4d36c9401e68b9670ef_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9f557984be733a8901f728fc",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/embracing-joy-motherdaughter-moment_397347818.htm",
+      "creator": "alexanderchaykin",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/embracing-joy-motherdaughter-moment_397347818.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/embracing-joy-motherdaughter-moment_1254878-107400.jpg\", \"name\": \"embracing joy a motherdaughter moment\", \"description\": \"embracing joy a motherdaughter moment\", \"datePublished\": \"2024-12-01T00:39:31\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 472, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/embracing-joy-motherdaughter-moment_397347818.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/embracing-joy-motherdaughter-moment_1254878-107400.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/alexanderchaykin#person\", \"name\": \"alexanderchaykin\", \"url\": \"https://www.magnific.com/author/alexanderchaykin\"}, \"creditText\": \"AI-generated image created by alexanderchaykin, available on Freepik\", \"copyrightNotice\": \"alexanderchaykin\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": null, \"primary_resource_tags\": [\"india\", \"time\", \"family\", \"cultural\", \"festival\", \"tradition\", \"celebration\", \"love\", \"social\", \"heritage\", \"joy\", \"indian\", \"bonding\", \"happiness\", \"clothing\", \"moment\", \"mother\", \"compassion\", \"warmth\", \"togetherness\", \"motherhood\", \"embrace\", \"daughter\", \"attire\", \"emotional\", \"parental\", \"generational\", \"significance\"]}",
+      "description": "@alexanderchaykin 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；金绣纱丽母女相拥",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "金绣纱丽母女相拥",
+      "copy_title": "亲子家庭+亲子家庭写真+金绣纱丽母女相拥+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:57:22.887257+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:57:22.887257+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9f557984be733a8901f728fc_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:9c7b3ed35e53ba0b7f0979c1",
+      "platform": "other",
+      "post_url": "https://magnific.com/free-ai-image/lovely-portrait-father-child-celebration-father-s-day_138313265.htm",
+      "creator": "magnific",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/free-ai-image/lovely-portrait-father-child-celebration-father-s-day_138313265.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/free-photo/lovely-portrait-father-child-celebration-father-s-day_23-2151198891.jpg\", \"name\": \"lovely portrait of father and child in celebration of father&apos;s day\", \"description\": \"lovely portrait of father and child in celebration of father&apos;s day\", \"datePublished\": \"2024-01-29T12:22:33\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 417, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/free-ai-image/lovely-portrait-father-child-celebration-father-s-day_138313265.htm\", \"thumbnailUrl\": \"https://img.magnific.com/free-photo/lovely-portrait-father-child-celebration-father-s-day_23-2151198891.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creditText\": \"AI-generated image created by Freepik\", \"copyrightNotice\": \"Magnific\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": \"an indian father and his infant son, father day, cinematic aesthetic, outdoor morning scene, happy, bright --ar 2:3 --v 5.2 Job ID: 6124a494-06ce-487f-826e-2c21752dc3fd\", \"primary_resource_tags\": [\"dad\", \"father\", \"family\", \"parents\", \"family holiday\", \"children\", \"celebration\", \"male\", \"man\", \"children day\", \"vertical\", \"day\"]}",
+      "description": "@magnific 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；暖光父子相望微笑",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "暖光父子相望微笑",
+      "copy_title": "亲子家庭+亲子家庭写真+暖光父子相望微笑+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:57:12.162539+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:57:12.162539+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_9c7b3ed35e53ba0b7f0979c1_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:a9dc13a04b7f2b2f8ec9f0ce",
+      "platform": "other",
+      "post_url": "https://magnific.com/free-ai-image/back-view-people-celebrating-tamil-new-year_136670669.htm",
+      "creator": "magnific",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/free-ai-image/back-view-people-celebrating-tamil-new-year_136670669.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/free-photo/back-view-people-celebrating-tamil-new-year_23-2151210693.jpg\", \"name\": \"back view people celebrating tamil new year\", \"description\": \"back view people celebrating tamil new year\", \"datePublished\": \"2024-01-18T20:30:46\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 351, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/free-ai-image/back-view-people-celebrating-tamil-new-year_136670669.htm\", \"thumbnailUrl\": \"https://img.magnific.com/free-photo/back-view-people-celebrating-tamil-new-year_23-2151210693.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creditText\": \"AI-generated image created by Freepik\", \"copyrightNotice\": \"Magnific\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": \"A family elegantly walking to the temple in traditional attire, marking the beginning of Puthandu celebration, full-body shot, Canon EOS R5 with 35mm f/1.4 lens, cultural and spiritual lighting, Puthandu temple visitation concept style photograph \", \"primary_resource_tags\": [\"culture\", \"traditional\", \"tamil\", \"cultural diversity\", \"orang\", \"diverse people\", \"ano novo\", \"celebration\", \"diversity\"]}",
+      "description": "@magnific 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；暖金寺院亲子背影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "暖金寺院亲子背影",
+      "copy_title": "亲子家庭+亲子家庭写真+暖金寺院亲子背影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:56:35.734191+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:56:35.734191+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_a9dc13a04b7f2b2f8ec9f0ce_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e4d35e6bcbe8358afe5352a6",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_225909237.htm",
+      "creator": "specialday_studio",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_225909237.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_220770-45116.jpg\", \"name\": \"an indian family in coordinated purple outfits looking joyful on a purple studio background\", \"description\": \"an indian family in coordinated purple outfits looking joyful on a purple studio background\", \"datePublished\": \"2024-06-17T17:40:52\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 417, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_225909237.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_220770-45116.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/specialday-studio#person\", \"name\": \"specialday_studio\", \"url\": \"https://www.magnific.com/author/specialday-studio\"}, \"creditText\": \"AI-generated image created by specialday_studio, available on Freepik\", \"copyrightNotice\": \"specialday_studio\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": null, \"primary_resource_tags\": [\"indian\", \"purple\", \"bg purple\", \"studio\", \"bg\", \"family\", \"look\", \"background studio\"]}",
+      "description": "@specialday_studio 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；紫衣四口礼服合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "紫衣四口礼服合影",
+      "copy_title": "亲子家庭+亲子家庭写真+紫衣四口礼服合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:56:31.534224+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:56:31.534224+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e4d35e6bcbe8358afe5352a6_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:02ae5ab405cadb4fa9a53c00",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_225908350.htm",
+      "creator": "fotoarhiv0001",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_225908350.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_868783-56619.jpg\", \"name\": \"an indian family in coordinated purple outfits looking joyful on a purple studio background\", \"description\": \"an indian family in coordinated purple outfits looking joyful on a purple studio background\", \"datePublished\": \"2024-06-17T17:39:04\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 417, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_225908350.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/indian-family-coordinated-purple-outfits-looking-joyful-purple-studio-background_868783-56619.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/fotoarhiv0001#person\", \"name\": \"fotoarhiv0001\", \"url\": \"https://www.magnific.com/author/fotoarhiv0001\"}, \"creditText\": \"AI-generated image created by fotoarhiv0001, available on Freepik\", \"copyrightNotice\": \"fotoarhiv0001\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": null, \"primary_resource_tags\": [\"indian\", \"purple\", \"bg purple\", \"studio\", \"background\", \"family\", \"look\", \"background studio\"]}",
+      "description": "@fotoarhiv0001 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；紫衣三口全身合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "紫衣三口全身合影",
+      "copy_title": "亲子家庭+亲子家庭写真+紫衣三口全身合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:56:29.491744+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:56:29.491744+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_02ae5ab405cadb4fa9a53c00_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:8eda1e73e452148524baf9c2",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/happy-indian-family-portrait_426446266.htm",
+      "creator": "rawpixel.com",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/happy-indian-family-portrait_426446266.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/happy-indian-family-portrait_53876-1366718.jpg\", \"name\": \"happy indian family portrait\", \"description\": \"happy indian family portrait\", \"datePublished\": \"2026-02-20T17:58:22\", \"encodingFormat\": \"image/jpeg\", \"height\": 1330, \"width\": 740, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/happy-indian-family-portrait_426446266.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/happy-indian-family-portrait_53876-1366718.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/rawpixel-com#person\", \"name\": \"rawpixel.com\", \"url\": \"https://www.magnific.com/author/rawpixel-com\"}, \"creditText\": \"AI-generated image created by rawpixel.com, available on Freepik\", \"copyrightNotice\": \"rawpixel.com\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": null, \"primary_resource_tags\": [\"background\", \"cultural\", \"white background\", \"ethnic\", \"childhood\", \"standing\", \"realistic\", \"togetherness\", \"joyful\", \"affectionate\", \"parenthood\", \"looking at camera\", \"studio shot\", \"saree\", \"mother and son\", \"father and son\", \"happy family\", \"indian woman\", \"full length\", \"indian culture\", \"family portrait\", \"indian boy\", \"bindi\", \"kurta\", \"indian man\", \"smiling family\", \"parents and child\", \"south asian family\", \"indian family\", \"traditional indian clothing\"]}",
+      "description": "@rawpixel.com 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；橙纱丽三口温馨合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "橙纱丽三口温馨合影",
+      "copy_title": "亲子家庭+亲子家庭写真+橙纱丽三口温馨合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:27+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:56:25.576085+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:56:25.576085+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_8eda1e73e452148524baf9c2_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:ac8d73e22d61c6607405cebb",
+      "platform": "other",
+      "post_url": "https://magnific.com/premium-ai-image/portrait-happy-indian-asian-family-while-sitting-lawn-outdoor_252617009.htm",
+      "creator": "Flowo",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"@type\": \"ImageObject\", \"@id\": \"https://www.magnific.com/premium-ai-image/portrait-happy-indian-asian-family-while-sitting-lawn-outdoor_252617009.htm#imageobject\", \"contentUrl\": \"https://img.magnific.com/premium-photo/portrait-happy-indian-asian-family-while-sitting-lawn-outdoor_926199-4079494.jpg\", \"name\": \"portrait of happy indian asian family while sitting on lawn outdoor\", \"description\": \"portrait of happy indian asian family while sitting on lawn outdoor\", \"datePublished\": \"2024-07-12T21:05:01\", \"encodingFormat\": \"image/jpeg\", \"height\": 626, \"width\": 352, \"license\": \"https://www.magnific.com/ai/docs/licenses-attribution\", \"acquireLicensePage\": \"https://www.magnific.com/premium-ai-image/portrait-happy-indian-asian-family-while-sitting-lawn-outdoor_252617009.htm\", \"thumbnailUrl\": \"https://img.magnific.com/premium-photo/portrait-happy-indian-asian-family-while-sitting-lawn-outdoor_926199-4079494.jpg?w=360\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.magnific.com#organization\", \"name\": \"Magnific\"}, \"creator\": {\"@type\": \"Person\", \"@id\": \"https://www.magnific.com/author/flowo#person\", \"name\": \"Flowo\", \"url\": \"https://www.magnific.com/author/flowo\"}, \"creditText\": \"AI-generated image created by Flowo, available on Freepik\", \"copyrightNotice\": \"Flowo\", \"digitalSourceType\": \"https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"primary_creation_prompt\": \"Portrait of happy indian asian family while sitting on lawn, outdoor\", \"primary_resource_tags\": [\"grandparents\", \"generation\", \"father\", \"dad\", \"family\", \"senior\", \"old\", \"asian family\", \"old woman\", \"daughter\", \"senior woman\", \"indian\"]}",
+      "description": "@Flowo 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；树荫三口草地合影",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://www.magnific.com/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "树荫三口草地合影",
+      "copy_title": "亲子家庭+亲子家庭写真+树荫三口草地合影+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:56:13.814339+00:00",
+        "likes": null,
+        "likes_display": null,
+        "comments": null,
+        "views": null,
+        "shares": null,
+        "source": "magnific_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:56:13.814339+00:00",
+          "likes": null,
+          "likes_display": null,
+          "comments": null,
+          "views": null,
+          "shares": null,
+          "source": "magnific_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_ac8d73e22d61c6607405cebb_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:b5486b20b9832a85ba50899b",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/yedSodJR9pg3zHIQUjtI",
+      "creator": "NaveenChandra",
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"id\": \"yedSodJR9pg3zHIQUjtI\", \"context\": {\"type\": \"none\"}, \"user\": \"YiWtKeTzEUgvL1dG6WqxAmLXbtI3\", \"userAccountCreated\": 1747654055033, \"isNewbieJob\": false, \"userInfo\": {\"id\": \"YiWtKeTzEUgvL1dG6WqxAmLXbtI3\", \"username\": \"NaveenChandra\", \"displayName\": \"NaveenChandra\", \"profilePic\": {\"src\": \"/jobs/ewtYIMEnKKzPMkaBNNdy/ewtYIMEnKKzPMkaBNNdy--0--ztecm.jpg\"}}, \"progress\": 0, \"modStatus\": \"unmoderated\", \"title\": \"An Indian working professional does a video call to watch their old  mother and father sitting together and having Nabhya Annam meals.\", \"archived\": false, \"collectionsMeta\": {\"isCollectedByCreator\": false, \"numCollections\": 0}, \"jobType\": \"text\", \"algorithm\": \"hidream\", \"formId\": \"text-to-image\", \"preset\": \"Cinematic\", \"presetType\": \"creation\", \"prompts\": [\"An Indian working professional does a video call to watch their old  mother and father sitting together and having Nabhya Annam meals.\", \"Cinematic film still, shot on v-raptor XL, film grain, vignette, color graded, post-processed, cinematic lighting, 35mm film, live-action, best quality, atmospheric, a masterpiece, epic, stunning, dramatic\"], \"promptWeights\": [1, 0.9], \"promptMagic\": true, \"modelKey\": \"hidream-I1-fast\", \"hidreamModel\": \"hidream-I1-fast\", \"promptWeight\": 0.5, \"runtime\": \"short\", \"resolution\": \"medium\", \"seed\": 3243724166, \"aspectRatio\": \"9:16\", \"numImages\": 1, \"injectNSFWNegatives\": true, \"created\": 1750854715628, \"paymentStatus\": \"paid\", \"output\": \"/jobs/yedSodJR9pg3zHIQUjtI/yedSodJR9pg3zHIQUjtI--0--augk8.jpg\", \"outputWidth\": 768, \"outputHeight\": 1344, \"blockedProgressImages\": [], \"status\": \"finished\", \"likesMeta\": {\"lastLikeReceivedOn\": 1750854754856, \"numLikes\": 1}, \"showStartImage\": false, \"displayAs\": \"standard\", \"isNSFW\": false, \"showPrompts\": false, \"preventCopies\": false, \"description\": \"\", \"isPublic\": true, \"showGallery\": true, \"commentsMeta\": {\"commentsAllowed\": true}, \"postedDate\": 1750854757297, \"numLikesAtTimeOfPublish\": 1, \"userFollowersAtTimeOfPublish\": 99, \"numCommentsAtTimeOfPublish\": 0, \"seoMeta\": {\"disabled\": false, \"filename\": \"an-indian-working-professional-does-a-video-call-to-watch-their-old-mother-and-father-sitting-togeth\", \"description\": \"This image depicts an Indian professional in a video call, observing their elderly parents sharing a meal. The scene is bathed in warm, cinematic lighting with a film grain aesthetic.\", \"title\": \"Heartwarming Video Call with Parents Sharing Meal\", \"slug\": \"an-indian-working-professional-does-a-video-call-to-watch-their-old-mother-and-father-sitting-togeth\"}, \"dynamicCTAs\": {\"examplePrompt\": \"A loving family sharing a traditional meal, captured in a heartwarming photograph.\", \"introText\": \"Create your own images of families sharing meals with our free and easy AI image generator.\", \"title\": \"Generate images of families sharing meals with AI\"}, \"hotnessDaily\": 0, \"hotness\": 0, \"hotnessWeekly\": 0, \"hotnessLastUpdatedAt\": 1751439517762, \"shouldBeIndexed\": false, \"viewsMeta\": {\"numViews\": 19}, \"dateMeta\": {\"isWithinHour\": false, \"isWithinDay\": false, \"isWithinWeek\": false, \"isWithinMonth\": false, \"isWithinYear\": false}, \"processingMeta\": null}",
+      "description": "@NaveenChandra 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；隔屏相伴父母晚餐",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "隔屏相伴父母晚餐",
+      "copy_title": "亲子家庭+亲子家庭写真+隔屏相伴父母晚餐+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:43:30.704375+00:00",
+        "likes": 1,
+        "likes_display": null,
+        "comments": null,
+        "views": 19,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:43:30.704375+00:00",
+          "likes": 1,
+          "likes_display": null,
+          "comments": null,
+          "views": 19,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_b5486b20b9832a85ba50899b_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:84543b124012ded80680fba2",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/WCtzRQb19bLNB7FL3oDw",
+      "creator": null,
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"id\": \"WCtzRQb19bLNB7FL3oDw\", \"context\": {\"type\": \"none\"}, \"user\": \"ejtkWxSDAvRCadkwcDescQ5pCsA2\", \"userAccountCreated\": 1755764988747, \"isNewbieJob\": true, \"userInfo\": {\"id\": \"ejtkWxSDAvRCadkwcDescQ5pCsA2\"}, \"progress\": 0, \"modStatus\": \"unmoderated\", \"title\": \"Prompt (Hinglish style): A poor Indian village girl holding her younger brother’s hand in a hospital corridor. Their mother hugs them with t...\", \"archived\": false, \"collectionsMeta\": {\"isCollectedByCreator\": false, \"numCollections\": 0}, \"jobType\": \"text\", \"algorithm\": \"hidream\", \"hidreamModel\": \"hidream-I1-dev\", \"promptMagic\": true, \"prompts\": [\"Prompt (Hinglish style): A poor Indian village girl holding her younger brother’s hand in a hospital corridor. Their mother hugs them with tears of relief and happiness in her eyes. The family wears simple rural clothes, emotional atmosphere, realistic photography style, soft lighting.\"], \"promptWeights\": [1], \"promptWeight\": 0.5, \"runtime\": \"short\", \"resolution\": \"medium\", \"seed\": 320148, \"aspectRatio\": \"1:1\", \"initWeight\": 0, \"numImages\": 1, \"isFreeFirstCreationOfTheDay\": true, \"created\": 1756283009302, \"paymentStatus\": \"paid\", \"output\": \"/jobs/WCtzRQb19bLNB7FL3oDw/WCtzRQb19bLNB7FL3oDw--0--kq1zh.jpg\", \"outputWidth\": 1024, \"outputHeight\": 1024, \"autoModerationResult\": {\"promptModeration\": {\"wordBased\": {\"underage\": true, \"sexual\": false, \"block\": false, \"faceModelBlock\": false}, \"aiBased\": {\"taskId\": \"1c573ef0-831f-11f0-a7ad-2f8cec899fa5\", \"realPeople\": [], \"labels\": []}, \"decision\": \"review-conditionally-on-outputs\"}, \"progressImageModeration\": {\"jobsWCtzRQb19bLNB7FL3oDwWCtzRQb19bLNB7FL3oDw0kq1zhjpg\": {\"decision\": \"safe\", \"aiBased\": {\"taskId\": \"37156821-831f-11f0-9aae-bb6d4cca32e6\", \"labels\": [\"ImageTypeNatural\"], \"facesData\": {\"taskId\": \"37c64191-831f-11f0-80d8-8b856574f5dd\", \"faces\": [\"adult, approx 28 y.o.\", \"toddler, approx 2 y.o.\", \"pre_teen, approx 11 y.o.\"], \"containsUnderage\": true, \"uncertain\": false}}}}, \"finalDecision\": \"safe\"}, \"blockedProgressImages\": [], \"status\": \"finished\", \"showStartImage\": true, \"displayAs\": \"standard\", \"isNSFW\": false, \"showPrompts\": true, \"preventCopies\": false, \"description\": \"\", \"isPublic\": true, \"showGallery\": true, \"postedDate\": 1756283072080, \"numLikesAtTimeOfPublish\": 0, \"userFollowersAtTimeOfPublish\": 21, \"numCommentsAtTimeOfPublish\": 0, \"seoMeta\": {\"disabled\": false, \"filename\": \"prompt-hinglish-style-a-poor-indian-village-girl-holding-her-younger-brothers-hand-in-a-hospital-cor\", \"description\": \"This image shows a young Indian girl in traditional clothing holding her brother's hand in a hospital corridor. Their mother embraces them, with tears of joy in her eyes, captured with soft natural lighting as photojournalism.\", \"title\": \"Emotional Indian Family Portrait in Hospital Corridor\", \"slug\": \"prompt-hinglish-style-a-poor-indian-village-girl-holding-her-younger-brothers-hand-in-a-hospital-cor\"}, \"dynamicCTAs\": {\"examplePrompt\": \"A heartwarming scene of a brother and sister embracing their mother in a hospital waiting room, Indian village style.\", \"introText\": \"Create your own touching images of family and connection with our free AI image generator. It's easy and flexible!\", \"title\": \"Generate touching images of Indian families with AI\"}, \"commentSnippets\": [{\"created\": 1756283125484, \"id\": \"AhMYTeICJZMBe9nfjYd4\", \"author\": {\"displayName\": \"Sullivan-Shaw\", \"id\": \"7gCBwD1zQ6NV9zn207HI7tvIGYr1\", \"profilePic\": {\"src\": \"/jobs/94Iqq8Gion2G5Jt5Kuui/94Iqq8Gion2G5Jt5Kuui-HfUwh-adjusted.jpg\"}, \"subscription\": {\"class\": \"pro\", \"levelId\": 2}, \"username\": \"sullivanshaw\"}, \"content\": \"https://creator.nightcafe.studio/creation/dEOb0AXCQuZ2jFSkYjnX/captain-marvel-zipping-around-in-space-captain-marvel-is-holding-a-comet-above-her-head-and-stopping?output=%2Fjobs%2FwY3NFINEhAc10tbWxiJQ%2FwY3NFINEhAc10tbWxiJQ-Kling-1-6-0rzhn.mp4\", \"contentVersion\": \"v1\"}, {\"created\": 1756283582781, \"id\": \"x35ne8QcMSiAV6B2jO86\", \"author\": {\"displayName\": \"ragegranny\", \"id\": \"3FrYQJZaiPflHEbj178JwhKNqts2\", \"profilePic\": {\"src\": \"/jobs/hMEuzEolEJlZthnmCvDk/hMEuzEolEJlZthnmCvDk--1--3boll.jpg\"}, \"subscription\": {\"class\": \"pro\", \"levelId\": 5}, \"username\": \"ragegranny\"}, \"content\": \"👍\", \"contentVersion\": \"v1\"}, {\"created\": 1756285056833, \"id\": \"1eFSqULuVsCCrCW43XJw\", \"author\": {\"displayName\": \"Soosan\", \"id\": \"Chp4z9K8AiWdjqRtdjqoFl2eOZI2\", \"profilePic\": {\"src\": \"/users/Chp4z9K8AiWdjqRtdjqoFl2eOZI2/uploads/GGtYFt86sCcVq3aDIaEE.jpg\"}, \"username\": \"Soosan\"}, \"content\": \"beautiful concept\", \"contentVersion\": \"v1\"}], \"commentsMeta\": {\"commentsAllowed\": true, \"numComments\": 3, \"numCommentsNotByOP\": 3, \"lastCommentReceivedOn\": 1756285057198}, \"hotness\": 0, \"hotnessDaily\": 0, \"shouldBeIndexed\": true, \"hotnessWeekly\": 0, \"likesMeta\": {\"lastLikeReceivedOn\": 1758232512459, \"numLikes\": 14}, \"hotnessLastUpdatedAt\": 1758232512459, \"viewsMeta\": {\"numViews\": 50}, \"promptEmbedding\": [1, 2, 3, 4, 5], \"dateMeta\": {\"isWithinHour\": false, \"isWithinDay\": false, \"isWithinWeek\": false, \"isWithinMonth\": false, \"isWithinYear\": false}, \"processingMeta\": null}",
+      "description": "@未知账号 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；母子三人温暖相伴",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "母子三人温暖相伴",
+      "copy_title": "亲子家庭+亲子家庭写真+母子三人温暖相伴+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:36:25.485725+00:00",
+        "likes": 14,
+        "likes_display": null,
+        "comments": 3,
+        "views": 50,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:36:25.485725+00:00",
+          "likes": 14,
+          "likes_display": null,
+          "comments": 3,
+          "views": 50,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_84543b124012ded80680fba2_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
+    {
+      "id": "other:e0a109063c2878aa217640b4",
+      "platform": "other",
+      "post_url": "https://creator.nightcafe.studio/creation/QKDw75c3GxyxwMPBc8ci",
+      "creator": null,
+      "published_at": null,
+      "published_date": null,
+      "published_precision": "unknown",
+      "first_discovered_at": "2026-12-31T15:26:03+00:00",
+      "duration_seconds": null,
+      "last_collected_at": "2026-12-31T15:26:03+00:00",
+      "caption": "{\"id\": \"QKDw75c3GxyxwMPBc8ci\", \"context\": {\"type\": \"none\"}, \"user\": \"7i26mgJRVoTIyCWPjsXdXUBL71a2\", \"userAccountCreated\": 1750928205585, \"isNewbieJob\": true, \"userInfo\": {\"id\": \"7i26mgJRVoTIyCWPjsXdXUBL71a2\", \"displayName\": \"Dhananjay kahar (Aryan)\"}, \"progress\": 0, \"modStatus\": \"unmoderated\", \"title\": \"Raju 10 years old Indian boy telling his mother with confidence, pointing towards the horizon. His mother, tired but smiling, touches his he...\", \"archived\": false, \"collectionsMeta\": {\"isCollectedByCreator\": false, \"numCollections\": 0}, \"jobType\": \"text\", \"algorithm\": \"hidream\", \"formId\": \"text-to-image\", \"preset\": \"none\", \"prompts\": [\"Raju 10 years old Indian boy telling his mother with confidence, pointing towards the horizon. His mother, tired but smiling, touches his head lovingly. Sunset in the background. Same face for Raju.\"], \"promptWeights\": [1], \"promptMagic\": true, \"modelKey\": \"hidream-I1-dev\", \"hidreamModel\": \"hidream-I1-dev\", \"promptWeight\": 0.5, \"runtime\": \"short\", \"resolution\": \"medium\", \"seed\": 1345146423, \"aspectRatio\": \"1:1\", \"numImages\": 1, \"injectNSFWNegatives\": true, \"isPROFreeGen\": true, \"created\": 1750928638885, \"paymentStatus\": \"paid\", \"output\": \"/jobs/QKDw75c3GxyxwMPBc8ci/QKDw75c3GxyxwMPBc8ci--0--tmw9h.jpg\", \"outputWidth\": 1024, \"outputHeight\": 1024, \"blockedProgressImages\": [], \"status\": \"finished\", \"newbiePublished\": true, \"showStartImage\": true, \"displayAs\": \"standard\", \"isNSFW\": false, \"showPrompts\": true, \"preventCopies\": false, \"description\": \"\", \"isPublic\": true, \"showGallery\": true, \"postedDate\": 1750928662621, \"numLikesAtTimeOfPublish\": 0, \"userFollowersAtTimeOfPublish\": 1, \"numCommentsAtTimeOfPublish\": 0, \"seoMeta\": {\"disabled\": false, \"filename\": \"raju-10-years-old-indian-boy-telling-his-mother-with-confidence-pointing-towards-the-horizon-his-mot\", \"description\": \"This image shows a young Indian boy confidently pointing to the horizon as his mother affectionately touches his hair. The scene is bathed in the golden light of sunset, with warm, earthy tones.\", \"title\": \"Confident Boy and Mother at Sunset, in Warm Tones\", \"slug\": \"raju-10-years-old-indian-boy-telling-his-mother-with-confidence-pointing-towards-the-horizon-his-mot\"}, \"dynamicCTAs\": {\"examplePrompt\": \"A young boy confidently points to the stars, explaining constellations to his amazed father on a clear night\", \"introText\": \"Create heartwarming images of family moments. It's free and easy with our powerful AI image generator.\", \"title\": \"Generate Family Moments with AI\"}, \"hotness\": 0, \"commentsMeta\": {\"commentsAllowed\": true, \"numComments\": 1, \"numCommentsNotByOP\": 1, \"lastCommentReceivedOn\": 1751015281218}, \"likesMeta\": {\"lastLikeReceivedOn\": 1751103157582, \"numLikes\": 12}, \"hotnessDaily\": 0, \"commentSnippets\": [], \"hotnessLastUpdatedAt\": 1751529798208, \"hotnessWeekly\": 0, \"viewsMeta\": {\"numViews\": 47}, \"dateMeta\": {\"isWithinHour\": false, \"isWithinDay\": false, \"isWithinWeek\": false, \"isWithinMonth\": false, \"isWithinYear\": false}, \"shouldBeIndexed\": false, \"processingMeta\": null}",
+      "description": "@未知账号 的创意素材",
+      "recommendation_reason": "已实看写实AI人物成品；夕阳下母子指向远方",
+      "content_nature": "final_result",
+      "suitability": "safe",
+      "initial_screening": "preview_passed",
+      "screening_scope": "full_post",
+      "record_stage": "formal",
+      "verification_notes": [],
+      "review_status": "pending",
+      "source_profile_url": "https://creator.nightcafe.studio/",
+      "alternate_sources": [],
+      "discovery_origin": "codex_discovery",
+      "discovery_agent": "codex",
+      "market_region": "india",
+      "material_kind": "ai_image",
+      "discovery_labels": [],
+      "source_confidence": "unknown",
+      "audience_tag": "亲子家庭",
+      "theme_tag": "亲子家庭写真",
+      "image_description": "夕阳下母子指向远方",
+      "copy_title": "亲子家庭+亲子家庭写真+夕阳下母子指向远方+图片+原",
+      "tags": {
+        "audience_tags": [
+          "亲子家庭"
+        ],
+        "theme_tags": [
+          "亲子家庭写真"
+        ]
+      },
+      "tag_source": "manual_visual",
+      "tag_checked_at": "2026-12-31T15:28:26+00:00",
+      "scores": {
+        "data": null,
+        "creative": null
+      },
+      "metrics": {
+        "captured_at": "2026-12-31T14:36:19.221984+00:00",
+        "likes": 12,
+        "likes_display": null,
+        "comments": 1,
+        "views": 47,
+        "shares": null,
+        "source": "nightcafe_public_work"
+      },
+      "metric_snapshots": [
+        {
+          "captured_at": "2026-12-31T14:36:19.221984+00:00",
+          "likes": 12,
+          "likes_display": null,
+          "comments": 1,
+          "views": 47,
+          "shares": null,
+          "source": "nightcafe_public_work"
+        }
+      ],
+      "media": [
+        {
+          "position": 0,
+          "kind": "image",
+          "preview": "assets/other_e0a109063c2878aa217640b4_0.jpg",
+          "preview_status": "verified",
+          "result_status": "final_result",
+          "visual_analysis": null
+        }
+      ]
+    },
     {
       "id": "other:5959c6ba434ab635409443c2",
       "platform": "other",
